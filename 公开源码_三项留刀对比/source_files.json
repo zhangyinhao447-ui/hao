@@ -1,0 +1,194 @@
+[
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "README.md",
+    "blob": "843cd422ffebdf6ce2235f9064c2fa86c7489137",
+    "sha256": "391d3b3ff2ec149136b89afdc169422d49ecd03a04a2512b0cda48f1e08d1815"
+  },
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "LICENSE",
+    "blob": "04d953ba0b0fe17d66422a63db6c82ac270a40c2",
+    "sha256": "5de9bb0daeffc4e30a32349049674e8ff98d0c594bb0438c5c1e56033445bbeb"
+  },
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "requirements.txt",
+    "blob": "33d7899dffe4e1bb1be8e53b1d210e9f243d8377",
+    "sha256": "8b4eadf8071b0e129b812ae422455aaeca34f65ff49eee2502cc08bad51f4cdb"
+  },
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "modelPipelines.py",
+    "blob": "eb498a0b20b270c0cb62deb0819cc78b993f0a5f",
+    "sha256": "6b6e78efc5ae2acb4d684fd1e0c28901f6fed2a3e79c997d47d008cd4edd84f7"
+  },
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "modelPipelinesTL.py",
+    "blob": "f9e2f5f5f62ec493cdff3aa9560edf5914faa35d",
+    "sha256": "674dc9cd19f454b352d8ccef492d92d3635e677eed663963b5b3b66506517042"
+  },
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "configs/base_training.yaml",
+    "blob": "b8596ec8c0ee2e979dd3e4761906fdfe6075d4c3",
+    "sha256": "0b114b43287c76647981e28193239b1f86fdb78d0dc3d6f29368e0dd45075439"
+  },
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "configs/zero_shot_inference.yaml",
+    "blob": "e27fd3923406e5dd6a1e371e96261ed82ba926e3",
+    "sha256": "95bfb7ccee87a2f2d1f7ad71b8fbba32dea6003c448331c9974c0035cfe72b1c"
+  },
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "config_oop.yaml",
+    "blob": "a7caaa770dde156710c0223aef94788c5b04cf05",
+    "sha256": "9f1cef60c246bc3f18c71719bf71e8ee9044b9ca016826d12e69724130c32cfd"
+  },
+  {
+    "method": "Flore",
+    "repository": "PatRuediger/domain_gap_milling_tool_wear",
+    "commit": "b1757f6407b89479f07c902d461317503c62a062",
+    "file": "run_new.py",
+    "blob": "7b2c7df422fe02c8c2170974ef7d528743f35174",
+    "sha256": "26cbf29021e54099f7c6e9d40730b5b8ec9500d75881c7d2defe88f58859d85c"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "README.md",
+    "blob": "49563dea375f2f1bd431efec0c3e63c506f46748",
+    "sha256": "618477f9afff9af1399a55a0332d85dcd8123722e97f5c026b8540a8cd79e463"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "DFD/README.md",
+    "blob": "49563dea375f2f1bd431efec0c3e63c506f46748",
+    "sha256": "618477f9afff9af1399a55a0332d85dcd8123722e97f5c026b8540a8cd79e463"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "DFD/model/model.py",
+    "blob": "ee1f34d40a993403df688dd26ed3951fa6acfe63",
+    "sha256": "41a0a0aad2ff7e6f598de80163371069da74ff0ba77557ca8ee93fdb14581e0e"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "DFD/model/modules.py",
+    "blob": "8b25cf6e8a206e967db82a30de0a6d17c951f81d",
+    "sha256": "f6d2208463fc96760299c4212525eb10eb990fe0d2020bb143a5260f0f2429b0"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "DFD/model/lr_scheduler.py",
+    "blob": "02d7accda2828cddd4517b1adb2fa552c502665b",
+    "sha256": "16980b4321189bcffbd35cd3f2b8f5bd9b60664a56943133d96f2466c2971d5c"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "DFD/main.py",
+    "blob": "2e5300f50ac4601e05776d2d0d04a3448c5853c0",
+    "sha256": "199f26469004aa033b82a76683e8ded9e2669a53a74114d6adae520c6cf522fb"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "DFD/configs/load0-load500.py",
+    "blob": "ce6ebf070f138e36de834b29900cc857c0da6d26",
+    "sha256": "aaeb4be23bcda778ede17a69f7a484b3beafb6c6f4f4c0991fab2af69bf845e7"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "DFD/dataset/dirg_dataset.py",
+    "blob": "002221afc92332516d1450e985791f57dbf2ffd9",
+    "sha256": "4bd4c96b5b3089dfeeb079bf6f916c9f7951aa6cbfb4ccc9b734795f3053d9e0"
+  },
+  {
+    "method": "DFD",
+    "repository": "DFDImpl/DFD",
+    "commit": "beab4bc774baf2c1609f9a05875f27f0dfe53c28",
+    "file": "DFD/data/dirg.py",
+    "blob": "315f0675fa352c1a71930a7771fbbcee6d32b659",
+    "sha256": "17c79b4623592667abe50711bcc2461a8f90639accf5f25f91f5c36422e5bfcb"
+  },
+  {
+    "method": "CASS",
+    "repository": "ywzhu2022/CASS",
+    "commit": "cb6cabab8f103c78a50ed8fc8e34db122e4ed0a4",
+    "file": "README.md",
+    "blob": "0c7c1b78d9de1e14b4f2582eec987e6e781d6387",
+    "sha256": "542f5874926dcac91e7af7a974686ef60d01d0f3692b435c71aff1085d470778"
+  },
+  {
+    "method": "CASS",
+    "repository": "ywzhu2022/CASS",
+    "commit": "cb6cabab8f103c78a50ed8fc8e34db122e4ed0a4",
+    "file": "LICENSE",
+    "blob": "bd7c5d96aedf3e48ce6664d00808f74830f7f70c",
+    "sha256": "d8cc9810cadb10a0b646491f277d4248a4c3f10d89b365b2d7335444fa20a0d8"
+  },
+  {
+    "method": "CASS",
+    "repository": "ywzhu2022/CASS",
+    "commit": "cb6cabab8f103c78a50ed8fc8e34db122e4ed0a4",
+    "file": "CASS",
+    "blob": "81769dc540c2ed44499bfe40412cf2e473acdadf",
+    "sha256": "c073e9caa95e68db58c91dff4256b0b67c8cde46774697be7a1fb0c4112c2c03"
+  },
+  {
+    "method": "CASS",
+    "repository": "ywzhu2022/CASS",
+    "commit": "cb6cabab8f103c78a50ed8fc8e34db122e4ed0a4",
+    "file": "CASS.py",
+    "blob": "6e7c906a987b934bf5177d2ac8b1a3c5e806901f",
+    "sha256": "25c8c5c71aa62508a9e18f892971887cf7d34a92c5fd7115de52ec51e10b63c2"
+  },
+  {
+    "method": "CASS",
+    "repository": "ywzhu2022/CASS",
+    "commit": "cb6cabab8f103c78a50ed8fc8e34db122e4ed0a4",
+    "file": "SFROR.py",
+    "blob": "fbb7d159686679f82b9f699b78fa6d2ec463c758",
+    "sha256": "b8d2b23e7e72d68524be14a78e7f8782a0d5583ced7f40860e144ee337c75a10"
+  },
+  {
+    "method": "CASS",
+    "repository": "ywzhu2022/CASS",
+    "commit": "cb6cabab8f103c78a50ed8fc8e34db122e4ed0a4",
+    "file": "Data_ Preprocessing.py",
+    "blob": "e65b1d56db70da622e6cdcc81ee2eb37aecd7123",
+    "sha256": "ed0ca37860830d593604dae8d524a8b3e4b9db836f8653148a1d7a3c8e519c53"
+  }
+]

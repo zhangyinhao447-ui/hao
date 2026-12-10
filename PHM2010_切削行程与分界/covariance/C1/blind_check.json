@@ -1,0 +1,15 @@
+{
+  "code": "51360299aedfdbab63d9e86ea55ba9baf2dc74f2eba4dee18e0829331bba6702",
+  "model": "ecbbf937b61cdf6da98baced390a7d6c4c78c5131a98cfb313044d5f716f7cf5",
+  "masked_target_fields": [
+    [],
+    [
+      "run",
+      "stage_code",
+      "wear"
+    ]
+  ],
+  "shuffle": 813031,
+  "source_selection_identical": true,
+  "all_matched_predictions_identical": true
+}

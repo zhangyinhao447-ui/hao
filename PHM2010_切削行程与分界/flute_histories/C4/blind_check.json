@@ -1,0 +1,20 @@
+{
+  "code": "51360299aedfdbab63d9e86ea55ba9baf2dc74f2eba4dee18e0829331bba6702",
+  "model": "31c043d0c2bae81f6e7c2f65211dc2f586892bc5765cd78af374a22f5281e19d",
+  "masked_target_fields": [
+    [],
+    [
+      "run",
+      "stage_code",
+      "wear"
+    ],
+    [
+      "flute_1",
+      "flute_2",
+      "flute_3"
+    ]
+  ],
+  "shuffle": 813031,
+  "source_selection_identical": true,
+  "all_matched_predictions_identical": true
+}

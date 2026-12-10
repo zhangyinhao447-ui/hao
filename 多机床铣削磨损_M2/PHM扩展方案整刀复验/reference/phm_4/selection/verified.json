@@ -1,0 +1,16 @@
+{
+  "held": 4,
+  "source_validation_tables_equal": true,
+  "route": "registered",
+  "selected_paired": [
+    0.45,
+    0.25
+  ],
+  "selected_crossing": 0.15,
+  "selected_wear": [
+    "unregistered/both",
+    0.3
+  ],
+  "calibration_implementation": "4969294092b5d7b1e338089c6c90fb3d5b656eefbaaca73d01de740c8e63939e",
+  "reference_check": "32f4ade6e1986c0be046415f0728b2e21752c21b358f31f1cac807c9b7901081"
+}

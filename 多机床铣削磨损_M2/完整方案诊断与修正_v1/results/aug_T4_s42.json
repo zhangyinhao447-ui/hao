@@ -1,0 +1,151 @@
+{
+  "sha256": "53d696c4cb3418ffd135964b5cbba545641bec892e3d652fff8d751e80a904b1",
+  "dependencies": {
+    "locked.json": "a28260527e9b2ac00f361edb8a7ab2a1263bbd23979da85ea3a5f6fe05984795",
+    "run_fix.py": "3e57e20485fa0dd28ba2e0ff19c67dda35d80da6d50d3028c7bc0a61cd42f9a4",
+    "monotone.py": "8e29bd597500aa834a57f132f80db87830970eeab5b2fb77ca10130932b7303e",
+    "pair_readout.py": "eba097ac6cbe20c6d525f8ec5845841ff8634a30153d59e49ecfc9d850fbf696",
+    "late_generation.py": "480a89a9463676b5e3233337560c7c496cdc205ced05a1b9ad31d8a931174da6",
+    "shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+    "baseline_T4.npz": "7a746af3c709c0bca82910007eec0c53700e8d36b30cc1e172d49716e16aebb3"
+  },
+  "logs": {
+    "single": [
+      {
+        "donor": 5,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": -0.059095099568367004,
+        "pairs": 3010,
+        "violations": 1,
+        "hinge": 0.0008700658082049244
+      },
+      {
+        "donor": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": 0.31365376710891724,
+        "pairs": 3738,
+        "violations": 0,
+        "hinge": 0.00012611635386977472
+      }
+    ],
+    "two": [
+      {
+        "donor": 5,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.006904793903231621,
+        "loss_final": -0.05799250677227974,
+        "pairs": 3010,
+        "violations": 1,
+        "hinge": 0.0008556473451837581
+      },
+      {
+        "donor": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.002862551249563694,
+        "loss_final": 0.35818228125572205,
+        "pairs": 3738,
+        "violations": 0,
+        "hinge": 0.0001283409488068654
+      }
+    ],
+    "legacy": [
+      {
+        "donor": 5,
+        "steps": 180,
+        "training_pairs": 68908,
+        "positive_pairs": 1344,
+        "inversions_train": 67,
+        "nonzero_gradient_batches": 179,
+        "grad_base_sum": 0.7382748872041702,
+        "grad_mono_sum": 0.33305260073393583,
+        "audited_gradient_intervals": 10,
+        "margin_error_um": 0.0,
+        "link_rms": 0.006900031119585037,
+        "pairs": 3010,
+        "violations": 1,
+        "hinge": 0.0008506438492865348
+      },
+      {
+        "donor": 6,
+        "steps": 180,
+        "training_pairs": 70956,
+        "positive_pairs": 279,
+        "inversions_train": 2,
+        "nonzero_gradient_batches": 116,
+        "grad_base_sum": 0.9080520980060101,
+        "grad_mono_sum": 0.03273241058923304,
+        "audited_gradient_intervals": 10,
+        "margin_error_um": 0.0,
+        "link_rms": 0.003037768881767988,
+        "pairs": 3738,
+        "violations": 0,
+        "hinge": 0.00012883275653846206
+      }
+    ],
+    "full": [
+      {
+        "donor": 5,
+        "steps": 180,
+        "training_pairs": 68908,
+        "positive_pairs": 68,
+        "inversions_train": 68,
+        "nonzero_gradient_batches": 43,
+        "grad_base_sum": 0.7366468012332916,
+        "grad_mono_sum": 0.040302067529410124,
+        "audited_gradient_intervals": 10,
+        "margin_error_um": 7.99429381858262,
+        "link_rms": 0.006904988083988428,
+        "pairs": 3010,
+        "violations": 1,
+        "hinge": 0.0008556302832719197
+      },
+      {
+        "donor": 6,
+        "steps": 180,
+        "training_pairs": 70956,
+        "positive_pairs": 2,
+        "inversions_train": 2,
+        "nonzero_gradient_batches": 2,
+        "grad_base_sum": 0.9094758965075016,
+        "grad_mono_sum": 0.0,
+        "audited_gradient_intervals": 10,
+        "margin_error_um": 2.786412483704491,
+        "link_rms": 0.002859545638784766,
+        "pairs": 3738,
+        "violations": 0,
+        "hinge": 0.00012831096486092135
+      }
+    ]
+  },
+  "config": {
+    "fraction": 0.35,
+    "shift": 1,
+    "power": 0.0,
+    "rule": "binary",
+    "w": 0.1,
+    "source_tools": [
+      5,
+      6
+    ],
+    "inner_score": 92.57586228494984,
+    "inner_worst": 92.08523661752021
+  }
+}

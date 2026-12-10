@@ -1,0 +1,86 @@
+{
+  "sha256": "0de143c40e6e58265aae36b01bd624afd96a47d605f228f3024a24d7b3394f71",
+  "dependencies": {
+    "mapping": "5e8a7f776a7876f2e954516131fa3835bc71642a60e3b7db7cbe8607af6507b0",
+    "code": {
+      "run_augmentation.py": "445b09428ec3f2c2d4789b3da7c10651eeea3d7246354208facef1451492c559",
+      "late_generation.py": "480a89a9463676b5e3233337560c7c496cdc205ced05a1b9ad31d8a931174da6",
+      "shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+      "wear_gan.py": "e0f2ec4e5bfa6277627b66fbf81ff18761a5c531f0b8aae96bbfaba43848da11",
+      "m1_paired_residual_gan.py": "4dc6f94d51e5b4e5fca407e9e45b6921e07cc1ca3fc100dd46207a9e8c9ac0fe"
+    }
+  },
+  "sources": [
+    {
+      "tool": 4,
+      "n_real_late": 213,
+      "eligible_intervals": 3891,
+      "real_critic_reference_count": 204,
+      "beta": [
+        97.928863308454,
+        2.7354140347511615,
+        0.0
+      ],
+      "t_origin_seconds": 3977.0,
+      "released_label_block_cv_mae": {
+        "1": 3.7616745862553373,
+        "2": 3.7616745862553373
+      },
+      "block_oof_spearman": 0.9639896040108464,
+      "block_oof_mae_um": 4.224642601972229
+    },
+    {
+      "tool": 5,
+      "n_real_late": 176,
+      "eligible_intervals": 3271,
+      "real_critic_reference_count": 167,
+      "beta": [
+        100.41090327894496,
+        2.8006596863030495,
+        0.005900543119256807
+      ],
+      "t_origin_seconds": 4187.0,
+      "released_label_block_cv_mae": {
+        "1": 0.6443934684982581,
+        "2": 1.004276291064877
+      },
+      "block_oof_spearman": 0.5503747887611182,
+      "block_oof_mae_um": 8.279098135797817
+    }
+  ],
+  "fake_counts": [
+    0,
+    0,
+    195
+  ],
+  "logs": {
+    "time": [
+      {
+        "tool": 4,
+        "pairs": 4585,
+        "violations": 0,
+        "hinge": 0.0004003527753207117
+      },
+      {
+        "tool": 5,
+        "pairs": 2975,
+        "violations": 2,
+        "hinge": 0.0014025142262306454
+      }
+    ],
+    "wear": [
+      {
+        "tool": 4,
+        "pairs": 4585,
+        "violations": 0,
+        "hinge": 0.0004003527753207138
+      },
+      {
+        "tool": 5,
+        "pairs": 2975,
+        "violations": 2,
+        "hinge": 0.001400166070738765
+      }
+    ]
+  }
+}

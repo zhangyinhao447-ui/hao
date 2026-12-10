@@ -1,0 +1,53 @@
+[
+  {
+    "held": 4,
+    "sources": [
+      5,
+      6
+    ],
+    "weight": 0.0,
+    "added": [
+      38,
+      0,
+      186
+    ],
+    "legacy_full_replay_exact": true,
+    "frozen_no_loss_exact": true,
+    "all_main_scores_exact": true,
+    "all_late_features_exact": true
+  },
+  {
+    "held": 5,
+    "sources": [
+      4,
+      6
+    ],
+    "weight": 0.05,
+    "added": [
+      38,
+      0,
+      205
+    ],
+    "legacy_full_replay_exact": true,
+    "frozen_no_loss_exact": true,
+    "all_main_scores_exact": true,
+    "all_late_features_exact": true
+  },
+  {
+    "held": 6,
+    "sources": [
+      4,
+      5
+    ],
+    "weight": 0.2,
+    "added": [
+      39,
+      0,
+      195
+    ],
+    "legacy_full_replay_exact": true,
+    "frozen_no_loss_exact": true,
+    "all_main_scores_exact": true,
+    "all_late_features_exact": true
+  }
+]

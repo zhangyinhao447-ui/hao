@@ -1,0 +1,145 @@
+{
+  "seed": 3407,
+  "held": 4,
+  "sha256": "87717d9ef65f8a9513b45e5e504ab97ece708be918ed75e4968349126b558f79",
+  "signature": {
+    "PHM2010_四组跨刀消融/phm_four.py": "0eb68203d5508c968fed628432f63dde54250a3601a365ac4f0d882d0212b261",
+    "PHM2010_四组跨刀消融/prepared/inputs.json": "2673cbdbc0ad477776a00aa9092afd20a5ab6b96bc0385faf3db5b586da83934",
+    "多机床铣削磨损_M2/四组递进消融/run_comparison.py": "9b99383545f5fbe9a4bc53fff87462a05aa5be975524c2c6041d7ed067e013ef",
+    "多机床铣削磨损_M2/阶段约束张量迁移_八轮实验/shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+    "多机床铣削磨损_M2/run_m2_validation.py": "0f66ea064bb7e225fe64bc8c0b5d9658e4612ed6f9a715ebc8de8674623c424f",
+    "多机床铣削磨损_M1与M3_四组消融/dimensioned_head.py": "cf158dcde4d48522edf039b8b95eaf9177b7891e4cfe5a6dc1b9576379677d3b",
+    "多机床铣削磨损_M2/晚期配对残差与窄带谱/spectral.py": "60572b856bd6230d82adea02aa14e6913b155b0de231fa320ff7920aa31beb6f",
+    "多机床铣削磨损_M2/晚期生成_分类边界修正/boundary.py": "bf3156e144adef49ef12c3c168f0742e5d1a4549844218e7ce02f3c8e09ca384",
+    "多机床铣削磨损_M2/T5早中期误判_仅晚期校正/local_reference.py": "72d447a3eae35215827cc97450e84139a46ea774ffb92978b3fa79387dd0ce0d",
+    "多机床铣削磨损_M2/阶段约束张量迁移_八轮实验/late_generation.py": "480a89a9463676b5e3233337560c7c496cdc205ced05a1b9ad31d8a931174da6",
+    "多机床铣削磨损_M1与M3_四组消融/run.py": "bc9e7f39454d481ff4b6c700cbfa83590122449256585769cdb5fe716d054546",
+    "多机床铣削磨损_M2/阶段约束张量迁移_八轮实验/run_augmentation.py": "445b09428ec3f2c2d4789b3da7c10651eeea3d7246354208facef1451492c559",
+    "多机床铣削磨损_M2/阶段约束张量迁移_八轮实验/run_baselines.py": "3b82af2aeb78a89d9369ed0937b833e1230669b3c9343fc8759e2aaefdda7b53",
+    "多机床铣削磨损_M2/T5早中期误判_仅晚期校正/calibrate.py": "c5f74b05b5578aa6cca9c6eb12c538ad4b62e46938df9bee8f01f2ad7e1086f5",
+    "多机床铣削磨损_M2/完整方案诊断与修正_v1/pair_readout.py": "eba097ac6cbe20c6d525f8ec5845841ff8634a30153d59e49ecfc9d850fbf696",
+    "多机床铣削磨损_M2/全量源刀早晚期生成/run_experiment.py": "827b94ab556999b9af7b4e194963faed4c4a610c29a9488a510f3170212abf56",
+    "多机床铣削磨损_M2/全量源刀早晚期生成/wear_gan.py": "e0f2ec4e5bfa6277627b66fbf81ff18761a5c531f0b8aae96bbfaba43848da11",
+    "多机床铣削磨损_M1/run_m1_own_stage.py": "67a29fb2f1a3c60779a6fbe83d431919cdad5c3ed69af0dcf9d7594d88b607e0",
+    "多机床铣削磨损_M1/run_m1_baseline.py": "6543a878c70e142da1e88c705f51106b190e8362cfe9d05a8a56ce8384407ff8",
+    "多机床铣削磨损_M2/晚期配对残差与窄带谱/train.py": "acd8851c48c1c9000c33bec18c9d9bd5c6973878777303e03516bf1f5ddc326d"
+  },
+  "training": {
+    "generated": [
+      {
+        "donor": 1,
+        "n": 82,
+        "gan": {
+          "parameters": 11979,
+          "critic_parameters": 7842,
+          "steps": 180,
+          "critic_steps": 360,
+          "mono_active_batches": 180,
+          "link_rms": 0.01782277598977089,
+          "loss_final": 0.9624205827713013,
+          "pairs": 2729,
+          "violations": 0,
+          "hinge": 0.0
+        },
+        "paired_spectral": {
+          "donor": 1,
+          "steps": 180,
+          "critic_steps": 360,
+          "parameters": 14955,
+          "generator_loss": 1.814092993736267,
+          "link_rms": 0.0017247048672288656,
+          "noise_flip_rms": 0.01777915470302105,
+          "pairs": 2729,
+          "violations": 0,
+          "hinge": 0.0
+        }
+      },
+      {
+        "donor": 6,
+        "n": 61,
+        "gan": {
+          "parameters": 11979,
+          "critic_parameters": 7842,
+          "steps": 180,
+          "critic_steps": 360,
+          "mono_active_batches": 180,
+          "link_rms": 0.0031244121491909027,
+          "loss_final": 0.1557741016149521,
+          "pairs": 1592,
+          "violations": 1,
+          "hinge": 0.00037810743704551586
+        },
+        "paired_spectral": {
+          "donor": 6,
+          "steps": 180,
+          "critic_steps": 360,
+          "parameters": 14955,
+          "generator_loss": 1.8281681537628174,
+          "link_rms": 0.0006609380943700671,
+          "noise_flip_rms": 0.014614113606512547,
+          "pairs": 1592,
+          "violations": 1,
+          "hinge": 0.0003565380739512891
+        }
+      }
+    ],
+    "full": [
+      {
+        "donor": 1,
+        "n": 82,
+        "gan": {
+          "parameters": 11979,
+          "critic_parameters": 7842,
+          "steps": 180,
+          "critic_steps": 360,
+          "mono_active_batches": 180,
+          "link_rms": 0.017966803163290024,
+          "loss_final": 0.9164548516273499,
+          "pairs": 2729,
+          "violations": 0,
+          "hinge": 0.0
+        },
+        "paired_spectral": {
+          "donor": 1,
+          "steps": 180,
+          "critic_steps": 360,
+          "parameters": 14955,
+          "generator_loss": 1.8121678829193115,
+          "link_rms": 0.0014347622636705637,
+          "noise_flip_rms": 0.017764277756214142,
+          "pairs": 2729,
+          "violations": 0,
+          "hinge": 0.0
+        }
+      },
+      {
+        "donor": 6,
+        "n": 61,
+        "gan": {
+          "parameters": 11979,
+          "critic_parameters": 7842,
+          "steps": 180,
+          "critic_steps": 360,
+          "mono_active_batches": 180,
+          "link_rms": 0.003056906396523118,
+          "loss_final": 0.15237724781036377,
+          "pairs": 1592,
+          "violations": 1,
+          "hinge": 0.00034621385242549786
+        },
+        "paired_spectral": {
+          "donor": 6,
+          "steps": 180,
+          "critic_steps": 360,
+          "parameters": 14955,
+          "generator_loss": 1.7641620635986328,
+          "link_rms": 0.0005094424122944474,
+          "noise_flip_rms": 0.013861668296158314,
+          "pairs": 1592,
+          "violations": 1,
+          "hinge": 0.0003782318367701712
+        }
+      }
+    ]
+  }
+}

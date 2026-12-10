@@ -1,0 +1,6 @@
+{
+  "selected": "boundary_calibrated",
+  "input": "consensus/seven/C6/pred.npz",
+  "source_prediction_sha256": "1f8ec2b0c65abf3af123b773a67f52e84987789bc01d454284b7e5e2859dcb11",
+  "sha256": "86fb21589df441ff3c28316e0d71230ac71dcf9d8811e600d22b6fc1190141da"
+}

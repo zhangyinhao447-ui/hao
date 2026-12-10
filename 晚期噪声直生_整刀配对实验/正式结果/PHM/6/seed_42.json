@@ -1,0 +1,144 @@
+{
+  "dataset": "PHM",
+  "held": 6,
+  "seed": 42,
+  "n_real": 630,
+  "n_test": 315,
+  "late_synthetic": 129,
+  "synthetic_by_stage": [
+    0,
+    0,
+    129
+  ],
+  "donors": [
+    1,
+    4
+  ],
+  "locks": {
+    "geometry": "4e1747535356066d5827766ed944e324957efd854ca7a1208506ae3e720a863e",
+    "plan": "fe0adfe156930f7796895f2a6a26b26e153dabbb599f96f56f4a7d0df4cf620e",
+    "primary": "cac7878494d5f9e7739c34f8f15f61ab9d1039ee0ebacc341e838952ac6bcb82"
+  },
+  "scripts": {
+    "generator.py": "c6c61f4c8c691d22472b6c9d2ab11ba803d7f5a7ffe3088a50ac482662b7d712",
+    "protocol.py": "75aa6b2e5ed2ca475ce3913904b57da5db20961cf0d1e999b064f5344e8cdf8c",
+    "run.py": "54657a32527b99807cffd29a5bc4b524dbc68473acd820d676cab017824b80e4",
+    "实验约定.json": "bba59eb103734689b17e7f06225f2f04e01f9b8caf99eb6191c849155bd868f8"
+  },
+  "original_archive": "e451e7427d7c1c671beb7772f598c56d86725d6b45b7f3e21dcc6e3629d33a61",
+  "original_retraining": {
+    "warm": 0.0,
+    "core": 0.0,
+    "spec": 0.0,
+    "step_mismatch": 0,
+    "direct_mismatch": 0,
+    "final_mismatch": 0
+  },
+  "reference_file_decisions_verified": true,
+  "result": "91fd4685c31c45e4474376e3c4ce320769915a2d55abc1771b76ddbd2b6a0235",
+  "weights": "66dd6d4ca6b583ba27ef3df874a7b052f325a6f41f3f47d97c7cb6ee57414313",
+  "donor_logs": [
+    {
+      "donor": 1,
+      "n": 82,
+      "n_late_real": 163,
+      "core_dim": 96,
+      "warm_loss": 0.18411864340305328,
+      "head_loss": 2.242414951324463,
+      "fixed_noise_force_shuffle_rms": 0.10121563076972961,
+      "fixed_force_noise_flip_rms": 0.19345243275165558,
+      "raw_order": {
+        "pairs": 2747,
+        "violations": 1315,
+        "hinge": 0.5654820271510287
+      },
+      "warm_parameters": 8179,
+      "head_parameters": 8475,
+      "A_warm_loss": -0.4388388991355896,
+      "A_head_loss": 2.057493209838867,
+      "A_pairing": {
+        "intact_rmse": 0.7288540308957423,
+        "shuffled_rmse": 0.8433628887755266,
+        "force_sd_ratio": 0.8328268574078943,
+        "core_sd_ratio": 0.6799911222542107
+      },
+      "B_pairing": {
+        "intact_rmse": 0.2794018978024969,
+        "shuffled_rmse": 0.29081997436009055,
+        "force_sd_ratio": 0.46106667876939317,
+        "core_sd_ratio": 0.13189109878454677
+      },
+      "A_final_order": {
+        "pairs": 2747,
+        "violations": 0,
+        "hinge": 0.00039934233531269055
+      },
+      "B_final_order": {
+        "pairs": 2747,
+        "violations": 1434,
+        "hinge": 0.5867842234755156
+      },
+      "A_steps": {
+        "full": 77,
+        "partial": 1,
+        "rollback": 4
+      },
+      "B_steps": {
+        "full": 82,
+        "partial": 0,
+        "rollback": 0
+      }
+    },
+    {
+      "donor": 4,
+      "n": 47,
+      "n_late_real": 95,
+      "core_dim": 96,
+      "warm_loss": 0.15703971683979034,
+      "head_loss": 2.694371461868286,
+      "fixed_noise_force_shuffle_rms": 0.08790793269872665,
+      "fixed_force_noise_flip_rms": 0.18859916925430298,
+      "raw_order": {
+        "pairs": 982,
+        "violations": 355,
+        "hinge": 0.4970998631423365
+      },
+      "warm_parameters": 8179,
+      "head_parameters": 8475,
+      "A_warm_loss": -0.35783326625823975,
+      "A_head_loss": 2.5529003143310547,
+      "A_pairing": {
+        "intact_rmse": 0.7316111447250588,
+        "shuffled_rmse": 0.8463070954139879,
+        "force_sd_ratio": 0.8961475828282709,
+        "core_sd_ratio": 0.7550803086299765
+      },
+      "B_pairing": {
+        "intact_rmse": 0.44480748121289854,
+        "shuffled_rmse": 0.45025088959239423,
+        "force_sd_ratio": 0.33631861291000836,
+        "core_sd_ratio": 0.1511137533766044
+      },
+      "A_final_order": {
+        "pairs": 982,
+        "violations": 1,
+        "hinge": 0.0010145236356981484
+      },
+      "B_final_order": {
+        "pairs": 982,
+        "violations": 326,
+        "hinge": 0.5085058642262474
+      },
+      "A_steps": {
+        "full": 38,
+        "partial": 2,
+        "rollback": 7
+      },
+      "B_steps": {
+        "full": 47,
+        "partial": 0,
+        "rollback": 0
+      }
+    }
+  ]
+}

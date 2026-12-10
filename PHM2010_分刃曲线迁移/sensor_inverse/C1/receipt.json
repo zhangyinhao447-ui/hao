@@ -1,0 +1,15 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_sensor_inverse.py": "4e2512f6e9f7c80cb292231f79b920c1b362fa062a924ea1985bcd80848bfc7b",
+    "PHM2010_分刃曲线迁移\\inverse_response.py": "44e503295127f0d464edb62714e76663914e08ef7d6b1fc18612db35b9cc89c1",
+    "PHM2010_分刃曲线迁移\\phase_validation.py": "cb63c5107fd234cd17f0231d7b02d1649d2a6fabc40410e76d1660205513737b",
+    "PHM2010_分刃曲线迁移\\paired\\C1\\receipt.json": "017540e4faaf21942fb92179f939e8d96991b017a151f07e9a24f190c7721394",
+    "PHM2010_分刃曲线迁移\\transition\\C1\\receipt.json": "8f7e537449b16e4900f6ab786b5e1ef303ea7ee4ed9f9d99e671152f4db09d35",
+    "PHM2010_分刃曲线迁移\\increments\\C1\\receipt.json": "058f94e42ab915d8b20c8fe429d97d56ca871b83021a0193afc1428b2c413e07"
+  },
+  "outputs": {
+    "lock.json": "9d7d1d494d3cf27cd51b833069a615c402e0460029ed3a609112ede5965d5917",
+    "trace.json": "2fb6441b573cc5b3b361c33968f8a7d5916f23760bfc9cc96de2f4946d438bc1",
+    "pred.npz": "80491b0c24067100dc47674d89a6516d0bf6da9b4eb209d942bbb1af548e1a17"
+  }
+}

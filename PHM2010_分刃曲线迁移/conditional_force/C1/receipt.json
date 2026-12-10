@@ -1,0 +1,14 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_conditional_residual.py": "214872d1d5a030b8925d9040a35a77f960dc2f3315fb94146cb3921d43c58bc3",
+    "PHM2010_分刃曲线迁移\\conditional_residual.py": "e7158af7f11152d69cd3f35f4436f1dfc153f0f2b46dbe18f17011505d6c711f",
+    "PHM2010_分刃曲线迁移\\paired\\C1\\receipt.json": "017540e4faaf21942fb92179f939e8d96991b017a151f07e9a24f190c7721394",
+    "PHM2010_分刃曲线迁移\\transition\\C1\\receipt.json": "8f7e537449b16e4900f6ab786b5e1ef303ea7ee4ed9f9d99e671152f4db09d35",
+    "PHM2010_分刃曲线迁移\\increments\\C1\\receipt.json": "058f94e42ab915d8b20c8fe429d97d56ca871b83021a0193afc1428b2c413e07"
+  },
+  "outputs": {
+    "lock.json": "719d91b69812a3c8c72e000f37ddf8820f4af9f8d0510f62e20f879c1b3e30b5",
+    "trace.json": "3e7c6745a8993573845ecedd12c53def156b30f1fd48477acd5596ecca62b7de",
+    "pred.npz": "80491b0c24067100dc47674d89a6516d0bf6da9b4eb209d942bbb1af548e1a17"
+  }
+}

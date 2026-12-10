@@ -1,0 +1,10 @@
+{
+  "input": "c11f60d197b1c9464139939600194dfe15ae7f4c17c2026baae5456c571d5fcc",
+  "code": "fc515deefc7ef33a32a03dfcae1bdd1a0dfbfc0b53d6c392222c51c5c2bb174e",
+  "outputs": {
+    "som": "dfc72ac3a2e3a622e3a3c84ebe583ee162b9504afa78235ecaf5db0e46bc67fd",
+    "seq": "0f2e89c58f16cb6c1dc399088561f3a22d7e884e940439ebdea123ba5fd02e21",
+    "fft": "7c5491f267cf02542f208629d7d8bc401ba3f56882f1f332c9e748486b2532a5",
+    "raw": "d4244bf716ba450b0fad21362ec1dcbbfdfdb56617e704f4790328066e4c7e75"
+  }
+}

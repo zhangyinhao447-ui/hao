@@ -1,0 +1,23 @@
+{
+  "source": {
+    "PHM2010_\u5207\u524a\u884c\u7a0b\u4e0e\u5206\u754c\\phase_events.py": "be6f3483c9dc5c2c4e507a34a81e37955910c309bc9dc8898dcd48084547a76a",
+    "PHM2010_\u5207\u524a\u884c\u7a0b\u4e0e\u5206\u754c\\engagement.py": "5e3f3a585555b3a570529829a4fa14613727eec689ca1fde316428ef633dc85f",
+    "PHM2010_\u56db\u7ec4\u8de8\u5200\u6d88\u878d\\prepared\\inputs.json": "2673cbdbc0ad477776a00aa9092afd20a5ab6b96bc0385faf3db5b586da83934",
+    "PHM2010_\u56db\u7ec4\u8de8\u5200\u6d88\u878d\\prepared\\waves.npy": "bb4d021bc33e5f7e1fd88ac9e9adf1def2f2298420418cfd64377f030fdf2e20",
+    "PHM2010_\u5206\u5203\u66f2\u7ebf\u8fc1\u79fb\\features\\frequency.npy": "5df00062b480025209c83ef3b85db0f86843cbb7a6864e360f9cf63fff634740"
+  },
+  "output": "d017683d9a1fdf8d7811baac051d604bf82bbd66d683b60d19348598205c5926",
+  "shapes": {
+    "force": [
+      945,
+      2,
+      192
+    ],
+    "acoustic": [
+      945,
+      2,
+      480
+    ]
+  },
+  "original_central_forces_match": true
+}

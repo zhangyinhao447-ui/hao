@@ -1,0 +1,369 @@
+{
+  "support_and_weights": {
+    "center/tail": {
+      "support": 0.2549019607843137,
+      "gain": 0.0,
+      "estimate": [
+        0.24435041707725727,
+        0.6955267281083266
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central",
+          "shape",
+          "linear",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "center/smooth": {
+      "support": 0.2549019607843137,
+      "gain": 0.0,
+      "estimate": [
+        0.24435041707725727,
+        0.6955267281083266
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central",
+          "shape",
+          "linear",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "center/pooled": {
+      "support": 0.2549019607843137,
+      "gain": 1.0,
+      "estimate": [
+        0.25900988178558826,
+        0.6965277919422103
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central",
+          "shape",
+          "linear",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "central_phase/tail": {
+      "support": 0.12745098039215685,
+      "gain": 0.0,
+      "estimate": [
+        0.2375867694566708,
+        0.716730033714159
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central_phase",
+          "shape",
+          "mixed",
+          0.003,
+          "curve"
+        ]
+      ]
+    },
+    "central_phase/smooth": {
+      "support": 0.12745098039215685,
+      "gain": 0.6127450980392157,
+      "estimate": [
+        0.2375867694566708,
+        0.716730033714159
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central_phase",
+          "shape",
+          "mixed",
+          0.003,
+          "curve"
+        ]
+      ]
+    },
+    "central_phase/pooled": {
+      "support": 0.12745098039215685,
+      "gain": 1.0,
+      "estimate": [
+        0.26383870522053987,
+        0.7158277651123197
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central_phase",
+          "shape",
+          "mixed",
+          0.003,
+          "curve"
+        ]
+      ]
+    },
+    "entry/tail": {
+      "support": 0.0196078431372549,
+      "gain": 1.0,
+      "estimate": [
+        0.24495710418744504,
+        0.6784804618390916
+      ],
+      "dominant": [
+        [
+          "entry_force",
+          "shape",
+          "mixed",
+          0.003,
+          "stage"
+        ],
+        [
+          "entry_force",
+          "shape",
+          "mixed",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "entry/smooth": {
+      "support": 0.0196078431372549,
+      "gain": 1.0,
+      "estimate": [
+        0.24495710418744504,
+        0.6784804618390916
+      ],
+      "dominant": [
+        [
+          "entry_force",
+          "shape",
+          "mixed",
+          0.003,
+          "stage"
+        ],
+        [
+          "entry_force",
+          "shape",
+          "mixed",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "entry/pooled": {
+      "support": 0.0196078431372549,
+      "gain": 1.0,
+      "estimate": [
+        0.2521128171452879,
+        0.6710008903963858
+      ],
+      "dominant": [
+        [
+          "entry_force",
+          "shape",
+          "mixed",
+          0.003,
+          "stage"
+        ],
+        [
+          "entry_force",
+          "shape",
+          "mixed",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "force/tail": {
+      "support": 0.12745098039215685,
+      "gain": 0.0,
+      "estimate": [
+        0.24432098407430058,
+        0.6863107947171116
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central",
+          "shape",
+          "linear",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "force/smooth": {
+      "support": 0.12745098039215685,
+      "gain": 0.6127450980392157,
+      "estimate": [
+        0.24432098407430058,
+        0.6863107947171116
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central",
+          "shape",
+          "linear",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "force/pooled": {
+      "support": 0.12745098039215685,
+      "gain": 1.0,
+      "estimate": [
+        0.2553643774625574,
+        0.6837139047972318
+      ],
+      "dominant": [
+        [
+          "central_phase",
+          "shape",
+          "linear",
+          0.003,
+          "curve"
+        ],
+        [
+          "central",
+          "shape",
+          "linear",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "supplemental/tail": {
+      "support": 0.5098039215686274,
+      "gain": 0.0,
+      "estimate": [
+        0.26404465100476754,
+        0.6896113722062905
+      ],
+      "dominant": [
+        [
+          "response_vibration_ae",
+          "amplitude",
+          "linear",
+          0.015,
+          "curve"
+        ],
+        [
+          "response_vibration_ae",
+          "shape",
+          "mixed",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "supplemental/smooth": {
+      "support": 0.5098039215686274,
+      "gain": 0.0,
+      "estimate": [
+        0.26404465100476754,
+        0.6896113722062905
+      ],
+      "dominant": [
+        [
+          "response_vibration_ae",
+          "amplitude",
+          "linear",
+          0.015,
+          "curve"
+        ],
+        [
+          "response_vibration_ae",
+          "shape",
+          "mixed",
+          0.003,
+          "stage"
+        ]
+      ]
+    },
+    "supplemental/pooled": {
+      "support": 0.5098039215686274,
+      "gain": 1.0,
+      "estimate": [
+        0.2662696225344189,
+        0.6888352216440607
+      ],
+      "dominant": [
+        [
+          "response_vibration_ae",
+          "amplitude",
+          "linear",
+          0.015,
+          "curve"
+        ],
+        [
+          "response_vibration_ae",
+          "shape",
+          "linear",
+          0.003,
+          "stage"
+        ]
+      ]
+    }
+  },
+  "generated": {
+    "42": "73ba9eb5798dcc596cc64b82cbe10d80cb719b3dbed63c7342263490e8953151",
+    "2026": "15e6ce3b4276583b1eb215b40f3a40946b2e80c34f96eea2289a558ee81d6fdc",
+    "3407": "8cb473c7b4d433a37ebb320b8055ea3fff48f57c1dc0beae48116626b276dc7d"
+  }
+}

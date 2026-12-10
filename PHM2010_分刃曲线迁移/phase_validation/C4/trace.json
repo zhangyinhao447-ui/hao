@@ -1,0 +1,51 @@
+{
+  "changed": {
+    "real": 0,
+    "42": 0,
+    "2026": 0,
+    "3407": 0
+  },
+  "reliability": {
+    "core/linear": 0.0007171533570390909,
+    "core/curved": -0.040065513466304874,
+    "core/responsive": -0.061894399211575676,
+    "tooth/linear": 0.0510332964195377,
+    "tooth/curved": -0.12973857093080932,
+    "tooth/responsive": -0.04978448608466904
+  },
+  "target_only_fit_knots": {
+    "core/linear": [
+      100,
+      144
+    ],
+    "core/curved": [
+      104,
+      144
+    ],
+    "core/responsive": [
+      104,
+      144
+    ],
+    "tooth/linear": [
+      104,
+      176
+    ],
+    "tooth/curved": [
+      176,
+      272
+    ],
+    "tooth/responsive": [
+      40,
+      80
+    ],
+    "ensemble": [
+      100,
+      172
+    ]
+  },
+  "generated_inputs": {
+    "42": "c055efaf2d1e7a60c849bcfe303580dc5a2743d05954e8b2525eca4de314f8ad",
+    "2026": "d18900fcf2edb618862996657b762aedf837103dbd0f4b62ee5b034def83eef0",
+    "3407": "af73b15dc8ed2f8b50801e68a6e0855a0c058a6fff2cdced177fe37f319d6788"
+  }
+}

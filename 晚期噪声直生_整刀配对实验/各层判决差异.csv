@@ -1,0 +1,13 @@
+﻿数据集,入口,判决不同
+M2,direct,51
+M2,baseline,51
+M2,event_force_resolution,30
+M2,entry_plus_force_resolution,34
+M2,extended_geometry_select,12
+M2,confirmed_primary,12
+PHM,direct,20
+PHM,baseline,0
+PHM,event_force_resolution,0
+PHM,entry_plus_force_resolution,0
+PHM,extended_geometry_select,0
+PHM,confirmed_primary,0

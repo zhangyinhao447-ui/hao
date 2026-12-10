@@ -1,0 +1,42 @@
+{
+  "methods": [
+    "previous",
+    "structured",
+    "calibrated",
+    "absolute",
+    "emissions",
+    "pulse",
+    "history",
+    "ordinal_guard",
+    "metric",
+    "local",
+    "prevalence",
+    "force_control",
+    "contact",
+    "dynamics",
+    "paired",
+    "guarded_paired",
+    "transition",
+    "independent",
+    "increments",
+    "blade_rates",
+    "phase_validation",
+    "profiles_v2",
+    "extrapolation",
+    "sensor_inverse",
+    "relative_wear",
+    "conditional_force"
+  ],
+  "n": 2835,
+  "possible": 2577,
+  "common_wrong": 258,
+  "oracle_selection_only_accuracy": 90.8994708994709,
+  "oracle_one_method_per_tool": 86.38447971781305,
+  "always_wrong_distinct_by_tool": {
+    "1": 3,
+    "4": 83,
+    "6": 0
+  },
+  "source": "逐切次预测.csv.gz",
+  "source_sha256": "c3dcaf01b954ebaba5a21fa8abd441f2339e88532e365832ebad443c997e3211"
+}

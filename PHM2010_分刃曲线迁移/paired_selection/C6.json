@@ -1,0 +1,15 @@
+{
+  "sources": [
+    1,
+    4
+  ],
+  "selected": "paired",
+  "paired_delta": [
+    2.857142857142854,
+    0.6349206349206327
+  ],
+  "selection_inputs_only": {
+    "paired\\C6\\lock.json": "1f9aff009bcff0844a764d021d5b56b59114189fd25b05a030a44477d80ad12a"
+  },
+  "code": "5ca917b429c6e9e42308cc3f3dbe24ed03a6b19ee0ad31a1735f647f4aaf46b2"
+}

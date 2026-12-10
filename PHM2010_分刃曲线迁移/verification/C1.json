@@ -1,0 +1,45 @@
+{
+  "code": "4aa706ba185c0eab6fc53d25f5f7bcbfce6387cd903a87e8b71f8c2a57f7592f",
+  "paired": "33be319c7ea568b62212c1d720e6168695c8c1a4261e1c7d73d9bc0c7ad3c143",
+  "transition": "fee2b609409c8917735728fe1152a2e9dbdd6bb6a8e19332d68fea9f3a8ec07d",
+  "increments": "c72c42c2159dc586d2759a6fcecb1c1df1c79a46a2051173aab3d1eb67628ed6",
+  "blade_rates": "80491b0c24067100dc47674d89a6516d0bf6da9b4eb209d942bbb1af548e1a17",
+  "seed": 846197,
+  "read_target_labels": false,
+  "target_supervision_columns_masked": [
+    [],
+    [
+      "run",
+      "stage_code",
+      "wear"
+    ],
+    [
+      "flute_1",
+      "flute_2",
+      "flute_3"
+    ]
+  ],
+  "ground_truth_used_for_scoring": false,
+  "checks": {
+    "real": {
+      "records": 315,
+      "regenerated_late": 0,
+      "identical": true
+    },
+    "42": {
+      "records": 315,
+      "regenerated_late": 109,
+      "identical": true
+    },
+    "2026": {
+      "records": 315,
+      "regenerated_late": 109,
+      "identical": true
+    },
+    "3407": {
+      "records": 315,
+      "regenerated_late": 109,
+      "identical": true
+    }
+  }
+}

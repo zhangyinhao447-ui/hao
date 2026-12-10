@@ -1,0 +1,134 @@
+{
+  "tools": [
+    4,
+    5,
+    6
+  ],
+  "shots": [
+    8,
+    16,
+    32
+  ],
+  "draws": [
+    42,
+    2026,
+    3407
+  ],
+  "labels": [
+    "early",
+    "middle",
+    "late"
+  ],
+  "labeled_training": "Same two source tools, same sampled six tool/stage cells, 6*k labeled real files.",
+  "primary": "source_selected",
+  "candidates": [
+    "identity__none",
+    "identity__conditional",
+    "identity__pseudo",
+    "mean__none",
+    "mean__conditional",
+    "mean__pseudo",
+    "coral__none",
+    "coral__conditional",
+    "coral__pseudo"
+  ],
+  "alignments": {
+    "identity": {
+      "kind": "identity",
+      "strength": 0.0,
+      "shrinkage": 0.5
+    },
+    "mean": {
+      "kind": "mean",
+      "strength": 1.0,
+      "shrinkage": 0.5
+    },
+    "coral": {
+      "kind": "coral",
+      "strength": 1.0,
+      "shrinkage": 0.5
+    }
+  },
+  "stages": {
+    "none": {
+      "conditional_strength": 0.0,
+      "graph_mixing": 0.0,
+      "pseudo_weight": 0.0,
+      "fraction": 0.5,
+      "iterations": 0
+    },
+    "conditional": {
+      "conditional_strength": 0.25,
+      "graph_mixing": 0.5,
+      "pseudo_weight": 0.0,
+      "fraction": 0.5,
+      "iterations": 2
+    },
+    "pseudo": {
+      "conditional_strength": 0.25,
+      "graph_mixing": 0.5,
+      "pseudo_weight": 0.3,
+      "fraction": 0.5,
+      "iterations": 2
+    }
+  },
+  "transfer": "Fit the previously source-selected M2 Tucker representation, source SVMs and the frozen M2 directional readout using the two source tools. No external-machine weights or records.",
+  "target_access": "Outer UDA uses all 928 anonymous paired mean/core features of the held tool. That same batch is subsequently scored. No target stage, VB, time, processing conditions, file name or target prior is passed to adaptation. No time smoothing.",
+  "method": "Original Data1 3x3 alignment/stage functions. Align source-standardized per-axis means and metric-scaled Tucker cores. Return adapted means to Newtons before the physical readout. Preserve the M2 classifier and directional gate; refit with transformed source and, in pseudo arms only, confidence-weighted labeled-by-model target examples. Only real labeled sources vote as neighbors. Freeze original M2 per-fold rank, C, gamma and gate choices.",
+  "graph_teacher_weight": 0.5,
+  "graph_neighbors": 15,
+  "graph_iterations": 20,
+  "pseudo_mass_cap_fraction": 0.5,
+  "uses_gan": false,
+  "selection": "Use the other sampled source tool as an anonymous target in each direction. After fitting, assess using its budgeted labels. Use Data1 block_score: 0.8 times (0.7 * mean directional macro-F1 + 0.3 * worst directional macro-F1) + 0.2 * worst within-source-stage time-quarter macro-F1. Ties prefer mean F1 then grid order. Lock all 27 choices before fitting outer UDA. Identity is eligible.",
+  "tie_order": "Sort the paired anonymous feature rows by their numerical bytes' SHA256 before Data1 graph and pseudo selection so reproducible ties do not use machining chronology.",
+  "inputs": {
+    "parent_protocol": "eb20020f7cd799d87ec3b2a444e3a300e3df0e5be66295995596f2bd245a7ff7",
+    "features": "ca1295d58e3b325d93896589a18fa2bd60535ec4bd4edc8adc1aefdf9aa0bc8c",
+    "parent_folds": {
+      "T4_k8_s42": "cf0a32a10c3a5e3d470d236441153e47bb35379ad7ab4469340ce97b9bde5adf",
+      "T4_k8_s2026": "f0855694096c2a9bd3bf3291302eac32929bb75b40fa079e1c8176611abe8bdf",
+      "T4_k8_s3407": "29e6a582a89ee9d051e9a8f9d6d4315c8f9e70568afdca8b43c5e86a329e5156",
+      "T4_k16_s42": "77f89dc635a5f29bc577f62396492e6264ece7cb778c5dd4c2173691a4bf57be",
+      "T4_k16_s2026": "0e8f6280b3b51c71b45a90648f1b5059bc851e15dd5b6bc173c432151cc83422",
+      "T4_k16_s3407": "ea4a9a2f37e48fe69355a7874b699696a48468cd80b0197f8c6f3b5c7a29b487",
+      "T4_k32_s42": "a623d90b714ee2516491a10ab1f3911cfeac6154a2991e28a9847d3b72073940",
+      "T4_k32_s2026": "a11331ac5710cea8bf79235e42a9f96954082eb722ed10f13a91802b5ba60471",
+      "T4_k32_s3407": "36ff3d3066e6ffe2ebf67703cbad4d601deb7ee6240ea0b73e08461da300a420",
+      "T5_k8_s42": "3eb4bd25b61324c9c21bb29756d5069740a6b61039d99abd70a1bb71562e4277",
+      "T5_k8_s2026": "0fea77e9334fec029b28e573678fbc2165561acb9f919b00f4fa1c22c9091667",
+      "T5_k8_s3407": "1f84cc8992c1f5c72d7041850b746b67858edc6f00b8b694efcef517888a03c0",
+      "T5_k16_s42": "5eebb7a8220a9cbc14a9e7eac1b10e1a7def133a0f92c18da15ae6434d1c3d0a",
+      "T5_k16_s2026": "79e3378a26c57dae595af593d302f6aad36e2f19a09c6801fa75d715375295e3",
+      "T5_k16_s3407": "5744113cccd00a8f411be623ea2815d166336cc4437e39179fe13cd675b544a4",
+      "T5_k32_s42": "1d7834df4d3e29be07752c1de310eb67cbcff2e724ec535cf190ffa87002493f",
+      "T5_k32_s2026": "4c9a6c6b8d979ba1f866af7d1a6293e4a66230a5be6e3802619c414a5823389a",
+      "T5_k32_s3407": "35289a95f7e15788905db51e7c87e36a727cac8b7a3789f19d4b6107dc1ded3f",
+      "T6_k8_s42": "201dfe72aceb991aeef9483a7e9fb454c519ae4f99d2ae4b1569f7424e7ab499",
+      "T6_k8_s2026": "e21ad48d751016f77c5ff9c4c2ad5ee964967ebf2fa54224f63e5508e31a66bd",
+      "T6_k8_s3407": "d7c47ca9a2307cdc59055617b80e3bc5e115bc5cf93eaf4d42ce7772b894706a",
+      "T6_k16_s42": "ef727cf42195666386536b9cc497cd77a0f0126dfdb9c1e46f4e105089f1380a",
+      "T6_k16_s2026": "08221d7781f9781e8cdb12075bfb3fdc47c8613d3a32709963ee3136cbd9a856",
+      "T6_k16_s3407": "c4897dec0dfe2ff7bda7dbc98e61778d9ec868cab4821e91b52bff9ee7baaa16",
+      "T6_k32_s42": "ae412fefd357668b4317b12cb755e121cca7e7a4a9e3b87628d2d4d67f8616cd",
+      "T6_k32_s2026": "499e95d56f6c60278258ba5bb36d29d5baa692775a3f1a78ef06fb335dc361b0",
+      "T6_k32_s3407": "c8fa278e6630d342673913632a4a6d63f0464a831894737b4fa545772f44f510"
+    }
+  },
+  "implementation": {
+    "run_adaptation.py": "9cd57fc24715d8f98e81b9290a0ac429f9c140e0928b53742c748c61e3783cd5",
+    "m2_adaptation.py": "20b65fdeb586673681b862cc686263fe43af33de63bc3061ca0f3e99c7957199",
+    "mean_readout.py": "2ea992f97058914a272004eed626db18092687fbd45a346d5f8012e1fa2393a9",
+    "m1_state_tucker.py": "44fddf7dc8e4762188647300b3ddf8fd3da178d6a3b220731fe13acb4fb7c569",
+    "m1_sparse_svm.py": "82fce5ba291173d0e11f02233f8475d3557707528c52b70c111bf641fb7b03b6",
+    "m1_slice_gate.py": "9148003d708b9b3cb52474709dd1967c2f519b5fabbd0c562beafa3f98e02405",
+    "m1_directional_gate.py": "860f292f0ed69f4020bb04ae75694cf3a27f0fa9c3d202960af700a5289cc82b",
+    "adaptation_matched_study.py": "c8fc141f12dbc5e634f47d3d8a56fa670744492a5e7dc336f5ce5574d3942856",
+    "feature_adaptation.py": "b53c8a1ef12530a31349c90935d008dd2e2d9f6dd9f91e240dba1637874ddad7",
+    "class_preserving_adaptation.py": "b719a07514239aaf8220efe9d9f5cf9cc8dd3344d72b592d758c595916cfd888",
+    "svm_score_tools.py": "d3457663e67cd6030bd180ea3b32d34d30163e38062f83449e75470260bd4641",
+    "refined_transfer_common.py": "ab93ac413de0606ccaf3ea216963f3dd301aec278b7e95c6e4b494c9add4fe4d",
+    "packet_transfer_common.py": "838143a48dff1645ca50af0bc01c3bd827239b1f55ad298d3b3627b31b8f2235"
+  },
+  "signature": "336d4631fff8b9631e001839f63dd3e7fb492bda875df8d31c41aed8e80a82f2"
+}

@@ -1,0 +1,215 @@
+{
+  "tools": [
+    4,
+    5,
+    6
+  ],
+  "shots_per_source_tool_per_stage": [
+    8,
+    16,
+    32
+  ],
+  "real_draws": [
+    42,
+    2026,
+    3407
+  ],
+  "methods": [
+    "middle_only",
+    "original_svm",
+    "means_logit",
+    "means_lda",
+    "means_knn",
+    "means_linear_svm",
+    "means_rbf_svm",
+    "means_rf",
+    "stats28_logit",
+    "stats28_lda",
+    "stats28_knn",
+    "stats28_linear_svm",
+    "stats28_rbf_svm",
+    "stats28_rf"
+  ],
+  "features": {
+    "means": [
+      "Fx_mean",
+      "Fy_mean",
+      "Fz_mean"
+    ],
+    "stats28": [
+      "Fx_mean",
+      "Fx_std",
+      "Fx_rms",
+      "Fx_mean_abs",
+      "Fx_q05",
+      "Fx_median",
+      "Fx_q95",
+      "Fy_mean",
+      "Fy_std",
+      "Fy_rms",
+      "Fy_mean_abs",
+      "Fy_q05",
+      "Fy_median",
+      "Fy_q95",
+      "Fz_mean",
+      "Fz_std",
+      "Fz_rms",
+      "Fz_mean_abs",
+      "Fz_q05",
+      "Fz_median",
+      "Fz_q95",
+      "force_magnitude_mean",
+      "force_magnitude_std",
+      "force_magnitude_rms",
+      "force_magnitude_mean_abs",
+      "force_magnitude_q05",
+      "force_magnitude_median",
+      "force_magnitude_q95"
+    ]
+  },
+  "input": "One archived central 4096-point stable dynamometer slice per file; source counts are 6*k.",
+  "labels": "Fixed prior per-tool VB turnpoints; held labels are used to score only.",
+  "fitting": "Two sampled source tools validate each other. Mean unweighted three-class macro-F1 selects hyperparameters. Ties use the listed grid order. Refit using the same two sampled source tools together. StandardScaler refitted at each fit except RF.",
+  "rbf_gamma": "gamma_multiplier / feature_dimension after standardization",
+  "grids": {
+    "logit": [
+      {
+        "C": 1.0
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 10.0
+      }
+    ],
+    "lda": [
+      {
+        "shrinkage": "auto"
+      },
+      {
+        "shrinkage": 0.1
+      },
+      {
+        "shrinkage": 0.5
+      }
+    ],
+    "knn": [
+      {
+        "n_neighbors": 3,
+        "weights": "uniform"
+      },
+      {
+        "n_neighbors": 3,
+        "weights": "distance"
+      },
+      {
+        "n_neighbors": 5,
+        "weights": "uniform"
+      },
+      {
+        "n_neighbors": 5,
+        "weights": "distance"
+      },
+      {
+        "n_neighbors": 1,
+        "weights": "uniform"
+      },
+      {
+        "n_neighbors": 1,
+        "weights": "distance"
+      },
+      {
+        "n_neighbors": 9,
+        "weights": "uniform"
+      },
+      {
+        "n_neighbors": 9,
+        "weights": "distance"
+      }
+    ],
+    "linear_svm": [
+      {
+        "C": 1.0
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 10.0
+      }
+    ],
+    "rbf_svm": [
+      {
+        "C": 1.0,
+        "gamma_multiplier": 1.0
+      },
+      {
+        "C": 1.0,
+        "gamma_multiplier": 0.25
+      },
+      {
+        "C": 1.0,
+        "gamma_multiplier": 4.0
+      },
+      {
+        "C": 10.0,
+        "gamma_multiplier": 1.0
+      },
+      {
+        "C": 10.0,
+        "gamma_multiplier": 0.25
+      },
+      {
+        "C": 10.0,
+        "gamma_multiplier": 4.0
+      },
+      {
+        "C": 100.0,
+        "gamma_multiplier": 1.0
+      },
+      {
+        "C": 100.0,
+        "gamma_multiplier": 0.25
+      },
+      {
+        "C": 100.0,
+        "gamma_multiplier": 4.0
+      }
+    ],
+    "rf": [
+      {
+        "min_samples_leaf": 1
+      },
+      {
+        "min_samples_leaf": 2
+      },
+      {
+        "min_samples_leaf": 4
+      }
+    ]
+  },
+  "random_forest": {
+    "n_estimators": 160,
+    "max_features": "sqrt",
+    "random_state": 42
+  },
+  "references": "Always-middle is a constant reference. The historic calibrated mean-force SVM re-executes its original source-only selector and compares every score with its archive.",
+  "aggregation": "Equal weight per held tool, budget and real draw. Confusion counts sum repeated predictions.",
+  "versions": {
+    "python": "3.9.13",
+    "numpy": "2.0.2",
+    "sklearn": "1.6.1"
+  },
+  "sha256": {
+    "run_baselines.py": "e9335d13470bb213eb04e5e74623378682c324109db93616a66d5d45b642ae19",
+    "force_statistics.py": "c6b9e321b30f0a991f9ea623ae56375f7d4504c5ab855dceac8e2e0d51fa0417",
+    "prepared.json": "40bf748807d4f4f41d04b715b610a0acd760b22255783f890d99f8d36b0797ef",
+    "turnpoints.json": "084e91e03a18d1540348c92e476be43e53f54769169fe11146ffaeac26349202",
+    "sample_manifest.csv": "35af47aeda0ee87ddf62d1dd7f295b9aed4ada57a9b537308e00514394839bd0",
+    "protocol.json": "04694895f9b472d64043bd291773f14b0c1eda761c680ccbc09fa042776835b9",
+    "m1_sparse_svm.py": "82fce5ba291173d0e11f02233f8475d3557707528c52b70c111bf641fb7b03b6",
+    "m1_ordinal_force_svm.py": "83ff84bb3ffb94c5447367e6a5ac385186962c6e593826b5ea439ea848427d2a",
+    "mean_data.py": "34fe04de68801456f35d74e6bb9b679a031d8dd2df3c220cc590d48ce2d92d64"
+  }
+}

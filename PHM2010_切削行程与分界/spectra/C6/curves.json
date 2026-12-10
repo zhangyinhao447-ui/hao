@@ -1,0 +1,123 @@
+{
+  "peaks": {
+    "original_force": {
+      "dose_bends": [
+        40,
+        204
+      ],
+      "dose_relative": [
+        136,
+        192
+      ],
+      "difference_local": [
+        40,
+        204
+      ],
+      "difference_ridge": [
+        48,
+        188
+      ],
+      "consensus": [
+        48,
+        196
+      ]
+    },
+    "native_force": {
+      "dose_bends": [
+        40,
+        200
+      ],
+      "dose_relative": [
+        140,
+        196
+      ],
+      "difference_local": [
+        40,
+        204
+      ],
+      "difference_ridge": [
+        52,
+        188
+      ],
+      "consensus": [
+        48,
+        196
+      ]
+    },
+    "original_coupled": {
+      "dose_bends": [
+        52,
+        188
+      ],
+      "dose_relative": [
+        84,
+        128
+      ],
+      "difference_local": [
+        52,
+        212
+      ],
+      "difference_ridge": [
+        40,
+        212
+      ],
+      "consensus": [
+        40,
+        212
+      ]
+    },
+    "native_coupled": {
+      "dose_bends": [
+        48,
+        196
+      ],
+      "dose_relative": [
+        72,
+        112
+      ],
+      "difference_local": [
+        56,
+        212
+      ],
+      "difference_ridge": [
+        52,
+        208
+      ],
+      "consensus": [
+        48,
+        212
+      ]
+    }
+  },
+  "changes": {
+    "original_force": {
+      "real": 0,
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    },
+    "native_force": {
+      "real": 0,
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    },
+    "original_coupled": {
+      "real": 0,
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    },
+    "native_coupled": {
+      "real": 0,
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    }
+  },
+  "generated": {
+    "42": "e451e7427d7c1c671beb7772f598c56d86725d6b45b7f3e21dcc6e3629d33a61",
+    "2026": "25bed99cce427f244e302a958bd91e0a4b78aaf3432a0baa8fadb0c345a456eb",
+    "3407": "28088e837a90ca802a9f37c27a09bbc416b31048fcf197c7881ca273269a1266"
+  }
+}

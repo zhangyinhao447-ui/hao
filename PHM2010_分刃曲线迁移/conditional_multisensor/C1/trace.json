@@ -1,0 +1,27 @@
+{
+  "changed": {
+    "real": 0,
+    "42": 0,
+    "2026": 0,
+    "3407": 0
+  },
+  "peak_knots": {
+    "tree": [
+      124,
+      272
+    ],
+    "linear": [
+      104,
+      204
+    ],
+    "both": [
+      120,
+      212
+    ]
+  },
+  "generated_inputs": {
+    "42": "73ba9eb5798dcc596cc64b82cbe10d80cb719b3dbed63c7342263490e8953151",
+    "2026": "15e6ce3b4276583b1eb215b40f3a40946b2e80c34f96eea2289a558ee81d6fdc",
+    "3407": "8cb473c7b4d433a37ebb320b8055ea3fff48f57c1dc0beae48116626b276dc7d"
+  }
+}

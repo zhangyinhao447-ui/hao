@@ -1,0 +1,42 @@
+{
+  "protocol": "707cd73b8c38ae95bd36dfdd3f82e00452038c98c4a297f85a7905fcd654641c",
+  "selection_file": "baaf702ebd680cd5c2f3d78c55fe55f6ddf7529e95e1983a8243b1bf51be3f58",
+  "folds": {
+    "4": {
+      "sources": [
+        5,
+        6
+      ],
+      "band": 0.25,
+      "quorum": 10,
+      "weight": 0.05,
+      "real_mapping": "7a746af3c709c0bca82910007eec0c53700e8d36b30cc1e172d49716e16aebb3",
+      "source_mean": 91.99102290538278,
+      "source_worst": 91.03988601178492
+    },
+    "5": {
+      "sources": [
+        4,
+        6
+      ],
+      "band": 0.25,
+      "quorum": 15,
+      "weight": 0.5,
+      "real_mapping": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+      "source_mean": 96.51212609447371,
+      "source_worst": 95.98094533578025
+    },
+    "6": {
+      "sources": [
+        4,
+        5
+      ],
+      "band": 0.0,
+      "quorum": 16,
+      "weight": 0.2,
+      "real_mapping": "5e8a7f776a7876f2e954516131fa3835bc71642a60e3b7db7cbe8607af6507b0",
+      "source_mean": 94.89611258113408,
+      "source_worst": 93.53218011635758
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "sources": [
+    4,
+    6
+  ],
+  "source_cross_validation": [
+    {
+      "donor": 4,
+      "known": [
+        60,
+        192
+      ],
+      "predicted": [
+        120,
+        180
+      ]
+    },
+    {
+      "donor": 6,
+      "known": [
+        116,
+        220
+      ],
+      "predicted": [
+        76,
+        172
+      ]
+    }
+  ],
+  "radius": [
+    60,
+    48
+  ],
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_profiles.py": "294f6b129af4c14b7b435f6881998de2eee7fa8626f9094b54b271524c0f1051",
+    "PHM2010_分刃曲线迁移\\phase_validation.py": "cb63c5107fd234cd17f0231d7b02d1649d2a6fabc40410e76d1660205513737b",
+    "PHM2010_分刃曲线迁移\\profile_boundaries.py": "092cf86bf8804a7e2b5b94a200b393bcf0669a74439ddbb50b2540af8cdb77b2",
+    "PHM2010_分刃曲线迁移\\paired\\C1\\receipt.json": "017540e4faaf21942fb92179f939e8d96991b017a151f07e9a24f190c7721394",
+    "PHM2010_分刃曲线迁移\\increments\\C1\\receipt.json": "058f94e42ab915d8b20c8fe429d97d56ca871b83021a0193afc1428b2c413e07"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "ordered_ramps.py": "270ad779d12017899b9725a5b8a5e4e654a9ebd7c4b504fcd2d721c97be22b88",
+    "engagement.py": "5e3f3a585555b3a570529829a4fa14613727eec689ca1fde316428ef633dc85f",
+    "inputs.json": "2673cbdbc0ad477776a00aa9092afd20a5ab6b96bc0385faf3db5b586da83934"
+  },
+  "output": "50ca7e2463bc36b3633d106e2c55a3691059115bb5ffc1408a70fb28d3ba6cff",
+  "cuts": 945,
+  "coverage_error_quantiles": [
+    0.006337154284119606,
+    0.01037357933819294,
+    0.015587534289807086
+  ],
+  "low_load_dynamic_to_central_quantiles": [
+    0.03841940574347973,
+    0.09589595347642899,
+    0.19119147211313264
+  ]
+}

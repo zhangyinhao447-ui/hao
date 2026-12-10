@@ -1,0 +1,17 @@
+{
+  "target_boundary_estimate": [
+    62.78540899386816,
+    174.09080741187995
+  ],
+  "changed": {
+    "real": 4,
+    "42": 4,
+    "2026": 4,
+    "3407": 4
+  },
+  "generated_inputs": {
+    "42": "c055efaf2d1e7a60c849bcfe303580dc5a2743d05954e8b2525eca4de314f8ad",
+    "2026": "d18900fcf2edb618862996657b762aedf837103dbd0f4b62ee5b034def83eef0",
+    "3407": "af73b15dc8ed2f8b50801e68a6e0855a0c058a6fff2cdced177fe37f319d6788"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "held": 4,
+  "masked": [
+    [
+      "run",
+      "stage_code",
+      "wear"
+    ]
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "predictions_and_generator_outputs_identical": true
+}

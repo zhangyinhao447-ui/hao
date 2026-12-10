@@ -1,0 +1,90 @@
+{
+  "sources": [
+    1,
+    6
+  ],
+  "chosen": [
+    "incumbent",
+    0.0
+  ],
+  "candidates": [
+    [
+      "incumbent",
+      0.0
+    ],
+    [
+      "shared",
+      0.5
+    ],
+    [
+      "core/curvature",
+      0.5
+    ],
+    [
+      "tooth/curvature",
+      0.5
+    ],
+    [
+      "shared",
+      2.0
+    ],
+    [
+      "core/curvature",
+      2.0
+    ],
+    [
+      "tooth/curvature",
+      2.0
+    ],
+    [
+      "shared",
+      8.0
+    ],
+    [
+      "core/curvature",
+      8.0
+    ],
+    [
+      "tooth/curvature",
+      8.0
+    ]
+  ],
+  "source_accuracy": [
+    [
+      91.74603174603175,
+      90.47619047619048,
+      87.3015873015873,
+      93.01587301587301,
+      87.3015873015873,
+      79.04761904761905,
+      94.92063492063491,
+      86.03174603174604,
+      76.5079365079365,
+      93.65079365079364
+    ],
+    [
+      95.55555555555556,
+      96.82539682539682,
+      97.46031746031746,
+      93.01587301587301,
+      92.38095238095238,
+      83.4920634920635,
+      93.01587301587301,
+      82.22222222222221,
+      57.460317460317455,
+      93.65079365079364
+    ]
+  ],
+  "proposal": [
+    "tooth/curvature",
+    8.0
+  ],
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_sensor_inverse.py": "4e2512f6e9f7c80cb292231f79b920c1b362fa062a924ea1985bcd80848bfc7b",
+    "PHM2010_分刃曲线迁移\\inverse_response.py": "44e503295127f0d464edb62714e76663914e08ef7d6b1fc18612db35b9cc89c1",
+    "PHM2010_分刃曲线迁移\\phase_validation.py": "cb63c5107fd234cd17f0231d7b02d1649d2a6fabc40410e76d1660205513737b",
+    "PHM2010_分刃曲线迁移\\paired\\C4\\receipt.json": "30351dac42cbdc2a2cd6b6e3e28cb8b3771d9c1c64271164f11dc1114102e8b2",
+    "PHM2010_分刃曲线迁移\\transition\\C4\\receipt.json": "f07dffba48c63d546c9086f1cf090099de551b257cdf4b60325b694552db7221",
+    "PHM2010_分刃曲线迁移\\increments\\C4\\receipt.json": "be6d019e4951b39be2b57d12f2e2f8b8a70a5674ba092f9d80258eab2e3be266"
+  }
+}

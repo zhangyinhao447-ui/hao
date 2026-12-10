@@ -1,0 +1,66 @@
+{
+  "C1": {
+    "optical": {
+      "cut_knots": [
+        41,
+        153
+      ],
+      "width_thresholds_um": [
+        83.63497739333333,
+        100.68761468666666
+      ],
+      "zip_member": "PHM10/data/train/c1/c1_wear.csv",
+      "sha256": "e0d89eb79525dca7a18c7d945412801c9883c0c2570ad3833a8c30b45e74863c",
+      "crc32": "d5d577f0"
+    },
+    "real_source": 630,
+    "real_target": 315,
+    "generated_late": 109,
+    "labels_different_from_fixed_50_175": 33
+  },
+  "C4": {
+    "optical": {
+      "cut_knots": [
+        117,
+        221
+      ],
+      "width_thresholds_um": [
+        91.90835322666668,
+        103.36720813333334
+      ],
+      "zip_member": "PHM10/data/train/c4/c4_wear.csv",
+      "sha256": "91e9a1bc720a9282f7dfd7c80c95ac22ca396166398321a8bc100482b4995ecb",
+      "crc32": "5fe00cf5"
+    },
+    "real_source": 630,
+    "real_target": 315,
+    "generated_late": 143,
+    "labels_different_from_fixed_50_175": 111
+  },
+  "C6": {
+    "optical": {
+      "cut_knots": [
+        61,
+        193
+      ],
+      "width_thresholds_um": [
+        98.81581444333334,
+        127.53504763333335
+      ],
+      "zip_member": "PHM10/data/train/c6/c6_wear.csv",
+      "sha256": "7a80b692fd60a75c71ee4edbba9115cec3052c7d0205376b0ee876ddcc0fee7f",
+      "crc32": "fbd6392c"
+    },
+    "real_source": 630,
+    "real_target": 315,
+    "generated_late": 129,
+    "labels_different_from_fixed_50_175": 27
+  },
+  "同流程仅实测与完整方案预测不同次数": 0,
+  "增加晚期增强的三刀平均准确率变化_百分点": {
+    "42": -0.529100529100532,
+    "2026": 0.6349206349206327,
+    "3407": 0.42328042328043125
+  },
+  "真值与固定50及175切次边界的差异数": 171
+}

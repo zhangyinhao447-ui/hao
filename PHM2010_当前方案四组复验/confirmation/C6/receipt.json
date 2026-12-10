@@ -1,0 +1,18 @@
+{
+  "signature": {
+    "PHM2010_切削行程与分界\\run_confirmation.py": "8b159b1c25649c79c0f8b474f9e0ff29fcaac059f0b6b5e19beb67f6d9257245",
+    "PHM2010_切削行程与分界\\run_ordering.py": "83eecc1b79a7977faa143c60c820f7f47502315e18f1739081110c1d148f84ca",
+    "PHM2010_切削行程与分界\\local_order.py": "6537838854f31d1855177f7895901c954e864b7feef1de92f3bbec5d1fa5c660",
+    "PHM2010_切削行程与分界\\phase_events.json": "dc97da121b11a914c623c1a2e9ebb3c0ef343575daee0cce7631ae9cad98547f",
+    "PHM2010_四组跨刀消融\\prepared\\inputs.json": "2673cbdbc0ad477776a00aa9092afd20a5ab6b96bc0385faf3db5b586da83934",
+    "PHM2010_当前方案四组复验\\duration\\C6\\receipt.json": "baee4be965802cd2905f0ed498336a632b179377d663e0f7243b6d2ae1c8b815",
+    "PHM2010_当前方案四组复验\\ordering\\C6\\receipt.json": "85d6503226e39eb0a2ddb7181cf89a03e2c1901591bd0868d3f64203e330580c",
+    "PHM2010_分刃曲线迁移\\increments\\C6\\receipt.json": "c21f9d6aa0626ad819b9a9a9be06fdf91a98274b7ab6bc18fea7df2b3e226071",
+    "PHM2010_分刃曲线迁移\\paired\\C6\\receipt.json": "0c91fffaa66965b5106501b64df81b0f87945ed17c38cdd00a6bec4f7ab31c67"
+  },
+  "outputs": {
+    "lock.json": "67b4797c6cbf3f0ccaecb51f7cad5e9d4d2ec18ee14905eb53d8825a27b50cb1",
+    "curves.json": "458a8e8731d39de6b8c1cb412aeeafb97f6cf4f3f88ad09fc1d7fe520642c0d6",
+    "predictions.npz": "93df1e88e81108c85907fb322268f4a3ee704960c5893501a6187ef7a4e58be9"
+  }
+}

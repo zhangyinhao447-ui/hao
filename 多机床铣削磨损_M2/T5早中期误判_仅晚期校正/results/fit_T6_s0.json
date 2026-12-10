@@ -1,0 +1,32 @@
+{
+  "sha256": "39f7e3760aefdca0cc141926c7724d501a0b480a83f93ecf42469f36b9ed4bd9",
+  "dependencies": {
+    "archives": {
+      "E": "5e8a7f776a7876f2e954516131fa3835bc71642a60e3b7db7cbe8607af6507b0",
+      "F": "0de143c40e6e58265aae36b01bd624afd96a47d605f228f3024a24d7b3394f71",
+      "G": "8a97b883f881cd9dde6ff5592027181553ba86899494152466ffdb0ad43da637",
+      "H": "bdbdfc2d3b4292862dac1bd76948f27fd8e57a4aa785225e086713bad5740423",
+      "boundary": "50d1f620216f5899d36f9d58acdce3ecfc87ca72749c559ae7f52cd1f9af5b1c"
+    },
+    "lock": "62dc78703438faaa8e7106fb49cc68abd0a5730f79211faa0d62eba0ef163358",
+    "runner": "7cc0f8b425cd20daf02f67f95676a8cadee99aa809531d88413d6b1e345881ec"
+  },
+  "stage_counts": [
+    0,
+    0,
+    195
+  ],
+  "config": {
+    "sources": [
+      4,
+      5
+    ],
+    "band": 0.0,
+    "quorum": 16,
+    "weight": 0.2,
+    "real_mapping": "5e8a7f776a7876f2e954516131fa3835bc71642a60e3b7db7cbe8607af6507b0",
+    "source_mean": 94.89611258113408,
+    "source_worst": 93.53218011635758
+  },
+  "logs": {}
+}

@@ -1,0 +1,65 @@
+{
+  "sha256": "b0526372233cd715a71a92d1bb77d2d5ca99b289da151f26f1c1ff867a388f33",
+  "dependencies": {
+    "locked.json": "a28260527e9b2ac00f361edb8a7ab2a1263bbd23979da85ea3a5f6fe05984795",
+    "run_fix.py": "3e57e20485fa0dd28ba2e0ff19c67dda35d80da6d50d3028c7bc0a61cd42f9a4",
+    "monotone.py": "8e29bd597500aa834a57f132f80db87830970eeab5b2fb77ca10130932b7303e",
+    "pair_readout.py": "eba097ac6cbe20c6d525f8ec5845841ff8634a30153d59e49ecfc9d850fbf696",
+    "late_generation.py": "480a89a9463676b5e3233337560c7c496cdc205ced05a1b9ad31d8a931174da6",
+    "shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+    "baseline_T5.npz": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344"
+  },
+  "logs": {
+    "banks": [
+      {
+        "tool": 4,
+        "n_real_late": 213,
+        "eligible_intervals": 3891,
+        "real_critic_reference_count": 204,
+        "beta": [
+          97.928863308454,
+          2.7354140347511615,
+          0.0
+        ],
+        "t_origin_seconds": 3977.0,
+        "released_label_block_cv_mae": {
+          "1": 3.7616745862553373,
+          "2": 3.7616745862553373
+        },
+        "block_oof_spearman": 0.9722074732494435,
+        "block_oof_mae_um": 3.8090079371620207
+      },
+      {
+        "tool": 6,
+        "n_real_late": 196,
+        "eligible_intervals": 3632,
+        "real_critic_reference_count": 182,
+        "beta": [
+          96.57585183554758,
+          2.6506169926664427,
+          0.011688354987541283
+        ],
+        "t_origin_seconds": 4110.0,
+        "released_label_block_cv_mae": {
+          "1": 1.3693449002762683,
+          "2": 2.7187784305680736
+        },
+        "block_oof_spearman": 0.9769024094354861,
+        "block_oof_mae_um": 2.8828917706660304
+      }
+    ]
+  },
+  "config": {
+    "fraction": 0.35,
+    "shift": 0,
+    "power": 0.0,
+    "rule": "binary",
+    "w": 0.35,
+    "source_tools": [
+      4,
+      6
+    ],
+    "inner_score": 97.1954668523179,
+    "inner_worst": 96.71349537752086
+  }
+}

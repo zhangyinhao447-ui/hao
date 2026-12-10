@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "engagement.py": "5e3f3a585555b3a570529829a4fa14613727eec689ca1fde316428ef633dc85f",
+    "inputs.json": "2673cbdbc0ad477776a00aa9092afd20a5ab6b96bc0385faf3db5b586da83934"
+  },
+  "output": "24ef5b44d3ac6dfe57ff8654624b325e40a52d428966d6b625a2845cca540244",
+  "shape": [
+    945,
+    2,
+    2,
+    11,
+    7,
+    11
+  ],
+  "description": "seven measured channels; each cut observed at four relative dynamic load levels",
+  "exposure_quantiles": [
+    [
+      0.04308095476685568,
+      0.8534936583274559
+    ],
+    [
+      0.12454804959715421,
+      1.1991233945767859
+    ],
+    [
+      0.5261111231499701,
+      1.5151642573242867
+    ]
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "C1": {
+    "target_files": 315,
+    "true_counts": [
+      40,
+      112,
+      163
+    ],
+    "D_vs_real_different": {
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    }
+  },
+  "C4": {
+    "target_files": 315,
+    "true_counts": [
+      116,
+      104,
+      95
+    ],
+    "D_vs_real_different": {
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    }
+  },
+  "C6": {
+    "target_files": 315,
+    "true_counts": [
+      60,
+      132,
+      123
+    ],
+    "D_vs_real_different": {
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    }
+  },
+  "T4": {
+    "target_files": 928,
+    "true_counts": [
+      39,
+      676,
+      213
+    ],
+    "D_vs_real_different": {
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    }
+  },
+  "T5": {
+    "target_files": 928,
+    "true_counts": [
+      39,
+      713,
+      176
+    ],
+    "D_vs_real_different": {
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    }
+  },
+  "T6": {
+    "target_files": 928,
+    "true_counts": [
+      36,
+      696,
+      196
+    ],
+    "D_vs_real_different": {
+      "42": 4,
+      "2026": 0,
+      "3407": 12
+    }
+  }
+}

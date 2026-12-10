@@ -1,0 +1,14 @@
+{
+  "sha_and_source_arrays_verified": 39,
+  "total_windows": 819,
+  "max_score_replay_error": 8.101521498105058e-08,
+  "fixed_errors": 24,
+  "verified_prior": "f5326d59942121d58d1b1e47f1f76286e6813a07f9fd416ac04235bdf079c48e",
+  "late_fraction": 0.22036637931034483,
+  "source_counts": [
+    75,
+    1372,
+    409
+  ],
+  "weight": 0.5
+}

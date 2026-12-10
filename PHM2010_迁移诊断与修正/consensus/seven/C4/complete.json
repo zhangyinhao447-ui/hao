@@ -1,0 +1,15 @@
+{
+  "signature": {
+    "consensus.py": "f60d3f72b6e835629d81b4187c6113890e70234ea8df75932f598c592976795b",
+    "shape_bridge.py": "800e7cf853718b4b729b06da08c5eefe70f9ca43bdf38873093f7b482df62998",
+    "ordinal.py": "0959959434cd6f276b1c3c2f7dc1a7a7a0de1a9d29707731b4e247754222d24b",
+    "common_phm.py": "49f83a8c0520b40935c26b4663246f373329ea5a8d0472af9e6fad07e537df1a",
+    "transfer_fix.py": "5a868071783a8dacbf4fd638f02c3cb0fc1efe5dd2aa3baada27e8e566031594",
+    "lock.json": "868495deb03e437b506f3ae172d0ee3ee36a115df54ab1958b68862c40c38246"
+  },
+  "outputs": {
+    "pred.npz": "a7c922721a2f213c7a2839b8c27add2293934e98cb1d322730c32ebe8a662043",
+    "source_lock.json": "1c2474240a699d31b02df037449f6d79dd6628acc26abc08a1bb822b2dc2cff7",
+    "trace.json": "cafb8474e4bc73a187d239b4573a77b026bdd1723261c0e4b45bbe3d930b6618"
+  }
+}

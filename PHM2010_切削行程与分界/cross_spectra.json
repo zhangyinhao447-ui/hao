@@ -1,0 +1,32 @@
+{
+  "source": {
+    "PHM2010_\u5207\u524a\u884c\u7a0b\u4e0e\u5206\u754c\\spectral_response.py": "3a74bf069b446f6e80a28d90868465922879d379e9523ac617b6a5a2237f1474",
+    "PHM2010_\u56db\u7ec4\u8de8\u5200\u6d88\u878d\\prepared\\inputs.json": "2673cbdbc0ad477776a00aa9092afd20a5ab6b96bc0385faf3db5b586da83934",
+    "PHM2010_\u56db\u7ec4\u8de8\u5200\u6d88\u878d\\prepared\\waves.npy": "bb4d021bc33e5f7e1fd88ac9e9adf1def2f2298420418cfd64377f030fdf2e20",
+    "PHM2010_\u5206\u5203\u66f2\u7ebf\u8fc1\u79fb\\features\\frequency.npy": "5df00062b480025209c83ef3b85db0f86843cbb7a6864e360f9cf63fff634740"
+  },
+  "output": "4fd9659b17c27b09dda723b8e0f479a86c89df61d7aeb89b167361cff50fe82c",
+  "shapes": {
+    "original_force": [
+      945,
+      2,
+      222
+    ],
+    "original_coupled": [
+      945,
+      2,
+      656
+    ],
+    "native_force": [
+      945,
+      2,
+      246
+    ],
+    "native_coupled": [
+      945,
+      2,
+      736
+    ]
+  },
+  "force_25k_equal_to_main": true
+}

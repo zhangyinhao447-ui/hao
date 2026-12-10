@@ -1,0 +1,19 @@
+{
+  "tools": [
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "target_files": 2784,
+  "paired_file_seed_rows": 8352,
+  "weights": "average seeds within tool, then average the three tools equally; real arms fixed",
+  "locked": "a28260527e9b2ac00f361edb8a7ab2a1263bbd23979da85ea3a5f6fe05984795",
+  "ends_and_source_only_labels_checked": true,
+  "checksum_verification": true,
+  "macro_f1_independently_recalculated": true
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "held": 1,
+    "track": "force",
+    "n_target": 315,
+    "all_real_predictions_identical": true,
+    "seed42_retrained": true
+  },
+  {
+    "held": 1,
+    "track": "seven",
+    "n_target": 315,
+    "all_real_predictions_identical": true,
+    "seed42_retrained": false
+  },
+  {
+    "held": 4,
+    "track": "force",
+    "n_target": 315,
+    "all_real_predictions_identical": true,
+    "seed42_retrained": false
+  },
+  {
+    "held": 4,
+    "track": "seven",
+    "n_target": 315,
+    "all_real_predictions_identical": true,
+    "seed42_retrained": false
+  },
+  {
+    "held": 6,
+    "track": "force",
+    "n_target": 315,
+    "all_real_predictions_identical": true,
+    "seed42_retrained": false
+  },
+  {
+    "held": 6,
+    "track": "seven",
+    "n_target": 315,
+    "all_real_predictions_identical": true,
+    "seed42_retrained": false
+  }
+]

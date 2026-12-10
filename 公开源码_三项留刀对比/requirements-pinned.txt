@@ -1,0 +1,12 @@
+keras==3.8.0
+absl-py==2.1.0
+namex==0.0.8
+optree==0.13.1
+rich==13.9.4
+markdown-it-py==3.0.0
+mdurl==0.1.2
+pygments==2.19.2
+h5py==3.13.0
+ml-dtypes==0.5.1
+geomloss==0.2.6
+easydict==1.13

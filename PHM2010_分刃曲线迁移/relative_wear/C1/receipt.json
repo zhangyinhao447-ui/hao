@@ -1,0 +1,13 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_relative_wear.py": "014a391958cdcd0ddd1c4520e491ae35eb5dfb5d1658edb0943b4240b81a157f",
+    "PHM2010_分刃曲线迁移\\relative_wear.py": "6f2e89717fa2fe4829cd0253351bca1c7c6d640a055f0f5a5fa7ab9c38c14cf0",
+    "PHM2010_分刃曲线迁移\\increments\\C1\\receipt.json": "058f94e42ab915d8b20c8fe429d97d56ca871b83021a0193afc1428b2c413e07",
+    "PHM2010_分刃曲线迁移\\paired\\C1\\receipt.json": "017540e4faaf21942fb92179f939e8d96991b017a151f07e9a24f190c7721394"
+  },
+  "outputs": {
+    "lock.json": "72d825a69933afaa3723d4effcfbeab7dfc1d3fc7dac3c4ffd410aefd8281c33",
+    "trace.json": "8c24e02f24164f4ba1b4b9e1a07b196a9817d572356c17fcb613d7b0097abd7b",
+    "pred.npz": "0151a8eaad641cb338c829b6f6438a1b7e98342700b41c1573c6777fcebdf9e0"
+  }
+}

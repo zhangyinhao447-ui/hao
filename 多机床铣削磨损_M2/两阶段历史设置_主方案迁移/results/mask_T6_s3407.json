@@ -1,0 +1,61 @@
+{
+  "held": 6,
+  "seed": 3407,
+  "training": [
+    {
+      "arm": "interpolated_mu",
+      "donor": 4,
+      "steps": 180,
+      "critic_steps": 360,
+      "parameters": 9609,
+      "generator_loss": 3.6739377975463867,
+      "link_rms": 0.0,
+      "noise_flip_rms": 0.0,
+      "pairs": 4585,
+      "violations": 0,
+      "hinge": 0.00033190979013168244
+    },
+    {
+      "arm": "interpolated_mu",
+      "donor": 5,
+      "steps": 180,
+      "critic_steps": 360,
+      "parameters": 9609,
+      "generator_loss": 3.5955567359924316,
+      "link_rms": 0.0,
+      "noise_flip_rms": 0.0,
+      "pairs": 2975,
+      "violations": 2,
+      "hinge": 0.0015191417502136457
+    },
+    {
+      "arm": "first_stage_mu",
+      "donor": 4,
+      "steps": 180,
+      "critic_steps": 360,
+      "parameters": 9609,
+      "generator_loss": 3.6659164428710938,
+      "link_rms": 0.007487914990633726,
+      "noise_flip_rms": 0.0,
+      "pairs": 4585,
+      "violations": 0,
+      "hinge": 0.00039116121266972575
+    },
+    {
+      "arm": "first_stage_mu",
+      "donor": 5,
+      "steps": 180,
+      "critic_steps": 360,
+      "parameters": 9609,
+      "generator_loss": 3.656766653060913,
+      "link_rms": 0.011811298318207264,
+      "noise_flip_rms": 0.0,
+      "pairs": 2975,
+      "violations": 2,
+      "hinge": 0.0014153175597470893
+    }
+  ],
+  "prior_sha256": "6c89befe40fd122e4948c04262d8536e421a7a87bf8c5228b6e148c227d5d938",
+  "code": "8abb1390956643d46a2fbc2f3ca4362e27010b20f251182000de2342b176a869",
+  "sha256": "ed26092626add7bc41573f27a4780a949a9f96321d4ab7f13b33e7da57a4b83e"
+}

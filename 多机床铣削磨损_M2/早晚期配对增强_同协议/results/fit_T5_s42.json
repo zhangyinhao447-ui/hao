@@ -1,0 +1,90 @@
+{
+  "sha256": "75d8e0e759f976bcf5f793a0f3ea9c281f92ac3330af1e567e6c1153bd126379",
+  "protocol": "970e7de474be0a6b3a30515389b552aaf6db105ab8cfcb680aaad7c3e35fa46e",
+  "logs": {
+    "single": [
+      {
+        "donor": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": 0.5777779221534729,
+        "pairs": 144,
+        "violations": 0,
+        "hinge": 0.00225342226466265
+      },
+      {
+        "donor": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": -0.5208038091659546,
+        "pairs": 121,
+        "violations": 0,
+        "hinge": 0.001591096389493616
+      }
+    ],
+    "two": [
+      {
+        "donor": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0007929213461466134,
+        "loss_final": 0.5767719149589539,
+        "pairs": 144,
+        "violations": 0,
+        "hinge": 0.0022363815709074346
+      },
+      {
+        "donor": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0009383618598803878,
+        "loss_final": -0.5236836671829224,
+        "pairs": 121,
+        "violations": 0,
+        "hinge": 0.0016909916228648255
+      }
+    ],
+    "mono": [
+      {
+        "donor": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0008333017467521131,
+        "loss_final": 0.601587176322937,
+        "pairs": 144,
+        "violations": 0,
+        "hinge": 0.001903807133258586
+      },
+      {
+        "donor": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0010793838882818818,
+        "loss_final": -0.5308796167373657,
+        "pairs": 121,
+        "violations": 0,
+        "hinge": 0.0008849176969222632
+      }
+    ]
+  }
+}

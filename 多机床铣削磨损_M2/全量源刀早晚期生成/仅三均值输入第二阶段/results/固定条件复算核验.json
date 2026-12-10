@@ -1,0 +1,47 @@
+[
+  {
+    "held": 4,
+    "sources": [
+      5,
+      6
+    ],
+    "added": [
+      38,
+      0,
+      186
+    ],
+    "weight": 0.0,
+    "legacy_replay_exact": true,
+    "all_main_scores_exact": true
+  },
+  {
+    "held": 5,
+    "sources": [
+      4,
+      6
+    ],
+    "added": [
+      38,
+      0,
+      205
+    ],
+    "weight": 0.05,
+    "legacy_replay_exact": true,
+    "all_main_scores_exact": true
+  },
+  {
+    "held": 6,
+    "sources": [
+      4,
+      5
+    ],
+    "added": [
+      39,
+      0,
+      195
+    ],
+    "weight": 0.2,
+    "legacy_replay_exact": true,
+    "all_main_scores_exact": true
+  }
+]

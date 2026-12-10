@@ -1,0 +1,4 @@
+﻿group,files,min_wear,max_wear,global_favours_early,core_favours_early,median_global_gap,median_core_gap,median_fused_gap,global_majority,core_majority,global_15_both,median_global_early15,median_core_early15,picked_final_early,picked_final_middle
+wrong24,24,15,38,5,2,-0.114174611,-0.1693697375,-0.1220628588,20,1,11,15,3.5,0,0
+correct15,15,3,37,10,13,0.06490187126,0.3676310188,0.1102535595,15,10,10,15,8,3,0
+all_middle,713,39,101,0,3,-1.55003417,-1.519909031,-1.502012652,0,0,0,0,0,0,336

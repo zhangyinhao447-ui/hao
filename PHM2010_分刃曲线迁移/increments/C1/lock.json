@@ -1,0 +1,108 @@
+{
+  "sources": [
+    4,
+    6
+  ],
+  "source_accuracy": [
+    [
+      84.76190476190476,
+      90.47619047619048,
+      89.20634920634922,
+      85.39682539682539,
+      90.47619047619048,
+      89.84126984126985,
+      90.47619047619048,
+      84.12698412698413,
+      88.57142857142857,
+      89.84126984126985,
+      91.74603174603175,
+      85.39682539682539,
+      89.84126984126985
+    ],
+    [
+      73.01587301587301,
+      73.33333333333333,
+      73.33333333333333,
+      72.06349206349206,
+      72.06349206349206,
+      72.06349206349206,
+      72.06349206349206,
+      66.98412698412697,
+      72.06349206349206,
+      72.06349206349206,
+      73.33333333333333,
+      64.44444444444444,
+      70.7936507936508
+    ]
+  ],
+  "options": [
+    [
+      "incumbent",
+      0.0
+    ],
+    [
+      "consensus",
+      0.3
+    ],
+    [
+      "aligned/both",
+      0.3
+    ],
+    [
+      "unregistered/both",
+      0.3
+    ],
+    [
+      "harmonics/both",
+      0.3
+    ],
+    [
+      "consensus",
+      1.0
+    ],
+    [
+      "aligned/both",
+      1.0
+    ],
+    [
+      "unregistered/both",
+      1.0
+    ],
+    [
+      "harmonics/both",
+      1.0
+    ],
+    [
+      "consensus",
+      3.0
+    ],
+    [
+      "aligned/both",
+      3.0
+    ],
+    [
+      "unregistered/both",
+      3.0
+    ],
+    [
+      "harmonics/both",
+      3.0
+    ]
+  ],
+  "selected": [
+    "aligned/both",
+    3.0
+  ],
+  "proposal": [
+    "aligned/both",
+    3.0
+  ],
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_increments.py": "a32e74bc13337bb883b56379d2ea13472a4389dbdc921c21c19caee1a61bb3fd",
+    "PHM2010_分刃曲线迁移\\wear_increments.py": "bf09c4cf903bdf237e529f292a83adffd746dbc6350a0abf9437f3ecee5a8aea",
+    "PHM2010_分刃曲线迁移\\independent_boundaries.py": "07c0825689345a7b858350646136d518d9cd1d4c461ae719d6b08e7aa518b52e",
+    "PHM2010_分刃曲线迁移\\transition_pairs.py": "beca5759ceae8d53148bee43d172b467b694214658aebed9360fc9680e923715",
+    "PHM2010_分刃曲线迁移\\paired\\C1\\receipt.json": "017540e4faaf21942fb92179f939e8d96991b017a151f07e9a24f190c7721394",
+    "PHM2010_分刃曲线迁移\\transition\\C1\\receipt.json": "8f7e537449b16e4900f6ab786b5e1ef303ea7ee4ed9f9d99e671152f4db09d35"
+  }
+}

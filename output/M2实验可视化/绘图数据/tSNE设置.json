@@ -1,0 +1,103 @@
+{
+  "model": "x_res3_42",
+  "sklearn": "1.6.1",
+  "tSNE": {
+    "n_components": 2,
+    "perplexity": 30,
+    "learning_rate": "auto",
+    "max_iter": 1000,
+    "init": "pca",
+    "metric": "euclidean",
+    "method": "barnes_hut",
+    "angle": 0.5,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "inputs": "Source-standardized global means / balanced Tucker core in each held-out fold, before UDA shifts. All real source records and all generated early/late records for seed 42; joint embedding separately per fold and space.",
+  "folds": {
+    "4": {
+      "source_tools": [
+        5,
+        6
+      ],
+      "real_stage_counts": [
+        75,
+        1409,
+        372
+      ],
+      "generated_stage_counts": [
+        38,
+        0,
+        186
+      ],
+      "generated_archive_sha256": "e76ef8b5d7485e5ff629e290e6335104f0272773b308bb8229a4e4afbd98c869",
+      "reference_archive_sha256": "d825f1949b2b1f82913f7a5c75ca351357a9d805ea9e22e2b9d956f6149683b4",
+      "三向力": {
+        "kl_divergence": 0.3544924259185791,
+        "iterations": 1000,
+        "learning_rate": 50.0
+      },
+      "核心": {
+        "kl_divergence": 0.5630751848220825,
+        "iterations": 1000,
+        "learning_rate": 50.0
+      }
+    },
+    "5": {
+      "source_tools": [
+        4,
+        6
+      ],
+      "real_stage_counts": [
+        75,
+        1372,
+        409
+      ],
+      "generated_stage_counts": [
+        38,
+        0,
+        205
+      ],
+      "generated_archive_sha256": "dc4d5a9a19f1bf1365c880b548f1e43db34379b91fe1e0e908e1b900ce556209",
+      "reference_archive_sha256": "f8fa0e56d062d975a16aee57bc3b6920b61cc8ce0f5c420dd6c10848e58c007b",
+      "三向力": {
+        "kl_divergence": 0.37985458970069885,
+        "iterations": 1000,
+        "learning_rate": 50.0
+      },
+      "核心": {
+        "kl_divergence": 0.5849695205688477,
+        "iterations": 1000,
+        "learning_rate": 50.0
+      }
+    },
+    "6": {
+      "source_tools": [
+        4,
+        5
+      ],
+      "real_stage_counts": [
+        78,
+        1389,
+        389
+      ],
+      "generated_stage_counts": [
+        39,
+        0,
+        195
+      ],
+      "generated_archive_sha256": "4eb6521771fa390e37af6cf1aacca327200722970671998ff0cc5bd789a46774",
+      "reference_archive_sha256": "69ce1c52d03566e376b08d91990ca76108b0cf17f1e7829ddb14fbb91301bed8",
+      "三向力": {
+        "kl_divergence": 0.37015819549560547,
+        "iterations": 1000,
+        "learning_rate": 50.0
+      },
+      "核心": {
+        "kl_divergence": 0.5542336106300354,
+        "iterations": 1000,
+        "learning_rate": 50.0
+      }
+    }
+  }
+}

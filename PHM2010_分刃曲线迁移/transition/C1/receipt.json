@@ -1,0 +1,15 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_transition.py": "397658db8321b170ef8986e5ffb2af6cb547e16b16af656394b789352d9b0193",
+    "PHM2010_分刃曲线迁移\\transition_pairs.py": "beca5759ceae8d53148bee43d172b467b694214658aebed9360fc9680e923715",
+    "PHM2010_分刃曲线迁移\\paired_tensor.py": "7b999e2c2fed90d417c8cb17d8c104de8a4060e6bf48eae0b5955fabbe6cbfd8",
+    "PHM2010_分刃曲线迁移\\paired\\C1\\receipt.json": "017540e4faaf21942fb92179f939e8d96991b017a151f07e9a24f190c7721394",
+    "PHM2010_迁移诊断与修正\\revised\\force\\C1\\lock.json": "e584a7557e9720f878ba670d187ff97de007e970e3a3ce28c8d325bb53de840e",
+    "PHM2010_迁移诊断与修正\\safe\\force\\C1\\lock.json": "352a30e43debc39f10748a5020102460e09b715bd893870d27a27aca377727fc"
+  },
+  "outputs": {
+    "lock.json": "ce7f5aaf29ee7f6132d32535e58bc76294780895a5d7b4181f00bf05a59cebc1",
+    "trace.json": "3b1f8dc513fa222bf085fcce5c05920f25e616a5e600786ed0839306e4f4f82b",
+    "pred.npz": "fee2b609409c8917735728fe1152a2e9dbdd6bb6a8e19332d68fea9f3a8ec07d"
+  }
+}

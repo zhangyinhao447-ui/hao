@@ -1,0 +1,22 @@
+{
+  "task": "Two labeled source cutters, one complete anonymous target, three optical-wear stages",
+  "folds": {"M2": [4, 5, 6], "PHM": [1, 4, 6]},
+  "seeds": [42, 2026, 3407],
+  "input": "3 calibrated force channels, central 4096 at 25000 Hz; no run number, wear value or target labels in literature methods",
+  "primary_scores": ["Accuracy", "Macro-F1"],
+  "aggregate": "per cutter per seed first, then equal-weight cutters and seeds",
+  "model_selection": "fixed configurations before opening target scores; LS feature count selected by reciprocal source-cutter validation; no best-target-seed selection",
+  "LS_SOM": {"doi":"10.1109/OJIES.2024.3455264","target_fit":false,"view":"som","epochs":300,"candidate_k":[6,14,29],"correlation":0.9},
+  "CDAGAN": {"doi":"10.1016/j.ymssp.2024.111288","target_fit":true,"view":"fft","epochs":60,"batch_per_source":64,"lr":0.0004,"generated_for_classifier":"late only, ceil(source late count / 2)","classifier_epochs":35},
+  "FAADG": {"doi":"10.1007/s10845-025-02685-3","target_fit":false,"view":"raw","epochs":75,"batch_per_source":96,"lr":0.001,"domain_loss":0.2,"covariance_loss":1.0,"margin_loss":0.5,"beta_mix":0.4},
+  "RAHAN": {"doi":"10.1016/j.jmsy.2023.12.003","target_fit":true,"view":"raw","epochs":75,"batch_per_source":96,"lr":0.001,"domain_loss":0.3,"lmmd_loss":0.5},
+  "Cai_MFSAN": {"doi":"10.3390/s25061742","target_fit":true,"view":"seq","epochs":100,"batch_per_source":32,"lr":0.0008,"weight_decay":0.00005,"warmup_epochs":15,"projections":320},
+  "local_adaptations": {
+    "LS_SOM":"65 time, undecimated db1/db3, STFT descriptors per force axis; hexagonal batch SOM; fixed candidate sizes restricted to available decorrelated features",
+    "CDAGAN":"two labeled source cutters and one anonymous target; 512-bin three-axis amplitude spectrum; shared CNN, frequency attention, conditional spectral generator, domain-specific input adapters, source-source and source-target covariance matching. Compact layers. A fresh classifier trained on real source and late generated spectra implements the common late-only comparison.",
+    "FAADG":"three-axis force waveform after anti-aliased decimation; compact 1D backbone; cross-donor interpolations, soft labels and additive cosine-margin classification on augmented features; explicit local choices for margin and weights",
+    "RAHAN":"same anti-aliased 512-point three-channel waveform; pooled source domain, residual attention CNN, gradient-reversal domain adversary, class-conditional multikernel LMMD",
+    "Cai_MFSAN":"12 consecutive windows, 11 features per force axis, 33 channels; authors' two encoders, separate heads, 320 SWD directions. Projectors and flattening dimension adapted to three sensors.",
+    "common":"No original-paper reported accuracy is imported. Domain labels are source-cutter identity only; target-domain batch membership is available only for UDA. Actual tool labels and budgets from the current full-source experiment."
+  }
+}

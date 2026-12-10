@@ -1,0 +1,19 @@
+{
+  "sha256": "d149ee79d3d6816a38df66c8ceb63f11a907fb67d64fddb2c154e2cb028aaed4",
+  "training_rows": 315,
+  "sources": [
+    6
+  ],
+  "test_rows": 315,
+  "seed": 3407,
+  "seconds": 194.2,
+  "epochs": [
+    5,
+    10,
+    20,
+    40,
+    70,
+    100,
+    140
+  ]
+}

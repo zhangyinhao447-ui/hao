@@ -1,0 +1,20 @@
+{
+  "sha256": "c9a62e8a86ec33f71350dbbfbeb8a788dd08b50b4427048c9b70e71cbc766882",
+  "identity": {
+    "seed": 3407,
+    "train_ids": "236f2aa15bccb88bfeacdd1c8de609a88ca67317a03da2d51b36543109763994",
+    "target_ids": "8c0226d54dd40aebcecc9f19562f55974e8768d527755bbc1e62309ed7a5b392",
+    "labels_sha": "ee2931ce26a663c7adb8793fde55d2e226716fc9269af198e8ef0186ca9f35ec",
+    "input_sha": "bb4d021bc33e5f7e1fd88ac9e9adf1def2f2298420418cfd64377f030fdf2e20",
+    "upstream_sha": "e48c16b9b9b122d3794638d4e01303396c2db76f44b561b6cd6b21331035d940",
+    "source": [
+      1,
+      4
+    ],
+    "grid": [
+      3
+    ]
+  },
+  "model_sha": "5a4a11b64f36bcf3bb4283350ac237221f6da28cb3ecb73dba59da6ac0b675c0",
+  "seconds": 24.8
+}

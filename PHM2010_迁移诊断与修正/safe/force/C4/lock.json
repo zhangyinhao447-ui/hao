@@ -1,0 +1,43 @@
+{
+  "sources": [
+    1,
+    6
+  ],
+  "source_widths": [
+    [
+      0.12698412698412698,
+      0.35555555555555557,
+      0.5174603174603175
+    ],
+    [
+      0.19047619047619047,
+      0.41904761904761906,
+      0.3904761904761905
+    ]
+  ],
+  "source_jackknife_min": [
+    0.12698412698412698,
+    0.22857142857142856,
+    0.38095238095238093
+  ],
+  "allowed_min": [
+    0.08465608465608465,
+    0.19393939393939394,
+    0.2874671340929009
+  ],
+  "examined": [
+    {
+      "candidate": "registered",
+      "observed_rank_fractions": [
+        0.15873015873015872,
+        0.4,
+        0.44126984126984126
+      ],
+      "supported": true
+    }
+  ],
+  "selected": "registered",
+  "code": "dc6742666bed29cab70753981a33b10a1d9bfacf8535a7c98b55dcfb10a9476c",
+  "primary_trace_sha256": "3f1ffc6d2872cf6d80e261d5a7ef7a602ccfa26f94df9ea2dbba6a949b302b65",
+  "backup_trace_sha256": "a6775569f1c34ceb0cf57ec6d32c36020300f78efd1805a99fa7e6bfb01a6b21"
+}

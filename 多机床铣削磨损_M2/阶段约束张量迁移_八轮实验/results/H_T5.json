@@ -1,0 +1,144 @@
+{
+  "sha256": "4994e036e3f9e7b7b08dfe73d58f5770c888e77f27f8fbcde0c62d70e3cd5d9d",
+  "dependencies": {
+    "mapping": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+    "code": {
+      "run_augmentation.py": "445b09428ec3f2c2d4789b3da7c10651eeea3d7246354208facef1451492c559",
+      "late_generation.py": "480a89a9463676b5e3233337560c7c496cdc205ced05a1b9ad31d8a931174da6",
+      "shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+      "wear_gan.py": "e0f2ec4e5bfa6277627b66fbf81ff18761a5c531f0b8aae96bbfaba43848da11",
+      "m1_paired_residual_gan.py": "4dc6f94d51e5b4e5fca407e9e45b6921e07cc1ca3fc100dd46207a9e8c9ac0fe"
+    },
+    "F": "dfd160897b8edb5d9a48267b087411a492f7047e50ac002f60f0511c9f158cec",
+    "G": "c2a1c74662986748798e8f7c758da251f8546048bdce32de7771e309ce9564a7"
+  },
+  "sources": [
+    {
+      "tool": 4,
+      "n_real_late": 213,
+      "eligible_intervals": 3891,
+      "real_critic_reference_count": 204,
+      "beta": [
+        97.928863308454,
+        2.7354140347511615,
+        0.0
+      ],
+      "t_origin_seconds": 3977.0,
+      "released_label_block_cv_mae": {
+        "1": 3.7616745862553373,
+        "2": 3.7616745862553373
+      },
+      "block_oof_spearman": 0.9728385658531029,
+      "block_oof_mae_um": 3.743659475280388
+    },
+    {
+      "tool": 6,
+      "n_real_late": 196,
+      "eligible_intervals": 3632,
+      "real_critic_reference_count": 182,
+      "beta": [
+        96.57585183554758,
+        2.6506169926664427,
+        0.011688354987541283
+      ],
+      "t_origin_seconds": 4110.0,
+      "released_label_block_cv_mae": {
+        "1": 1.3693449002762683,
+        "2": 2.7187784305680736
+      },
+      "block_oof_spearman": 0.9795349485257042,
+      "block_oof_mae_um": 2.6954014287145425
+    }
+  ],
+  "fake_counts": [
+    0,
+    0,
+    205
+  ],
+  "logs": {
+    "mono_42": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.00488359946757555,
+        "loss_final": 0.21927927434444427,
+        "pairs": 4542,
+        "violations": 1,
+        "hinge": 0.0003707184916468287
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.003720482112839818,
+        "loss_final": 0.32566148042678833,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.0002396023869242498
+      }
+    ],
+    "mono_2026": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0036841307301074266,
+        "loss_final": -0.7169557809829712,
+        "pairs": 4542,
+        "violations": 1,
+        "hinge": 0.0003494689604084694
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.004413679242134094,
+        "loss_final": 0.08710503578186035,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.00026829483469300837
+      }
+    ],
+    "mono_3407": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.00140692840795964,
+        "loss_final": -0.007379021495580673,
+        "pairs": 4542,
+        "violations": 0,
+        "hinge": 0.00038813613054873385
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.002742874203249812,
+        "loss_final": 0.1840546876192093,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.00024390733495272001
+      }
+    ]
+  }
+}

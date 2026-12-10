@@ -1,0 +1,22 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_stage.py": "c209ab5ab0741f4897bdbe726647a39c6637d01be2e9146807c5902d7a0aeaf1",
+    "PHM2010_分刃曲线迁移\\stage_tensor.py": "cae545cd6229b1af2a2b38925b5b899619653261cb99ad04d1539ccc2d268eed",
+    "PHM2010_分刃曲线迁移\\run_curve.py": "13d64c984e43839c1bc96211e3b5cd49e4b86e935579e4746da977729d55ece1",
+    "PHM2010_分刃曲线迁移\\curve_evidence.py": "e4a2c97c15d90418281442cba7ba0151411e66573f66d5eb060a82912fd47f4a",
+    "PHM2010_分刃曲线迁移\\features\\modulation.json": "ee4c3212b4d1e6118033a1cdab5e496d34e40a71247b4c0edbf46a0869a28ce3",
+    "PHM2010_分刃曲线迁移\\features\\geometry.json": "330b033c0b52645625f2be3cc203fc8badeb615ba0aa5971c4f79433aff36b17",
+    "PHM2010_迁移诊断与修正\\revised\\force\\C4\\lock.json": "43e5d883a574290b5a947e398f37077e1f7abd622337037f67c646536368064a"
+  },
+  "outputs": {
+    "lock.json": "c9978cd60fe8bbea9db013bd0389294d0356d7844e35724daf1dec25aa7635f1",
+    "trace.json": "93b4c94507293d2bb888e20ff532068223ff352917daacf0ebf254886048187f",
+    "pred.npz": "3c66a4306f5354f0e6735cdaa0062b7b8f537ccb2e6ada2f06d0fb42b5040d17",
+    "features_42.npz": "059a1794d39ca29899ba1bb7cc576bbeb0e44daa959bb93b283c52b6fcd3b9b7",
+    "features_2026.npz": "c0817a5e4d3fb6f16fb342233045ed9396a8f3d6af00f7d340728e2d9dd24a54",
+    "features_3407.npz": "e7b9fa4d07f5ea7c9ee5858a8be93812c3791db62ab488bacd643f85d9fbaebc",
+    "train_42.json": "dc61f2a751e1b5e21cb9eff0099c434b2d9451f17cea209afe53709e5cbf81e5",
+    "train_2026.json": "537e3e8d34ddee70c15c952bfcc58a3235eb7de386b01a303694f88acbda943d",
+    "train_3407.json": "66b79e7d97dd29349e37f4af833d42cdbfd746e0cd277ec5b561134b6138731c"
+  }
+}

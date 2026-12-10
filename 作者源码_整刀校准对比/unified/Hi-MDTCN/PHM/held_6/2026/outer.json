@@ -1,0 +1,14 @@
+{
+  "sha256": "baad1e0c6c8955ef1666eff87c0eb6dd4759aa4f256f667131aac75fd6e8e1c0",
+  "epochs": [
+    15
+  ],
+  "seed": 2026,
+  "train_ids_sha256": "236f2aa15bccb88bfeacdd1c8de609a88ca67317a03da2d51b36543109763994",
+  "n_train": 630,
+  "labeled_tools": [
+    1,
+    4
+  ],
+  "code": "a73bf72c727cf90455c353948ddc0667305e5030563724847d5dfc3ca46dac58"
+}

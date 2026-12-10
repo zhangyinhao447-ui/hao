@@ -1,0 +1,117 @@
+{
+  "sha256": "f4b3672cee3626fb64c65946eac4c32f10363126f94ee638ae38359efc70329a",
+  "dependencies": {
+    "archives": {
+      "E": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+      "F": "dfd160897b8edb5d9a48267b087411a492f7047e50ac002f60f0511c9f158cec",
+      "G": "c2a1c74662986748798e8f7c758da251f8546048bdce32de7771e309ce9564a7",
+      "H": "4994e036e3f9e7b7b08dfe73d58f5770c888e77f27f8fbcde0c62d70e3cd5d9d",
+      "boundary": "15ffec65217f0544eb141b1f2d35ab373add1197aaef77c294e3c918365fff6d"
+    },
+    "lock": "62dc78703438faaa8e7106fb49cc68abd0a5730f79211faa0d62eba0ef163358",
+    "runner": "7cc0f8b425cd20daf02f67f95676a8cadee99aa809531d88413d6b1e345881ec"
+  },
+  "stage_counts": [
+    0,
+    0,
+    205
+  ],
+  "config": {
+    "sources": [
+      4,
+      6
+    ],
+    "band": 0.25,
+    "quorum": 15,
+    "weight": 0.5,
+    "real_mapping": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+    "source_mean": 96.51212609447371,
+    "source_worst": 95.98094533578025
+  },
+  "logs": {
+    "single": [
+      {
+        "donor": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": -0.011422209441661835,
+        "pairs": 4542,
+        "violations": 1,
+        "hinge": 0.0003914218853985114
+      },
+      {
+        "donor": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": 0.1808309257030487,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.0002450481347826311
+      }
+    ],
+    "two": [
+      {
+        "donor": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0013878339668735862,
+        "loss_final": -0.005413570441305637,
+        "pairs": 4542,
+        "violations": 0,
+        "hinge": 0.00038902382702795985
+      },
+      {
+        "donor": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.002667807973921299,
+        "loss_final": 0.19203874468803406,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.0002446531499978798
+      }
+    ],
+    "mono": [
+      {
+        "donor": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.00140692840795964,
+        "loss_final": -0.007379021495580673,
+        "pairs": 4542,
+        "violations": 0,
+        "hinge": 0.00038813613054873385
+      },
+      {
+        "donor": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.002742874203249812,
+        "loss_final": 0.1840546876192093,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.00024390733495272001
+      }
+    ]
+  }
+}

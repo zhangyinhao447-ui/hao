@@ -1,0 +1,33 @@
+{
+  "source_only_inner_gan_fits": 18,
+  "fold_seed_cells": 9,
+  "real_files": 2784,
+  "file_seed_rows": 8352,
+  "synthesis_position_seed_pairs": 1758,
+  "adjusted_cores": 1650,
+  "original_to_revised_flips": 12,
+  "protected_to_original_flips": 0,
+  "waveform_files": 15,
+  "waveform_axes": 45,
+  "previous_controls_reproduced": true,
+  "output_hashes": {
+    "boundary_T4_s42.npz": "fb64aa9f587d5b8cbf4f2f20be601341276498f15536ba69f3450c55a1e42af9",
+    "boundary_T4_s2026.npz": "b466ede2eb5beea10c24ed15c0337e2e91418504b642c0c9d9da3833c2d35659",
+    "boundary_T4_s3407.npz": "e02b43af1956f2598af58285d8ecae0781d90303928934963e879644d589003d",
+    "boundary_T5_s42.npz": "de09d8336f68d20123c693d8b8c15ad2e3943ae2f89d6cb9e8eda60375f97866",
+    "boundary_T5_s2026.npz": "df8a06e124dd7a8942a71975371d3f1a3c8833ebd76328c4a965604de8ada2d7",
+    "boundary_T5_s3407.npz": "d1207304308ea9ec00309811015adc51a65e240dfa38da60a6c6034ea8fa05cf",
+    "boundary_T6_s42.npz": "e0df4f23e096445c0275e93c30c9ff1bc58babe01909e69d05ed9706a73ae29f",
+    "boundary_T6_s2026.npz": "70a6a541ff35f9c7e420394a3e58092058a949d88bbfad4de11f22fd5fe0f6f9",
+    "boundary_T6_s3407.npz": "29624babe34de5c0bf703d81bc543cebf936da2dbe997ec0bc6d24ca0f507926"
+  },
+  "code": {
+    "boundary.py": "bf3156e144adef49ef12c3c168f0742e5d1a4549844218e7ce02f3c8e09ca384",
+    "check_waves.py": "392faa055ade247c808e17a9161a91ef9de3d77c0d7b4d7e2c59f810fd5720f2",
+    "evaluate.py": "edd99595db9a1843d3f0f748384cd074148faad5f711568b3b22cc66def503cf",
+    "fit_outer.py": "bff435ac481022062841a32d47608b0ac57abe38a8eaec17e6455ecb742b931f",
+    "plot_margins.py": "db6b7f50641ccb30c6a7c9c4f5b92892087ee5883ab8f63cc919e1395cbe0799",
+    "run.py": "080083962080af8267fa6b857e9aa5fdce67e10ca4cf5ab58bd1b860b5434beb",
+    "validate_sources.py": "c6b663644fbd4b10bbcef246d6d418f0c5e19873257e7bf70db0ffc0bd8b2335"
+  }
+}

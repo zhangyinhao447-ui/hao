@@ -1,0 +1,7242 @@
+[
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 2,
+      "mean_config": [
+        "statistics",
+        10.0,
+        0.25,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 8,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            21,
+            27,
+            33,
+            39,
+            45,
+            51,
+            57
+          ],
+          "ids_high": [
+            1,
+            19,
+            38,
+            49
+          ],
+          "offset_low": [
+            0.0,
+            0.05,
+            0.0,
+            0.0,
+            0.05,
+            -0.05,
+            0.0,
+            0.05,
+            0.0,
+            0.0
+          ],
+          "offset_high": [
+            0.0,
+            0.0,
+            0.22,
+            -0.05
+          ]
+        },
+        "rbf": [
+          144,
+          171,
+          198,
+          234
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.0,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.0881511111948296,
+        "aux_gap": 0.8492669144193399,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06013316352315558,
+          "aux_gap": 1.0730009852303177,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.8492669144193399,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.8492669144193399,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.8492669144193399,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.8492669144193399,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.8492669144193399,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.0881511111948296,
+        "aux_gap": 0.9587670721895543,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06013316352315558,
+          "aux_gap": 0.9587670721895543,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.9587670721895543,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.9587670721895543,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.9587670721895543,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.9587670721895543,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.0881511111948296,
+          "aux_gap": 0.9587670721895543,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.5
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 8,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            7,
+            13,
+            22,
+            31,
+            37,
+            51,
+            57
+          ],
+          "ids_high": [
+            3,
+            8,
+            15,
+            21,
+            27,
+            33,
+            45,
+            50,
+            57
+          ],
+          "offset_low": [
+            0.0,
+            0.12,
+            0.12,
+            0.05,
+            0.05,
+            0.05,
+            -0.05,
+            0.0
+          ],
+          "offset_high": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.12,
+            0.0
+          ]
+        },
+        "rbf": [
+          144,
+          225
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.0,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.09066079251240991,
+        "aux_gap": 0.5403854232961258,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06330324737154412,
+          "aux_gap": 0.816404586349029,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.5403854232961258,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.5403854232961258,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.5403854232961258,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.5403854232961258,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.5403854232961258,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.09066079251240991,
+        "aux_gap": 0.4726545938740799,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06330324737154412,
+          "aux_gap": 0.8399170077729556,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.4726545938740799,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.4726545938740799,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.4726545938740799,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.4726545938740799,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.09066079251240991,
+          "aux_gap": 0.4726545938740799,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 8,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            21,
+            27,
+            33,
+            37,
+            45,
+            51,
+            57
+          ],
+          "ids_high": [
+            3,
+            16,
+            27,
+            45,
+            57
+          ],
+          "offset_low": [
+            -0.05,
+            0.0,
+            -0.05,
+            -0.05,
+            0.0,
+            -0.05,
+            0.05,
+            0.0,
+            -0.05,
+            -0.05
+          ],
+          "offset_high": [
+            0.05,
+            0.0,
+            0.12,
+            0.22,
+            0.05
+          ]
+        },
+        "rbf": [
+          217
+        ],
+        "ordinal_fraction": 0.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 0.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.4,
+        "aux_gap": 0.9250039905430706,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.4,
+          "aux_gap": 1.1796214509942282,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.9250039905430706,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.9250039905430706,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.9250039905430706,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.9250039905430706,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.9250039905430706,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.4,
+        "aux_gap": 0.6496242320312979,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.4,
+          "aux_gap": 1.0497783525741224,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.6496242320312979,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.6496242320312979,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.6496242320312979,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.6496242320312979,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.6496242320312979,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          1.0,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 16,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            15,
+            23,
+            38,
+            51,
+            59
+          ],
+          "ids_high": [
+            1,
+            14,
+            19,
+            48,
+            55
+          ],
+          "offset_low": [
+            -0.12,
+            -0.12,
+            0.0,
+            0.0,
+            -0.12,
+            -0.05
+          ],
+          "offset_high": [
+            0.0,
+            0.12,
+            0.0,
+            0.22,
+            0.0
+          ]
+        },
+        "rbf": [
+          113,
+          167,
+          233
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.0,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.10504608863699763,
+        "aux_gap": 1.032271771293158,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.0321247986121741,
+          "aux_gap": 1.1990794022980444,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.032271771293158,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.032271771293158,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.032271771293158,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.032271771293158,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.032271771293158,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.10504608863699763,
+        "aux_gap": 1.1661974265662556,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.0321247986121741,
+          "aux_gap": 1.1661974265662556,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.1661974265662556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.1661974265662556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.1661974265662556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.1661974265662556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.10504608863699763,
+          "aux_gap": 1.1661974265662556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          1.0,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 16,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            22,
+            27,
+            33,
+            37,
+            51,
+            57
+          ],
+          "ids_high": [
+            3,
+            8,
+            23,
+            30,
+            43,
+            57
+          ],
+          "offset_low": [
+            0.0,
+            0.05,
+            0.0,
+            0.05,
+            0.12,
+            -0.05,
+            0.05,
+            -0.05,
+            0.0
+          ],
+          "offset_high": [
+            0.0,
+            0.0,
+            -0.05,
+            0.22,
+            -0.05,
+            -0.05
+          ]
+        },
+        "rbf": [
+          117,
+          140,
+          164,
+          198,
+          217
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 0.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.15511297457894052,
+        "aux_gap": 0.7952086064762194,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.09068830019296509,
+          "aux_gap": 0.9944408323729835,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.7952086064762194,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.7952086064762194,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.7952086064762194,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.7952086064762194,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.7952086064762194,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.15511297457894052,
+        "aux_gap": 0.6551931781619038,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.09068830019296509,
+          "aux_gap": 0.9478171398750075,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.6551931781619038,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.6551931781619038,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.6551931781619038,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.6551931781619038,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.15511297457894052,
+          "aux_gap": 0.6551931781619038,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 16,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            5,
+            17,
+            21,
+            36,
+            53,
+            59
+          ],
+          "ids_high": [
+            4,
+            6,
+            17,
+            21,
+            25,
+            33,
+            45,
+            52,
+            57
+          ],
+          "offset_low": [
+            0.0,
+            0.0,
+            -0.12,
+            -0.22,
+            -0.05,
+            0.0
+          ],
+          "offset_high": [
+            -0.12,
+            0.12,
+            -0.12,
+            -0.12,
+            0.12,
+            0.0,
+            0.0,
+            0.05,
+            -0.12
+          ]
+        },
+        "rbf": [
+          167,
+          194
+        ],
+        "ordinal_fraction": 0.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 0.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.05
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.13928921453304338,
+        "aux_gap": 0.6846553182443538,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "positive_source_gain",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.04295585674214769,
+          "aux_gap": 0.856697294059795,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13928921453304338,
+          "aux_gap": 0.6846553182443538,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13928921453304338,
+          "aux_gap": 0.6846553182443538,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13928921453304338,
+          "aux_gap": 0.6846553182443538,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13928921453304338,
+          "aux_gap": 0.6846553182443538,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.13928921453304338,
+          "aux_gap": 0.6846553182443538,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 2,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.04295585674214769,
+        "aux_gap": 0.5330160730531277,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "positive_source_gain",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.04295585674214769,
+          "aux_gap": 0.8210216104889091,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.04295585674214769,
+          "aux_gap": 0.5330160730531277,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.04295585674214769,
+          "aux_gap": 0.5330160730531277,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.04295585674214769,
+          "aux_gap": 0.5330160730531277,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.04295585674214769,
+          "aux_gap": 0.5330160730531277,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.04295585674214769,
+          "aux_gap": 0.5330160730531277,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 1,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          1.0,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 32,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            15,
+            23,
+            38,
+            53,
+            59
+          ],
+          "ids_high": [
+            2,
+            6,
+            21,
+            33,
+            44,
+            51,
+            56
+          ],
+          "offset_low": [
+            -0.12,
+            -0.05,
+            0.0,
+            0.0,
+            -0.05,
+            0.0
+          ],
+          "offset_high": [
+            -0.05,
+            0.0,
+            0.22,
+            0.0,
+            0.0,
+            -0.05,
+            -0.12
+          ]
+        },
+        "rbf": [
+          113,
+          144,
+          199,
+          221
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.1389628276428947,
+        "aux_gap": 0.9851358359514958,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.09222496851539749,
+          "aux_gap": 0.9851358359514958,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 0.9851358359514958,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 0.9851358359514958,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 0.9851358359514958,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 0.9851358359514958,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 0.9851358359514958,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.1389628276428947,
+        "aux_gap": 1.043678849350136,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.09222496851539749,
+          "aux_gap": 1.043678849350136,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 1.043678849350136,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 1.043678849350136,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 1.043678849350136,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 1.043678849350136,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.1389628276428947,
+          "aux_gap": 1.043678849350136,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 32,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            0,
+            12,
+            36,
+            48,
+            56
+          ],
+          "ids_high": [
+            3,
+            6,
+            21,
+            30,
+            45,
+            54
+          ],
+          "offset_low": [
+            -0.22,
+            -0.22,
+            -0.12,
+            -0.22,
+            0.0
+          ],
+          "offset_high": [
+            -0.05,
+            0.0,
+            0.0,
+            0.05,
+            -0.05,
+            0.0
+          ]
+        },
+        "rbf": [
+          229
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.9,
+          "power": 1.0,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.09925826131734504,
+        "aux_gap": 0.9275645343203209,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06353261017418621,
+          "aux_gap": 0.9275645343203209,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9275645343203209,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9275645343203209,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9275645343203209,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9275645343203209,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9275645343203209,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.09925826131734504,
+        "aux_gap": 0.9391582198702448,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06353261017418621,
+          "aux_gap": 0.9391582198702448,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9391582198702448,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9391582198702448,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9391582198702448,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9391582198702448,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.09925826131734504,
+          "aux_gap": 0.9391582198702448,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        5,
+        6
+      ],
+      "mean_candidate": 1,
+      "mean_config": [
+        "statistics",
+        1.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.5
+        ]
+      ]
+    },
+    "choices": {
+      "held": 4,
+      "shots": 32,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            5,
+            17,
+            23,
+            38,
+            48,
+            59
+          ],
+          "ids_high": [
+            0,
+            6,
+            17,
+            21,
+            27,
+            33,
+            45,
+            52,
+            54
+          ],
+          "offset_low": [
+            0.0,
+            0.05,
+            0.0,
+            0.0,
+            -0.22,
+            0.0
+          ],
+          "offset_high": [
+            0.05,
+            0.0,
+            -0.12,
+            -0.05,
+            0.0,
+            -0.05,
+            0.0,
+            -0.22,
+            0.0
+          ]
+        },
+        "rbf": [
+          113,
+          167
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.13089591290878946,
+        "aux_gap": 0.6399397962178976,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.08191500788676472,
+          "aux_gap": 0.86305144177055,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.6399397962178976,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.6399397962178976,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.6399397962178976,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.6399397962178976,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.6399397962178976,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.13089591290878946,
+        "aux_gap": 0.8540556767373654,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.08191500788676472,
+          "aux_gap": 0.8540556767373654,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.8540556767373654,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.8540556767373654,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.8540556767373654,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.8540556767373654,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.13089591290878946,
+          "aux_gap": 0.8540556767373654,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 8,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            18,
+            27,
+            33,
+            44,
+            51,
+            57
+          ],
+          "ids_high": [
+            1,
+            8,
+            15,
+            19,
+            25,
+            32,
+            37,
+            44,
+            49,
+            57
+          ],
+          "offset_low": [
+            0.0,
+            0.0,
+            -0.05,
+            -0.22,
+            0.0,
+            -0.12,
+            0.22,
+            0.0,
+            -0.05
+          ],
+          "offset_high": [
+            0.0,
+            0.0,
+            0.05,
+            0.0,
+            0.0,
+            0.05,
+            0.05,
+            0.0,
+            -0.12,
+            0.05
+          ]
+        },
+        "rbf": [
+          136,
+          163,
+          190,
+          217
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 0.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.14360675608492185,
+        "aux_gap": 0.6818183753734741,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06379107036566664,
+          "aux_gap": 0.9625002868219867,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.6818183753734741,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.6818183753734741,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.6818183753734741,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.6818183753734741,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.6818183753734741,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.14360675608492185,
+        "aux_gap": 0.5682445956113802,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06379107036566664,
+          "aux_gap": 0.9098786033925541,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.5682445956113802,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.5682445956113802,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.5682445956113802,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.5682445956113802,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.14360675608492185,
+          "aux_gap": 0.5682445956113802,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "rank": [
+      3,
+      16,
+      2
+    ],
+    "core_dimension": 96,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          0.25,
+          [
+            3,
+            16,
+            2
+          ],
+          0.75
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 8,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            27,
+            44,
+            57
+          ],
+          "ids_high": [
+            3,
+            9,
+            16,
+            21,
+            25,
+            33,
+            45,
+            53,
+            58
+          ],
+          "offset_low": [
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            0.22,
+            0.0
+          ],
+          "offset_high": [
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.05,
+            0.12,
+            0.0,
+            0.0
+          ]
+        },
+        "rbf": [
+          191
+        ],
+        "ordinal_fraction": 0.5
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.22191230897147562,
+        "aux_gap": 0.6539371734171336,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.15010318695931962,
+          "aux_gap": 0.8768199499721213,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.6539371734171336,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.6539371734171336,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.6539371734171336,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.6539371734171336,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.6539371734171336,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.22191230897147562,
+        "aux_gap": 0.4495394182666688,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.15010318695931962,
+          "aux_gap": 0.9095838170062709,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.4495394182666688,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.4495394182666688,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.4495394182666688,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.4495394182666688,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.22191230897147562,
+          "aux_gap": 0.4495394182666688,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 8,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            21,
+            27,
+            33,
+            39,
+            45,
+            51,
+            54
+          ],
+          "ids_high": [
+            1,
+            9,
+            13,
+            19,
+            27,
+            30,
+            37,
+            45,
+            50,
+            55
+          ],
+          "offset_low": [
+            -0.05,
+            0.0,
+            -0.05,
+            -0.05,
+            0.0,
+            -0.12,
+            -0.05,
+            0.0,
+            -0.05,
+            -0.12
+          ],
+          "offset_high": [
+            -0.12,
+            0.05,
+            -0.05,
+            0.05,
+            0.0,
+            0.22,
+            0.22,
+            -0.05,
+            -0.05,
+            0.0
+          ]
+        },
+        "rbf": [
+          117,
+          145
+        ],
+        "ordinal_fraction": 0.5
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 0.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.2843537284366906,
+        "aux_gap": 0.7411390754794902,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.20203381785044017,
+          "aux_gap": 0.9495664073605117,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.7411390754794902,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.7411390754794902,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.7411390754794902,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.7411390754794902,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.7411390754794902,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.2843537284366906,
+        "aux_gap": 0.5905398183276054,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "positive_source_gain",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.20203381785044017,
+          "aux_gap": 0.9548236625848618,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.5905398183276054,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.5905398183276054,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.5905398183276054,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.5905398183276054,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.2843537284366906,
+          "aux_gap": 0.5905398183276054,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 1,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          1.0,
+          [
+            3,
+            10,
+            1
+          ],
+          0.5
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 16,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            4,
+            8,
+            13,
+            48,
+            57
+          ],
+          "ids_high": [
+            3,
+            6,
+            13,
+            19,
+            24,
+            30,
+            37,
+            44,
+            49,
+            55
+          ],
+          "offset_low": [
+            0.12,
+            0.05,
+            0.12,
+            -0.22,
+            0.0
+          ],
+          "offset_high": [
+            -0.05,
+            0.12,
+            -0.05,
+            -0.05,
+            0.22,
+            0.22,
+            0.22,
+            0.05,
+            -0.05,
+            -0.12
+          ]
+        },
+        "rbf": [
+          190,
+          226
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.11277258376130417,
+        "aux_gap": 0.9320992598398126,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.060198013794744334,
+          "aux_gap": 1.152118359392159,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 0.9320992598398126,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 0.9320992598398126,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 0.9320992598398126,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 0.9320992598398126,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 0.9320992598398126,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.11277258376130417,
+        "aux_gap": 1.0823217246421932,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.060198013794744334,
+          "aux_gap": 1.2903228553744241,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 1.0823217246421932,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 1.0823217246421932,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 1.0823217246421932,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 1.0823217246421932,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.11277258376130417,
+          "aux_gap": 1.0823217246421932,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.5
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 16,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            4,
+            9,
+            13,
+            27,
+            31,
+            45,
+            52,
+            58
+          ],
+          "ids_high": [
+            1,
+            9,
+            13,
+            21,
+            27,
+            33,
+            45,
+            52,
+            55
+          ],
+          "offset_low": [
+            0.12,
+            0.05,
+            0.12,
+            0.05,
+            0.05,
+            0.05,
+            0.12,
+            0.12
+          ],
+          "offset_high": [
+            0.12,
+            0.12,
+            0.12,
+            0.12,
+            0.12,
+            0.12,
+            0.12,
+            0.0,
+            0.0
+          ]
+        },
+        "rbf": [
+          121,
+          191,
+          218
+        ],
+        "ordinal_fraction": 0.5
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.22683577040210232,
+        "aux_gap": 0.5902686510589983,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.11626182912507473,
+          "aux_gap": 1.105386872290944,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.5902686510589983,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.5902686510589983,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.5902686510589983,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.5902686510589983,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.5902686510589983,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.22683577040210232,
+        "aux_gap": 0.43699282224093894,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.11626182912507473,
+          "aux_gap": 1.0435981715629616,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.43699282224093894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.43699282224093894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.43699282224093894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.43699282224093894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.22683577040210232,
+          "aux_gap": 0.43699282224093894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          1.0,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 16,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            15,
+            23,
+            31,
+            39,
+            51,
+            57
+          ],
+          "ids_high": [
+            2,
+            9,
+            15,
+            21,
+            27,
+            33,
+            37,
+            45,
+            50,
+            57
+          ],
+          "offset_low": [
+            0.0,
+            0.0,
+            0.12,
+            0.0,
+            0.05,
+            0.0,
+            -0.05
+          ],
+          "offset_high": [
+            -0.05,
+            -0.05,
+            0.0,
+            -0.05,
+            -0.05,
+            0.0,
+            0.22,
+            0.0,
+            -0.12,
+            -0.05
+          ]
+        },
+        "rbf": [
+          152,
+          173
+        ],
+        "ordinal_fraction": 0.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 0.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.18226077543749147,
+        "aux_gap": 0.7345291273242411,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "positive_source_gain",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.07761626737192949,
+          "aux_gap": 0.9869032105531734,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.7345291273242411,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.7345291273242411,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.7345291273242411,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.7345291273242411,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.7345291273242411,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 1,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.18226077543749147,
+        "aux_gap": 0.33358231744993266,
+        "vote": 0.8,
+        "enabled": true
+      },
+      "source_reason": "positive_source_gain",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.07761626737192949,
+          "aux_gap": 0.8811538949809193,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.33358231744993266,
+          "vote": 0.8,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.33358231744993266,
+          "vote": 0.8,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.33358231744993266,
+          "vote": 0.8,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.33358231744993266,
+          "vote": 0.8,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.18226077543749147,
+          "aux_gap": 0.33358231744993266,
+          "vote": 0.8,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 1,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 1,
+      "mean_config": [
+        "statistics",
+        1.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 32,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            1,
+            9,
+            13,
+            49,
+            57
+          ],
+          "ids_high": [
+            1,
+            8,
+            13,
+            19,
+            24,
+            31,
+            37,
+            44,
+            49
+          ],
+          "offset_low": [
+            0.05,
+            -0.12,
+            0.05,
+            0.12,
+            0.0
+          ],
+          "offset_high": [
+            0.0,
+            0.0,
+            -0.05,
+            -0.05,
+            0.05,
+            0.0,
+            0.12,
+            0.0,
+            0.0
+          ]
+        },
+        "rbf": [
+          233
+        ],
+        "ordinal_fraction": 0.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.0,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.05
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.4,
+        "aux_gap": 0.5450453326265008,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "positive_source_gain",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.03242311285197334,
+          "aux_gap": 1.0746909101293278,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5450453326265008,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5450453326265008,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5450453326265008,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5450453326265008,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5450453326265008,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 2,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.1017512683821216,
+        "aux_gap": 0.6102107788155556,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.03242311285197334,
+          "aux_gap": 0.9976347486554603,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1017512683821216,
+          "aux_gap": 0.6102107788155556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1017512683821216,
+          "aux_gap": 0.6102107788155556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1017512683821216,
+          "aux_gap": 0.6102107788155556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1017512683821216,
+          "aux_gap": 0.6102107788155556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.1017512683821216,
+          "aux_gap": 0.6102107788155556,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "rank": [
+      3,
+      16,
+      2
+    ],
+    "core_dimension": 96,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          0.25,
+          [
+            3,
+            16,
+            2
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 32,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            15,
+            50,
+            57
+          ],
+          "ids_high": [
+            0,
+            6,
+            17,
+            18,
+            24,
+            30,
+            44,
+            54
+          ],
+          "offset_low": [
+            0.0,
+            0.0,
+            0.05,
+            0.0
+          ],
+          "offset_high": [
+            0.12,
+            0.12,
+            0.05,
+            0.22,
+            0.12,
+            0.12,
+            0.05,
+            0.12
+          ]
+        },
+        "rbf": [
+          113,
+          146,
+          191,
+          224
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.09118471023188914,
+        "aux_gap": 0.648732113901447,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06604264314724433,
+          "aux_gap": 1.1735703070984624,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.648732113901447,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.648732113901447,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.648732113901447,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.648732113901447,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.648732113901447,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.09118471023188914,
+        "aux_gap": 0.46832899068105727,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.06604264314724433,
+          "aux_gap": 1.0580299699711044,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.46832899068105727,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.46832899068105727,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.46832899068105727,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.46832899068105727,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.09118471023188914,
+          "aux_gap": 0.46832899068105727,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        6
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          1.0,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 5,
+      "shots": 32,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            1,
+            13,
+            55
+          ],
+          "ids_high": [
+            2,
+            9,
+            15,
+            18,
+            27,
+            33,
+            38,
+            45,
+            51,
+            57
+          ],
+          "offset_low": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "offset_high": [
+            0.0,
+            0.0,
+            0.0,
+            0.05,
+            0.0,
+            0.05,
+            0.22,
+            0.0,
+            0.0,
+            -0.05
+          ]
+        },
+        "rbf": [
+          113,
+          140,
+          167,
+          190,
+          217
+        ],
+        "ordinal_fraction": 0.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.2882835343377441,
+        "aux_gap": 0.5788019218756211,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "positive_source_gain",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.09313557981829622,
+          "aux_gap": 1.215718951951161,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.2882835343377441,
+          "aux_gap": 0.5788019218756211,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.2882835343377441,
+          "aux_gap": 0.5788019218756211,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.2882835343377441,
+          "aux_gap": 0.5788019218756211,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.2882835343377441,
+          "aux_gap": 0.5788019218756211,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.2882835343377441,
+          "aux_gap": 0.5788019218756211,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 1,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.11799247761439505,
+        "aux_gap": 1.0027797653172628,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.09313557981829622,
+          "aux_gap": 1.2190467881939333,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.11799247761439505,
+          "aux_gap": 1.0027797653172628,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.11799247761439505,
+          "aux_gap": 1.0027797653172628,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.11799247761439505,
+          "aux_gap": 1.0027797653172628,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.11799247761439505,
+          "aux_gap": 1.0027797653172628,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.11799247761439505,
+          "aux_gap": 1.0027797653172628,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.75
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 8,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            21,
+            27,
+            33,
+            45,
+            48,
+            54
+          ],
+          "ids_high": [
+            1,
+            15,
+            19,
+            38,
+            49,
+            55
+          ],
+          "offset_low": [
+            -0.05,
+            0.0,
+            -0.05,
+            -0.05,
+            -0.05,
+            -0.12,
+            -0.05,
+            -0.12,
+            -0.12
+          ],
+          "offset_high": [
+            0.0,
+            0.0,
+            0.0,
+            -0.12,
+            -0.12,
+            -0.05
+          ]
+        },
+        "rbf": [
+          137,
+          163,
+          190,
+          222
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.9,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.15723100737985823,
+        "aux_gap": 0.684334938910569,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.11079278708730486,
+          "aux_gap": 0.8414591372640632,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.684334938910569,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.684334938910569,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.684334938910569,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.684334938910569,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.684334938910569,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.15723100737985823,
+        "aux_gap": 0.5348398602203329,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.11079278708730486,
+          "aux_gap": 0.7419280458075832,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.5348398602203329,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.5348398602203329,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.5348398602203329,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.5348398602203329,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.15723100737985823,
+          "aux_gap": 0.5348398602203329,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "rank": [
+      3,
+      16,
+      2
+    ],
+    "core_dimension": 96,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          0.25,
+          [
+            3,
+            16,
+            2
+          ],
+          0.5
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 8,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            1,
+            10,
+            13,
+            31,
+            57
+          ],
+          "ids_high": [
+            3,
+            9,
+            15,
+            21,
+            25,
+            33,
+            45,
+            49,
+            57
+          ],
+          "offset_low": [
+            0.0,
+            0.22,
+            0.05,
+            0.0,
+            -0.05
+          ],
+          "offset_high": [
+            0.05,
+            0.12,
+            0.05,
+            0.12,
+            0.05,
+            0.12,
+            0.12,
+            -0.05,
+            0.12
+          ]
+        },
+        "rbf": [
+          145,
+          173,
+          225
+        ],
+        "ordinal_fraction": 0.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.4,
+        "aux_gap": 0.5666199773717886,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.30341636675898526,
+          "aux_gap": 0.8744421259656088,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5666199773717886,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5666199773717886,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5666199773717886,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5666199773717886,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5666199773717886,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.4,
+        "aux_gap": 0.5799077664678286,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.30341636675898526,
+          "aux_gap": 0.8912645161862933,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5799077664678286,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5799077664678286,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5799077664678286,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5799077664678286,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.4,
+          "aux_gap": 0.5799077664678286,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          10.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 8,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            21,
+            27,
+            33,
+            39,
+            51,
+            57
+          ],
+          "ids_high": [
+            4,
+            9,
+            21,
+            33,
+            44,
+            58
+          ],
+          "offset_low": [
+            0.0,
+            0.0,
+            0.0,
+            -0.05,
+            -0.05,
+            -0.12,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset_high": [
+            -0.05,
+            0.0,
+            0.05,
+            0.05,
+            0.0,
+            -0.05
+          ]
+        },
+        "rbf": [
+          171
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.0,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.05048913672886582,
+        "aux_gap": 0.6620946838526822,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.042280493421393145,
+          "aux_gap": 0.9681402332337088,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.6620946838526822,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.6620946838526822,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.6620946838526822,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.6620946838526822,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.6620946838526822,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.05048913672886582,
+        "aux_gap": 0.5351891359363938,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.042280493421393145,
+          "aux_gap": 0.7731956699011073,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.5351891359363938,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.5351891359363938,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.5351891359363938,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.5351891359363938,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.05048913672886582,
+          "aux_gap": 0.5351891359363938,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 16,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            0,
+            10,
+            12,
+            18,
+            27,
+            33,
+            36,
+            45,
+            48,
+            54
+          ],
+          "ids_high": [
+            1,
+            20,
+            37,
+            51,
+            57
+          ],
+          "offset_low": [
+            -0.22,
+            0.12,
+            -0.22,
+            -0.12,
+            -0.12,
+            -0.22,
+            -0.12,
+            -0.05,
+            -0.22,
+            -0.22
+          ],
+          "offset_high": [
+            0.0,
+            -0.05,
+            -0.05,
+            0.0,
+            -0.05
+          ]
+        },
+        "rbf": [
+          140,
+          220
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.1484938710110436,
+        "aux_gap": 0.8933608854066334,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.0629718072570743,
+          "aux_gap": 0.8933608854066334,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.8933608854066334,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.8933608854066334,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.8933608854066334,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.8933608854066334,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.8933608854066334,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.1484938710110436,
+        "aux_gap": 0.595075350124471,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.0629718072570743,
+          "aux_gap": 0.8652394398857758,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.595075350124471,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.595075350124471,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.595075350124471,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.595075350124471,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.1484938710110436,
+          "aux_gap": 0.595075350124471,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 16,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            1,
+            7,
+            12,
+            18,
+            27,
+            33,
+            36,
+            45,
+            48,
+            54
+          ],
+          "ids_high": [
+            3,
+            6,
+            15,
+            19,
+            27,
+            45,
+            55
+          ],
+          "offset_low": [
+            0.12,
+            0.12,
+            -0.12,
+            -0.05,
+            0.0,
+            -0.05,
+            -0.05,
+            0.05,
+            -0.12,
+            -0.12
+          ],
+          "offset_high": [
+            0.0,
+            0.22,
+            0.0,
+            0.05,
+            0.12,
+            0.12,
+            0.0
+          ]
+        },
+        "rbf": [
+          117,
+          143,
+          171,
+          189,
+          216
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 0.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.12392250857435314,
+        "aux_gap": 0.647263707544888,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.07465395027536104,
+          "aux_gap": 0.8772593240203267,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.647263707544888,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.647263707544888,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.647263707544888,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.647263707544888,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.647263707544888,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.12392250857435314,
+        "aux_gap": 0.5241291160971894,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.07465395027536104,
+          "aux_gap": 0.7860679128171384,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.5241291160971894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.5241291160971894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.5241291160971894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.5241291160971894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.12392250857435314,
+          "aux_gap": 0.5241291160971894,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          1.0,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 16,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            3,
+            9,
+            15,
+            25,
+            31,
+            36,
+            45,
+            51,
+            57
+          ],
+          "ids_high": [
+            9,
+            31,
+            44
+          ],
+          "offset_low": [
+            0.0,
+            0.05,
+            0.0,
+            0.12,
+            0.05,
+            -0.22,
+            -0.05,
+            0.0,
+            0.0
+          ],
+          "offset_high": [
+            0.05,
+            -0.05,
+            0.05
+          ]
+        },
+        "rbf": [
+          144,
+          180
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 0.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.1284199608886481,
+        "aux_gap": 0.7751563404087523,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.05134048103410258,
+          "aux_gap": 0.9237575942627512,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.7751563404087523,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.7751563404087523,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.7751563404087523,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.7751563404087523,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.7751563404087523,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.1284199608886481,
+        "aux_gap": 0.663910756872829,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.05134048103410258,
+          "aux_gap": 0.8151728852524543,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.663910756872829,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.663910756872829,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.663910756872829,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.663910756872829,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.1284199608886481,
+          "aux_gap": 0.663910756872829,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 1,
+      "mean_config": [
+        "statistics",
+        1.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.5
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 32,
+      "sample_seed": 42,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            0,
+            9,
+            12,
+            48,
+            54
+          ],
+          "ids_high": [
+            19,
+            33,
+            51
+          ],
+          "offset_low": [
+            -0.22,
+            0.0,
+            -0.22,
+            -0.22,
+            -0.12
+          ],
+          "offset_high": [
+            -0.12,
+            0.05,
+            -0.05
+          ]
+        },
+        "rbf": [
+          231
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.9,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.12904643395594975,
+        "aux_gap": 0.7009496911245989,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.0470862820068234,
+          "aux_gap": 0.9118924449482457,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.7009496911245989,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.7009496911245989,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.7009496911245989,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.7009496911245989,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.7009496911245989,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.12904643395594975,
+        "aux_gap": 0.5752653328406605,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.0470862820068234,
+          "aux_gap": 0.977838877816926,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.5752653328406605,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.5752653328406605,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.5752653328406605,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.5752653328406605,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.12904643395594975,
+          "aux_gap": 0.5752653328406605,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 1,
+      "mean_config": [
+        "statistics",
+        1.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 32,
+      "sample_seed": 2026,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            0,
+            9,
+            17,
+            26,
+            33,
+            45,
+            51,
+            54
+          ],
+          "ids_high": [
+            5,
+            8,
+            23,
+            31,
+            51,
+            56
+          ],
+          "offset_low": [
+            -0.05,
+            0.0,
+            0.12,
+            0.12,
+            -0.05,
+            0.0,
+            0.05,
+            -0.12
+          ],
+          "offset_high": [
+            -0.12,
+            0.0,
+            -0.05,
+            0.0,
+            -0.12,
+            -0.12
+          ]
+        },
+        "rbf": [
+          90,
+          109,
+          145,
+          189
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.9,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.0
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.13804339499569307,
+        "aux_gap": 0.6440317360585537,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.07375947186637716,
+          "aux_gap": 0.8892934549181226,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.6440317360585537,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.6440317360585537,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.6440317360585537,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.6440317360585537,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.6440317360585537,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.13804339499569307,
+        "aux_gap": 0.8265213445700736,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.07375947186637716,
+          "aux_gap": 0.8265213445700736,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.8265213445700736,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.8265213445700736,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.8265213445700736,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.8265213445700736,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.13804339499569307,
+          "aux_gap": 0.8265213445700736,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "rank": [
+      3,
+      10,
+      1
+    ],
+    "core_dimension": 30,
+    "full_dimension": 1584,
+    "config": {
+      "sources": [
+        4,
+        5
+      ],
+      "mean_candidate": 3,
+      "mean_config": [
+        "statistics",
+        10.0,
+        1.0,
+        null,
+        0.0
+      ],
+      "base_configs": [
+        [
+          "fusion",
+          1.0,
+          0.25,
+          [
+            3,
+            10,
+            1
+          ],
+          0.25
+        ]
+      ]
+    },
+    "choices": {
+      "held": 6,
+      "shots": 32,
+      "sample_seed": 3407,
+      "main": {
+        "ordinal": {
+          "ids_low": [
+            2,
+            7,
+            14,
+            48,
+            54
+          ],
+          "ids_high": [
+            7,
+            33
+          ],
+          "offset_low": [
+            0.05,
+            0.05,
+            0.05,
+            -0.12,
+            -0.22
+          ],
+          "offset_high": [
+            0.0,
+            0.12
+          ]
+        },
+        "rbf": [
+          163
+        ],
+        "ordinal_fraction": 1.0
+      },
+      "choices": {
+        "state": {
+          "energy": 0.6,
+          "power": 1.5,
+          "aux": [
+            0.0,
+            "sum"
+          ],
+          "weight": 0.05
+        }
+      }
+    },
+    "gate_tucker": {
+      "common": {
+        "main_gap": 0.11711745896710289,
+        "aux_gap": 0.6987448100928105,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.07441771162743642,
+          "aux_gap": 0.9474385397625866,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.11711745896710289,
+          "aux_gap": 0.6987448100928105,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.11711745896710289,
+          "aux_gap": 0.6987448100928105,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.11711745896710289,
+          "aux_gap": 0.6987448100928105,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.11711745896710289,
+          "aux_gap": 0.6987448100928105,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.11711745896710289,
+          "aux_gap": 0.6987448100928105,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    },
+    "gate_flat": {
+      "common": {
+        "main_gap": 0.07441771162743642,
+        "aux_gap": 0.487452424940881,
+        "vote": 0.6,
+        "enabled": true
+      },
+      "source_reason": "source_tie",
+      "routes": [
+        {
+          "start": 0,
+          "dest": 1,
+          "tier": "strong",
+          "main_gap": 0.07441771162743642,
+          "aux_gap": 0.8760358841667161,
+          "vote": 0.8,
+          "donor_min": 0.8,
+          "enabled": false
+        },
+        {
+          "start": 0,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.07441771162743642,
+          "aux_gap": 0.487452424940881,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.07441771162743642,
+          "aux_gap": 0.487452424940881,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 1,
+          "dest": 2,
+          "tier": "inherited",
+          "main_gap": 0.07441771162743642,
+          "aux_gap": 0.487452424940881,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 0,
+          "tier": "inherited",
+          "main_gap": 0.07441771162743642,
+          "aux_gap": 0.487452424940881,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        },
+        {
+          "start": 2,
+          "dest": 1,
+          "tier": "inherited",
+          "main_gap": 0.07441771162743642,
+          "aux_gap": 0.487452424940881,
+          "vote": 0.6,
+          "donor_min": 0.0,
+          "enabled": true
+        }
+      ],
+      "source_changes": [
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0,
+          "wrong_to_other_wrong": 0
+        }
+      ]
+    }
+  }
+]

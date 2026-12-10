@@ -1,0 +1,41 @@
+{
+  "method": "LS_SOM",
+  "dataset": "M2",
+  "held": 6,
+  "seed": 2026,
+  "seconds": 8.67,
+  "src_n": 1856,
+  "tgt_n": 928,
+  "src_class_counts": [
+    78,
+    1389,
+    389
+  ],
+  "src_ids_sha": "96cbfc97c8794a8d8ca804a77509f889882eef219f204b51d226ab8f0297ede1",
+  "target_in_fit": false,
+  "view_sha": "dfc72ac3a2e3a622e3a3c84ebe583ee162b9504afa78235ecaf5db0e46bc67fd",
+  "signature": {
+    "train.py": "e1deecd0a16bc04b95f80ac183ae540f9bc09332bbd33e92a920f1cdf7b8b00b",
+    "inputs.py": "fc515deefc7ef33a32a03dfcae1bdd1a0dfbfc0b53d6c392222c51c5c2bb174e",
+    "protocol.json": "ea964327d72a43a714c85fe22f6eb5def40f5b4dfc77fbdcfba2e2dcf68902d0",
+    "som.py": "5fe783e459e49c1b5d76a631ca686334f0f53f24d4306b7048ac67e3207785b6"
+  },
+  "prediction_sha": "f602278185f0ca539816296566c2e3ee8e8584d20b3e03321fb4f67aa99e7644",
+  "device": "cpu",
+  "fit": {
+    "source_validation": [
+      [
+        0.8493082641156375,
+        0.7382159814300763,
+        0.8005947552527167
+      ],
+      [
+        0.7813752839327458,
+        0.5695207223174481,
+        0.4770346572894076
+      ]
+    ],
+    "selected_count": 6,
+    "epochs": 300
+  }
+}

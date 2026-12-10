@@ -1,0 +1,16 @@
+{
+  "signature": {
+    "run_fix.py": "ead12470f48e051dc12c8962eb735284d5b19c417ab2067a61a7413f2806f206",
+    "transfer_fix.py": "5a868071783a8dacbf4fd638f02c3cb0fc1efe5dd2aa3baada27e8e566031594",
+    "ordinal.py": "0959959434cd6f276b1c3c2f7dc1a7a7a0de1a9d29707731b4e247754222d24b",
+    "common_phm.py": "49f83a8c0520b40935c26b4663246f373329ea5a8d0472af9e6fad07e537df1a",
+    "ready.json": "a74d686c73866775069dad9f62af521a001a751534edbbfa8f71d498b1586496",
+    "fold.json": "7ad1f1eb7b18821ea66b8fdd0ad40bbd3e8b03e1020d7868aa8abc82f1c1f1b7"
+  },
+  "outputs": {
+    "pred.npz": "75c454c1ad5bea9a2bb40b3c09005fbc31a9ddeda5fecfd197610de995f08a63",
+    "lock.json": "ccd8f545a4859f252c4f7c5fde0197ec4b1d5311fdeb4b7de15d619be49a5543",
+    "source_grid.csv": "e921928579c7251038cfb2f0856a75730d5bc10a87daa25994572cb7de6f27bc",
+    "trace.json": "375417aa0534454bb29cfb14dbdd8d7a853586fc316bfefc2c9a2d37fb451e77"
+  }
+}

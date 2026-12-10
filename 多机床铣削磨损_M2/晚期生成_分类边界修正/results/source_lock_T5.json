@@ -1,0 +1,15 @@
+{
+  "held": 5,
+  "sources": [
+    4,
+    6
+  ],
+  "mix": 1.0,
+  "offset": 0.0,
+  "mean_gain": 0.5836179790959435,
+  "worst_gain": 0.475607601705633,
+  "feasible": 8,
+  "validation_sha256": "116ba591cbdac1ee20b4ed194d418bf9d71a0a1e55bb9edceee60afe628de9f4",
+  "selection_sha256": "c6b663644fbd4b10bbcef246d6d418f0c5e19873257e7bf70db0ffc0bd8b2335",
+  "rule_sha256": "bf3156e144adef49ef12c3c168f0742e5d1a4549844218e7ce02f3c8e09ca384"
+}

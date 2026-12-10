@@ -1,0 +1,52 @@
+{
+  "folds": [
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "order": "A,B,C,D,E across all folds; then F across all folds; G; H",
+  "source": "All 1856 labelled files; natural unit SVM weights. Tucker source tool x stage cells equal.",
+  "target": "928 anonymous real feature vectors/tensors. Target truth, VB, time, process conditions and file order excluded from fitting.",
+  "tuning": "Archived source-selected RBF keys and Tucker ranks. One new common w for B--H from bidirectional inner D scores, max mean Macro-F1, then worst direction, then smallest w. 0:.05:.5.",
+  "transfer": {
+    "initial": "source balanced HOOI, four iterations",
+    "maps": "orthogonal Cayley, three modes",
+    "basis": "orthonormal QR",
+    "iterations": 72,
+    "round_size": 24,
+    "lr": 0.002,
+    "recon": 1,
+    "discriminate": 0.15,
+    "identity": 0.05,
+    "stage": 0.15,
+    "pseudo": "agreement of two SVMs and k15 graph, 20 propagation steps. Per-class top 25% then 50%; at least three supported rows per used class."
+  },
+  "generation": {
+    "wear": "separate NNLS local quadratic b,c>=0 fit to all released late VB for each donor; t in minutes",
+    "endpoint": "within same late source tool, <=40 runs, standardized condition distance <=1.5, >=5 um fitted VB span; an internal real conditioning reference required",
+    "total": "ceil(real late count / 2) per fold, allocated proportionally to donors; no early/middle synthesis",
+    "time": "uniform fraction [0.2,0.8], deterministic endpoint plan fixed for every arm/seed",
+    "gan": "one model per source tool, 180 generator updates, 2 critic updates each, 32 real late source references per batch, 8 noise dimensions; two critics WGAN-GP=10",
+    "single": "parallel core head uses matched 3D context from seed mean and first 3 noise entries, no generated mean; equal trainable size and initial tensors",
+    "monotone": "frozen real-source-only per-tool standardized ridge wear estimator. Comparable-process pairs; normalized wear target margin 0.5*delta; coefficient 0.5 in H and zero in G",
+    "report": "hold out real-file generalization; generation-order checks on identical comparable generated pairs"
+  },
+  "sha256": {
+    "多机床铣削磨损_M2\\one_slice_per_run\\force_means.npy": "a790a7c13db8cc5730bc6a914ef34d7a317598cbe55efed860959e5320a372cc",
+    "多机床铣削磨损_M2\\one_slice_per_run\\per_tool_wear_stage_labels.csv": "0106e5472cb8f898b1fa7fbb450b7fa735dccd01ec82fa4a6d5a077f1095b44a",
+    "多机床铣削磨损_小样本复现\\M2\\fluctuation.npy": "92a1d688ed188f4576d66520ffb8a095d87903d250172674ff3833a922c393ed",
+    "多机床铣削磨损_M2\\全量源刀早晚期生成\\process_conditions.npy": "c3e6ddaf2560b90bef56f9536aeff2acf78bbe5c23142b90e918557250fdbc02",
+    "多机床铣削磨损_M2\\direction_checked_fusion_v1\\selected.json": "d8548cac1fcf592b88226da99f5e46107a72a6a592f9424fb5fb7767f0a960b8",
+    "多机床铣削磨损_M2\\one_slice_per_run\\turnpoints.json": "084e91e03a18d1540348c92e476be43e53f54769169fe11146ffaeac26349202",
+    "多机床铣削磨损_M2\\阶段约束张量迁移_八轮实验\\shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+    "多机床铣削磨损_M2\\阶段约束张量迁移_八轮实验\\run_baselines.py": "3b82af2aeb78a89d9369ed0937b833e1230669b3c9343fc8759e2aaefdda7b53",
+    "多机床铣削磨损_M2\\全量源刀早晚期生成\\run_experiment.py": "827b94ab556999b9af7b4e194963faed4c4a610c29a9488a510f3170212abf56",
+    "多机床铣削磨损_M1\\run_m1_baseline.py": "6543a878c70e142da1e88c705f51106b190e8362cfe9d05a8a56ce8384407ff8",
+    "跨工况基线_Data1\\class_preserving_adaptation.py": "b719a07514239aaf8220efe9d9f5cf9cc8dd3344d72b592d758c595916cfd888"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "held_tool": 5,
+  "generated_donor": 4,
+  "gan_seed": 42,
+  "phase_seed": 1701,
+  "reference_file": "M2T5R841C4679VB124.h5",
+  "reference_sha256": "93d8f4e96c246b099745d14295c313d6afd50e1563d3c7ab01238bb9a35b22ea",
+  "reference_start_sample": 53202,
+  "reference_stop_sample_exclusive": 57298,
+  "late_reference_rank": 89,
+  "actual_wear_um": 124.0,
+  "conditioned_wear_um": 123.60036750996707,
+  "eligible_count": 205,
+  "condition_distance": 0.13552588458652798,
+  "generated_index_zero_based": 92,
+  "left_source_file": "M2T4R789C4394VB118.h5",
+  "right_source_file": "M2T4R821C4589VB129.h5",
+  "measured_fs_hz": 24999.999825334377,
+  "nominal_fs_hz": 25000,
+  "n": 4096,
+  "max_measured_time_jitter_s": 2.2865295409846276e-07,
+  "time_display_start": 1485,
+  "time_display_stop_exclusive": 2611,
+  "frequency_display_max_hz": 6000,
+  "frequency_spacing_hz": 6.103515625,
+  "target_generated_mean_N": [
+    488.72405216305754,
+    158.05698019890838,
+    -54.61483668214304
+  ],
+  "reconstructed_mean_N": [
+    488.72405216305754,
+    158.05698019890838,
+    -54.61483668214304
+  ],
+  "measured_mean_N": [
+    438.1896237693727,
+    160.78801875200134,
+    -33.93705279913456
+  ],
+  "initial_core_rmse_standardized": 0.5754217573971743,
+  "final_core_rmse_standardized": 1.796412276488626e-05,
+  "final_core_max_abs_standardized": 4.806585408401176e-05,
+  "archive_sha256": {
+    "E": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+    "F": "dfd160897b8edb5d9a48267b087411a492f7047e50ac002f60f0511c9f158cec",
+    "H": "4994e036e3f9e7b7b08dfe73d58f5770c888e77f27f8fbcde0c62d70e3cd5d9d",
+    "current": "a27240335e3bd674763f9c120ec2612b09d94cac4a52556c823691dcc4fb3205"
+  }
+}

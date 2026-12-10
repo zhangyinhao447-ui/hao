@@ -1,0 +1,179 @@
+{
+  "signature": "a89f394ea608d3ad32914650ed395662832fca54c4e5b46846a2b374c1262e80",
+  "sha256": "7bdf79c28eda23eac4cf8e64d90bdf6c1a0bb989b4b7fbdb0299254fb6fa4b0f",
+  "held": 5,
+  "sources": [
+    4,
+    6
+  ],
+  "source_counts": [
+    75,
+    1372,
+    409
+  ],
+  "added": [
+    38,
+    0,
+    205
+  ],
+  "weight": 0.05,
+  "guide": [
+    {
+      "teacher": 4,
+      "reference_tool": 6,
+      "early": 36,
+      "matched": 36,
+      "positive": 36,
+      "source_validation_auc": 0.9999201787994891
+    },
+    {
+      "teacher": 6,
+      "reference_tool": 4,
+      "early": 39,
+      "matched": 39,
+      "positive": 37,
+      "source_validation_auc": 0.9938173266575634
+    }
+  ],
+  "diagnostics": [
+    {
+      "arm": "interp",
+      "seed": 42,
+      "early_core_rms": 0.3034365657392705,
+      "supervised": 36,
+      "teacher_gap": 1.5594795942306519,
+      "margin_mae": 0.7207919955253601,
+      "correctly_ordered": 0.9444444179534912
+    },
+    {
+      "arm": "single",
+      "seed": 42,
+      "early_core_rms": 0.001739346783177166,
+      "supervised": 36,
+      "teacher_gap": 1.610084056854248,
+      "margin_mae": 0.7077600955963135,
+      "correctly_ordered": 1.0
+    },
+    {
+      "arm": "two",
+      "seed": 42,
+      "early_core_rms": 0.0,
+      "supervised": 36,
+      "teacher_gap": 1.6138149499893188,
+      "margin_mae": 0.7079668045043945,
+      "correctly_ordered": 1.0
+    },
+    {
+      "arm": "parallel",
+      "seed": 42,
+      "early_core_rms": 0.2986719595149959,
+      "supervised": 36,
+      "teacher_gap": 1.1414284706115723,
+      "margin_mae": 0.5449281930923462,
+      "correctly_ordered": 0.9722222089767456
+    },
+    {
+      "arm": "guided",
+      "seed": 42,
+      "early_core_rms": 0.2988594164526158,
+      "supervised": 36,
+      "teacher_gap": 1.14161217212677,
+      "margin_mae": 0.5437719821929932,
+      "correctly_ordered": 0.9722222089767456
+    },
+    {
+      "arm": "interp",
+      "seed": 2026,
+      "early_core_rms": 0.31389821127017914,
+      "supervised": 36,
+      "teacher_gap": 1.5594795942306519,
+      "margin_mae": 0.7207919955253601,
+      "correctly_ordered": 0.9444444179534912
+    },
+    {
+      "arm": "single",
+      "seed": 2026,
+      "early_core_rms": 0.01044022132574963,
+      "supervised": 36,
+      "teacher_gap": 1.4459871053695679,
+      "margin_mae": 0.6888396143913269,
+      "correctly_ordered": 0.8888888955116272
+    },
+    {
+      "arm": "two",
+      "seed": 2026,
+      "early_core_rms": 0.0,
+      "supervised": 36,
+      "teacher_gap": 1.4381176233291626,
+      "margin_mae": 0.6845093369483948,
+      "correctly_ordered": 0.8888888955116272
+    },
+    {
+      "arm": "parallel",
+      "seed": 2026,
+      "early_core_rms": 0.2609235953057962,
+      "supervised": 36,
+      "teacher_gap": 1.20258367061615,
+      "margin_mae": 0.5414103865623474,
+      "correctly_ordered": 1.0
+    },
+    {
+      "arm": "guided",
+      "seed": 2026,
+      "early_core_rms": 0.26117043118559746,
+      "supervised": 36,
+      "teacher_gap": 1.2017422914505005,
+      "margin_mae": 0.5414812564849854,
+      "correctly_ordered": 1.0
+    },
+    {
+      "arm": "interp",
+      "seed": 3407,
+      "early_core_rms": 0.2995416257989733,
+      "supervised": 36,
+      "teacher_gap": 1.5594795942306519,
+      "margin_mae": 0.7207919955253601,
+      "correctly_ordered": 0.9444444179534912
+    },
+    {
+      "arm": "single",
+      "seed": 3407,
+      "early_core_rms": 0.0010034382656107523,
+      "supervised": 36,
+      "teacher_gap": 1.4795472621917725,
+      "margin_mae": 0.871499240398407,
+      "correctly_ordered": 0.8333333134651184
+    },
+    {
+      "arm": "two",
+      "seed": 3407,
+      "early_core_rms": 0.0,
+      "supervised": 36,
+      "teacher_gap": 1.4791525602340698,
+      "margin_mae": 0.8712117671966553,
+      "correctly_ordered": 0.8333333134651184
+    },
+    {
+      "arm": "parallel",
+      "seed": 3407,
+      "early_core_rms": 0.2877860126713236,
+      "supervised": 36,
+      "teacher_gap": 1.2726619243621826,
+      "margin_mae": 0.514333963394165,
+      "correctly_ordered": 1.0
+    },
+    {
+      "arm": "guided",
+      "seed": 3407,
+      "early_core_rms": 0.2882649881441833,
+      "supervised": 36,
+      "teacher_gap": 1.2719160318374634,
+      "margin_mae": 0.5137861967086792,
+      "correctly_ordered": 1.0
+    }
+  ],
+  "legacy_full_replay_exact": true,
+  "frozen_no_loss_exact": true,
+  "all_main_scores_exact": true,
+  "all_late_features_exact": true
+}

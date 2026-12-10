@@ -1,0 +1,329 @@
+{
+  "phase_event_estimates": {
+    "entry_force|shape/linear/0.002/stage": [
+      0.2072264089525485,
+      0.6279590193206978
+    ],
+    "entry_force|shape/linear/0.002/curve": [
+      0.13968253968253969,
+      0.6984126984126984
+    ],
+    "entry_force|shape/linear/0.035/stage": [
+      0.26631027473478175,
+      0.6624243332661904
+    ],
+    "entry_force|shape/linear/0.035/curve": [
+      0.20317460317460317,
+      0.6730158730158731
+    ],
+    "entry_force|shape/mixed/0.002/stage": [
+      0.22025908286544746,
+      0.6291035221006013
+    ],
+    "entry_force|shape/mixed/0.002/curve": [
+      0.12698412698412698,
+      0.6730158730158731
+    ],
+    "entry_force|shape/mixed/0.035/stage": [
+      0.255506415191107,
+      0.6526810678139763
+    ],
+    "entry_force|shape/mixed/0.035/curve": [
+      0.17777777777777778,
+      0.6730158730158731
+    ],
+    "entry_force|amplitude/linear/0.002/stage": [
+      0.22721759567079497,
+      0.5922833022425358
+    ],
+    "entry_force|amplitude/linear/0.002/curve": [
+      0.5587301587301587,
+      0.6984126984126984
+    ],
+    "entry_force|amplitude/linear/0.035/stage": [
+      0.26678680847397457,
+      0.6391208118921647
+    ],
+    "entry_force|amplitude/linear/0.035/curve": [
+      0.20317460317460317,
+      0.6603174603174603
+    ],
+    "entry_force|amplitude/mixed/0.002/stage": [
+      0.2638206038112166,
+      0.6400192726175773
+    ],
+    "entry_force|amplitude/mixed/0.002/curve": [
+      0.5968253968253968,
+      0.7746031746031746
+    ],
+    "entry_force|amplitude/mixed/0.035/stage": [
+      0.28086491890701043,
+      0.6731866706656828
+    ],
+    "entry_force|amplitude/mixed/0.035/curve": [
+      0.21587301587301588,
+      0.6857142857142857
+    ],
+    "response_force|shape/linear/0.002/stage": [
+      0.1886940382626922,
+      0.5764459994072318
+    ],
+    "response_force|shape/linear/0.002/curve": [
+      0.26666666666666666,
+      0.6222222222222222
+    ],
+    "response_force|shape/linear/0.035/stage": [
+      0.2572334135301319,
+      0.6462845801051194
+    ],
+    "response_force|shape/linear/0.035/curve": [
+      0.21587301587301588,
+      0.6603174603174603
+    ],
+    "response_force|shape/mixed/0.002/stage": [
+      0.2760761517794762,
+      0.6436811073984414
+    ],
+    "response_force|shape/mixed/0.002/curve": [
+      0.24126984126984127,
+      0.6603174603174603
+    ],
+    "response_force|shape/mixed/0.035/stage": [
+      0.2717386522345102,
+      0.6606801378287545
+    ],
+    "response_force|shape/mixed/0.035/curve": [
+      0.21587301587301588,
+      0.6730158730158731
+    ],
+    "response_force|amplitude/linear/0.002/stage": [
+      0.3550082272692573,
+      0.7226799961564254
+    ],
+    "response_force|amplitude/linear/0.002/curve": [
+      0.31746031746031744,
+      0.7492063492063492
+    ],
+    "response_force|amplitude/linear/0.035/stage": [
+      0.2961040692395918,
+      0.7010322902397886
+    ],
+    "response_force|amplitude/linear/0.035/curve": [
+      0.22857142857142856,
+      0.7111111111111111
+    ],
+    "response_force|amplitude/mixed/0.002/stage": [
+      0.31987526940724686,
+      0.7057634516507928
+    ],
+    "response_force|amplitude/mixed/0.002/curve": [
+      0.26666666666666666,
+      0.7619047619047619
+    ],
+    "response_force|amplitude/mixed/0.035/stage": [
+      0.2954795681217703,
+      0.7015498081470998
+    ],
+    "response_force|amplitude/mixed/0.035/curve": [
+      0.22857142857142856,
+      0.7111111111111111
+    ],
+    "central_phase|shape/linear/0.002/stage": [
+      0.3260558567871144,
+      0.6891705281695635
+    ],
+    "central_phase|shape/linear/0.002/curve": [
+      0.12698412698412698,
+      0.7492063492063492
+    ],
+    "central_phase|shape/linear/0.035/stage": [
+      0.30677568184085985,
+      0.7017475756445044
+    ],
+    "central_phase|shape/linear/0.035/curve": [
+      0.26666666666666666,
+      0.7238095238095238
+    ],
+    "central_phase|shape/mixed/0.002/stage": [
+      0.32064448975628707,
+      0.6999230822872808
+    ],
+    "central_phase|shape/mixed/0.002/curve": [
+      0.12698412698412698,
+      0.7365079365079366
+    ],
+    "central_phase|shape/mixed/0.035/stage": [
+      0.30804429563622016,
+      0.7039523654048483
+    ],
+    "central_phase|shape/mixed/0.035/curve": [
+      0.26666666666666666,
+      0.7238095238095238
+    ],
+    "central_phase|amplitude/linear/0.002/stage": [
+      0.3846387847501219,
+      0.7492511422162504
+    ],
+    "central_phase|amplitude/linear/0.002/curve": [
+      0.39365079365079364,
+      0.7238095238095238
+    ],
+    "central_phase|amplitude/linear/0.035/stage": [
+      0.30836045408258217,
+      0.6980534047957964
+    ],
+    "central_phase|amplitude/linear/0.035/curve": [
+      0.31746031746031744,
+      0.7111111111111111
+    ],
+    "central_phase|amplitude/mixed/0.002/stage": [
+      0.3721208228370434,
+      0.7097077166359662
+    ],
+    "central_phase|amplitude/mixed/0.002/curve": [
+      0.3682539682539683,
+      0.7365079365079366
+    ],
+    "central_phase|amplitude/mixed/0.035/stage": [
+      0.3069457670435383,
+      0.7001638034811444
+    ],
+    "central_phase|amplitude/mixed/0.035/curve": [
+      0.2920634920634921,
+      0.7111111111111111
+    ],
+    "event_force|shape/linear/0.002/stage": [
+      0.306066079755526,
+      0.6817172927827517
+    ],
+    "event_force|shape/linear/0.002/curve": [
+      0.2920634920634921,
+      0.6984126984126984
+    ],
+    "event_force|shape/linear/0.035/stage": [
+      0.28256174679009366,
+      0.6759583095835118
+    ],
+    "event_force|shape/linear/0.035/curve": [
+      0.22857142857142856,
+      0.6857142857142857
+    ],
+    "event_force|shape/mixed/0.002/stage": [
+      0.31692980180505465,
+      0.6819638981494908
+    ],
+    "event_force|shape/mixed/0.002/curve": [
+      0.24126984126984127,
+      0.7111111111111111
+    ],
+    "event_force|shape/mixed/0.035/stage": [
+      0.2852548523836133,
+      0.6783747561563576
+    ],
+    "event_force|shape/mixed/0.035/curve": [
+      0.21587301587301588,
+      0.6984126984126984
+    ],
+    "event_force|amplitude/linear/0.002/stage": [
+      0.3375489169505822,
+      0.77985682287743
+    ],
+    "event_force|amplitude/linear/0.002/curve": [
+      0.3682539682539683,
+      0.7746031746031746
+    ],
+    "event_force|amplitude/linear/0.035/stage": [
+      0.30926047817918956,
+      0.7250121465869769
+    ],
+    "event_force|amplitude/linear/0.035/curve": [
+      0.2920634920634921,
+      0.7365079365079366
+    ],
+    "event_force|amplitude/mixed/0.002/stage": [
+      0.3504857479876202,
+      0.7722282936222075
+    ],
+    "event_force|amplitude/mixed/0.002/curve": [
+      0.3682539682539683,
+      0.7746031746031746
+    ],
+    "event_force|amplitude/mixed/0.035/stage": [
+      0.31638829033720656,
+      0.7311587661016706
+    ],
+    "event_force|amplitude/mixed/0.035/curve": [
+      0.3047619047619048,
+      0.7492063492063492
+    ],
+    "event_acoustic|shape/linear/0.002/stage": [
+      0.3707539664357712,
+      0.7500607806183311
+    ],
+    "event_acoustic|shape/linear/0.002/curve": [
+      0.12698412698412698,
+      0.7492063492063492
+    ],
+    "event_acoustic|shape/linear/0.035/stage": [
+      0.3198759863872018,
+      0.7344138782765326
+    ],
+    "event_acoustic|shape/linear/0.035/curve": [
+      0.27936507936507937,
+      0.7492063492063492
+    ],
+    "event_acoustic|shape/mixed/0.002/stage": [
+      0.37348091596682953,
+      0.7473008351277739
+    ],
+    "event_acoustic|shape/mixed/0.002/curve": [
+      0.12698412698412698,
+      0.7492063492063492
+    ],
+    "event_acoustic|shape/mixed/0.035/stage": [
+      0.32139564666962295,
+      0.735571286549623
+    ],
+    "event_acoustic|shape/mixed/0.035/curve": [
+      0.27936507936507937,
+      0.7492063492063492
+    ],
+    "event_acoustic|amplitude/linear/0.002/stage": [
+      0.267231654844438,
+      0.6403964692994396
+    ],
+    "event_acoustic|amplitude/linear/0.002/curve": [
+      0.12698412698412698,
+      0.6349206349206349
+    ],
+    "event_acoustic|amplitude/linear/0.035/stage": [
+      0.2806900432407044,
+      0.6678671082657323
+    ],
+    "event_acoustic|amplitude/linear/0.035/curve": [
+      0.22857142857142856,
+      0.6730158730158731
+    ],
+    "event_acoustic|amplitude/mixed/0.002/stage": [
+      0.2913001083372347,
+      0.6582764482637382
+    ],
+    "event_acoustic|amplitude/mixed/0.002/curve": [
+      0.12698412698412698,
+      0.6476190476190476
+    ],
+    "event_acoustic|amplitude/mixed/0.035/stage": [
+      0.2846893909436553,
+      0.6759555113010491
+    ],
+    "event_acoustic|amplitude/mixed/0.035/curve": [
+      0.21587301587301588,
+      0.6857142857142857
+    ]
+  },
+  "generated": {
+    "42": "73ba9eb5798dcc596cc64b82cbe10d80cb719b3dbed63c7342263490e8953151",
+    "2026": "15e6ce3b4276583b1eb215b40f3a40946b2e80c34f96eea2289a558ee81d6fdc",
+    "3407": "8cb473c7b4d433a37ebb320b8055ea3fff48f57c1dc0beae48116626b276dc7d"
+  }
+}

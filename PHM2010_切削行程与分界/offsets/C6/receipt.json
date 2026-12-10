@@ -1,0 +1,17 @@
+{
+  "signature": {
+    "PHM2010_切削行程与分界\\run_offsets.py": "79730de62377ae2933cb1591d70c152dadaaffdcc4a2f25e32486a8728787f26",
+    "PHM2010_切削行程与分界\\ordered_ramps.json": "117114307c717d17cc1e238274063b1a779e543607585b7b395c432ded671bc1",
+    "PHM2010_切削行程与分界\\incumbent.py": "12078bb26665dfbbb162d995470cec0378ca94f35d077c0e4d4b101454252e82",
+    "PHM2010_分刃曲线迁移\\increments\\C6\\receipt.json": "c21f9d6aa0626ad819b9a9a9be06fdf91a98274b7ab6bc18fea7df2b3e226071",
+    "PHM2010_分刃曲线迁移\\paired\\C6\\receipt.json": "0c91fffaa66965b5106501b64df81b0f87945ed17c38cdd00a6bec4f7ab31c67"
+  },
+  "outputs": {
+    "lock.json": "03d6a34886695fd52b490979074f97d3466c069da79af6528e90e1e82e5ab650",
+    "curves.json": "5bc2b0417a35a2b0ec42b4fdf77fc298f0e56ed495a54bc1ccc5358aae14ded2",
+    "predictions.npz": "9cf8230fd561ba54e4750aeee0d462c0788476321e0c99e0fda804c1e29b4ad4",
+    "features_42.npz": "3a1a78a9e91241a9b27ac39828e9349357b0cbdf3cf2091bb3517b5058495871",
+    "features_2026.npz": "4112949268c5c5e8de7f755d605a90706bb45162a0ea5ae08c40d80446c3ef3d",
+    "features_3407.npz": "4cb0df91a8e439a3a9f98422ac0f37f8babe0919248516bc5ca2888781990657"
+  }
+}

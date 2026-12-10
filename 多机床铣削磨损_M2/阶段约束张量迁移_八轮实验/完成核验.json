@@ -1,0 +1,15 @@
+{
+  "target_files": 2784,
+  "file_predictions": 44544,
+  "fold_config_seed_evaluations": 48,
+  "frozen_E_maps": 3,
+  "endpoint_plan_rows": 586,
+  "GAN_fits": 54,
+  "archive_branch_scores_verified": true,
+  "weights": {
+    "4": 0.05,
+    "5": 0.5,
+    "6": 0.2
+  },
+  "protocol_sha256": "dc585dec8f9bdade89096576a9d305ccfdbf4f6d1e050678f6fa654860187530"
+}

@@ -1,0 +1,38 @@
+{
+  "signature": "0ae135caad8ff1f4c26c64e7d8740bee14cb7d42b06c790c57bcc4c28d94a809",
+  "source_protocol": "a8286e3b8acb618cbaf74e106e8486745917db6f4f556fe5ebc42c338706d150",
+  "basis": "wear66",
+  "primary": "natural/uda",
+  "settings": [
+    [
+      "natural",
+      "uda"
+    ],
+    [
+      "natural",
+      "source"
+    ],
+    [
+      "balanced",
+      "uda"
+    ]
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "augmentation": "ceil(real early / 2), ceil(real late / 2)",
+  "ridge": 1.0,
+  "linked_share": 0.5,
+  "force_huber": 1.0,
+  "steps": 180,
+  "critic_updates_per_step": 2,
+  "batch_per_stage": 16,
+  "training": "Original two critics, optimizers and loss plus clipped reference force Huber. New parallel and serial use identical source endpoint directions, capacity, budgets and random streams.",
+  "comparison": "Recompute interpolation, original single and original two. Also train a matched new parallel control. Exchange or remove only the force innovation with fixed new serial weights and noise; keep actual generated means for the main SVM.",
+  "inputs": {
+    "run_conditioned.py": "25fc8e79d24b60412feed06c017259e0d6bd8d503584cb0612d2538a47a3a746",
+    "conditional_gan.py": "5f481437607c7ae4c49dd99e5fd785786fc0187d2fa4f78aa4d655651b30ed20"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "model": "f9267ac4b38ffb8ea611ddfaea74408283b5b414b24a5f00bca96b21eb460915",
+  "masked": [
+    [],
+    [
+      "run",
+      "stage_code",
+      "wear"
+    ]
+  ],
+  "shuffle": 813031,
+  "compared_to": "E:\\方案\\PHM2010_切削行程与分界\\events\\C4",
+  "all_decisions_identical": true
+}

@@ -1,0 +1,16 @@
+{
+  "held": 6,
+  "source_validation_tables_equal": true,
+  "route": "boundary_calibrated",
+  "selected_paired": [
+    0.45,
+    1.0
+  ],
+  "selected_crossing": 2.5,
+  "selected_wear": [
+    "harmonics/both",
+    1.0
+  ],
+  "calibration_implementation": "4969294092b5d7b1e338089c6c90fb3d5b656eefbaaca73d01de740c8e63939e",
+  "reference_check": "32f4ade6e1986c0be046415f0728b2e21752c21b358f31f1cac807c9b7901081"
+}

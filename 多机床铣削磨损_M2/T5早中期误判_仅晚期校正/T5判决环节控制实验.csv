@@ -1,0 +1,13 @@
+﻿arm,old24_now_early,original_correct15_now_wrong,early_correct,middle_to_early,late_correct,acc
+original_E,0,0,15,0,176,93.53448276
+source_Tucker_B,7,6,16,0,176,93.64224138
+bounded_shift_C,16,0,31,4,176,94.82758621
+shared_D,2,8,9,0,176,92.88793103
+same_E_weight_power_0.5,2,0,17,0,176,93.75
+same_E_weight_power_1.0,5,0,20,0,176,94.07327586
+same_E_gamma_x4,8,2,21,0,176,94.18103448
+global_gap,5,5,15,0,176,93.53448276
+core_gap,2,2,15,0,176,93.53448276
+global_direct_early_mid,16,5,26,0,176,94.71982759
+core_direct_early_mid,0,4,11,4,176,92.67241379
+fused_direct_early_mid,0,5,10,0,176,92.99568966

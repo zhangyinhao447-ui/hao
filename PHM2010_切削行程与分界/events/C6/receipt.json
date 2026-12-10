@@ -1,0 +1,22 @@
+{
+  "signature": {
+    "PHM2010_切削行程与分界\\run_events.py": "5ef51757c33cf24dfe76da222ce8e20a14afeae9a5074ab589b15d3330bfb4eb",
+    "PHM2010_切削行程与分界\\phase_events.json": "dc97da121b11a914c623c1a2e9ebb3c0ef343575daee0cce7631ae9cad98547f",
+    "PHM2010_切削行程与分界\\phase_events.py": "be6f3483c9dc5c2c4e507a34a81e37955910c309bc9dc8898dcd48084547a76a",
+    "PHM2010_切削行程与分界\\run_paths.py": "f1cf294960909def81e232eb7e0c2449ba6651dc9daabce19c0c51c9f22ef9d5",
+    "PHM2010_切削行程与分界\\engagement.json": "5dfedf3dec5071b69f12f0ad54620e9020d4e51e65414db03bc3ab42a78ca29a",
+    "PHM2010_切削行程与分界\\observations.json": "c37e96867961275ee5ddb49b77324cba59c34bb536982652b465c88c11ad8580",
+    "PHM2010_切削行程与分界\\cross_spectra.json": "e14adf5a8b4bdfbf0ae5460b54d6bae150b197ae341fa419ce87797a7c01976b",
+    "PHM2010_切削行程与分界\\resolution_calibration.py": "08a9b456972c0fc60c6ba6fedb09d4e2795d4c38c534b8b24733c0adac396e16",
+    "PHM2010_切削行程与分界\\history_calibration.py": "c71038dc347dd79e937b6e9f9d6f18d196bf37754e355a69e66af7f6866de397",
+    "PHM2010_切削行程与分界\\incumbent.py": "12078bb26665dfbbb162d995470cec0378ca94f35d077c0e4d4b101454252e82",
+    "PHM2010_切削行程与分界\\resolution\\C6\\receipt.json": "6a1af2bdd991a98347f110466957fa556b8c36be191ec421977e16ad9bc3648c",
+    "PHM2010_分刃曲线迁移\\increments\\C6\\receipt.json": "c21f9d6aa0626ad819b9a9a9be06fdf91a98274b7ab6bc18fea7df2b3e226071",
+    "PHM2010_分刃曲线迁移\\paired\\C6\\receipt.json": "0c91fffaa66965b5106501b64df81b0f87945ed17c38cdd00a6bec4f7ab31c67"
+  },
+  "outputs": {
+    "lock.json": "34aab122eb1f0a26246a5d0fba83a68f5a924cf782d992a4efbf38dde0dab584",
+    "curves.json": "a4a6d0c5d8f543f21dd718eeb10c92658e63f214094159c9d65445105da7ffee",
+    "predictions.npz": "c7fcd5a5eefbf042f5d4db2fb6827103687fb643cff57be26976bc965c429dcf"
+  }
+}

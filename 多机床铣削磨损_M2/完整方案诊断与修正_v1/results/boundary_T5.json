@@ -1,0 +1,21 @@
+{
+  "sha256": "15ffec65217f0544eb141b1f2d35ab373add1197aaef77c294e3c918365fff6d",
+  "fold": 5,
+  "dependencies": {
+    "E": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+    "cv": "b610c9c7ce7aafb5c7a7f74f194d51f30995bb1ceff8fa7b543a96d7ef5645e9",
+    "F": "dfd160897b8edb5d9a48267b087411a492f7047e50ac002f60f0511c9f158cec",
+    "G": "c2a1c74662986748798e8f7c758da251f8546048bdce32de7771e309ce9564a7",
+    "H": "4994e036e3f9e7b7b08dfe73d58f5770c888e77f27f8fbcde0c62d70e3cd5d9d"
+  },
+  "rule": "real_gap",
+  "weight": 0.5,
+  "source_validation": {
+    "binary": 91.255731575,
+    "real_gap": 93.01875569
+  },
+  "source_tools": [
+    4,
+    6
+  ]
+}

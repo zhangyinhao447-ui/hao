@@ -1,0 +1,83 @@
+{
+  "held": 5,
+  "seed": 42,
+  "inputs": {
+    "script": "9b99383545f5fbe9a4bc53fff87462a05aa5be975524c2c6041d7ed067e013ef",
+    "full": "de09d8336f68d20123c693d8b8c15ad2e3943ae2f89d6cb9e8eda60375f97866",
+    "baseline": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+    "endpoints": "dfd160897b8edb5d9a48267b087411a492f7047e50ac002f60f0511c9f158cec",
+    "first_stage_archive": "a27240335e3bd674763f9c120ec2612b09d94cac4a52556c823691dcc4fb3205"
+  },
+  "lock": {
+    "sources": [
+      4,
+      6
+    ],
+    "band": 0.25,
+    "quorum": 15,
+    "weight": 0.5,
+    "real_mapping": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+    "source_mean": 96.51212609447371,
+    "source_worst": 95.98094533578025
+  },
+  "training": [
+    {
+      "donor": 4,
+      "n": 107,
+      "gan": {
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.005751524120569229,
+        "loss_final": 0.1923350989818573,
+        "pairs": 4542,
+        "violations": 0,
+        "hinge": 0.000280356616478365
+      },
+      "paired_spectral": {
+        "donor": 4,
+        "steps": 180,
+        "critic_steps": 360,
+        "parameters": 9609,
+        "generator_loss": 2.8876419067382812,
+        "link_rms": 0.004336366895586252,
+        "noise_flip_rms": 0.02055853232741356,
+        "pairs": 4542,
+        "violations": 2,
+        "hinge": 0.0012044433814650162
+      }
+    },
+    {
+      "donor": 6,
+      "n": 98,
+      "gan": {
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.004468334373086691,
+        "loss_final": 0.4038810133934021,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.0002056103945610193
+      },
+      "paired_spectral": {
+        "donor": 6,
+        "steps": 180,
+        "critic_steps": 360,
+        "parameters": 9609,
+        "generator_loss": 3.365370273590088,
+        "link_rms": 0.01100506354123354,
+        "noise_flip_rms": 0.024532198905944824,
+        "pairs": 3743,
+        "violations": 2,
+        "hinge": 0.0011064123183151082
+      }
+    }
+  ],
+  "new_core_updates": 194,
+  "sha256": "8f70d29c0073aaac8483490a007f004a02d87d66aeb70f2c89a45f34ebec368a"
+}

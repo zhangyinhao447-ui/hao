@@ -1,0 +1,17 @@
+{
+  "tool": 5,
+  "donor": 4,
+  "file": "M2T5R841C4679VB124.h5",
+  "fraction": 0.5,
+  "plan": 92,
+  "qdist": 0.13552588458652798,
+  "target_wear": 124.0,
+  "plan_wear": 123.60036750996707,
+  "gan_seed": 42,
+  "phase_seed": 6793,
+  "classification_archive": "7c649b5139b2f626671514b2685002ff32198b7f7a4a2f92e9d8e8796a12bbda",
+  "decoder": "66cf136dc31c5e5d8b643827e4173e081b32b7a399430d99cd66a2c00a252e64",
+  "inverse": "d7edeac1b71dc9306065509b01da1f71184de0eb7042c37744c215d5ba25c102",
+  "spectral_dictionary": "69eeeb8810144caf872909e1ce21111e6ac3afe97afc9a30493b19f8542271e8",
+  "sha256": "eb541d7c093494bbf762d31d2d9ac640eee71e6cb55a371de2066854bfe5745d"
+}

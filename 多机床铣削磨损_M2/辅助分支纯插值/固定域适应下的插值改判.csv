@@ -1,0 +1,10 @@
+﻿held,shots,draw,signal_row,budget,file,run,stage_code,adapt_real_means,adapt_real,adapt_interp,adapt_real_aux,adapt_interp_aux,adapt_real_admitted,adapt_interp_admitted,outcome
+4,16,3407,64,96,M2T4R65C355VB50.h5,65,1,1,1,0,0,0,False,True,新增误判
+5,8,42,988,48,M2T5R61C340VB43.h5,61,1,1,1,0,0,0,False,True,新增误判
+5,8,42,1624,48,M2T5R697C3889VB95.h5,697,1,1,1,2,2,2,False,True,新增误判
+5,8,42,1715,48,M2T5R788C4388VB109.h5,788,2,1,1,2,2,2,False,True,纠正
+5,8,3407,968,48,M2T5R41C231VB39.h5,41,1,1,1,0,0,0,False,True,新增误判
+5,8,3407,1640,48,M2T5R713C3968VB96.h5,713,1,1,1,2,2,2,False,True,新增误判
+5,32,42,1638,192,M2T5R711C3960VB96.h5,711,1,1,1,2,2,2,False,True,新增误判
+6,16,3407,1948,96,M2T6R93C512VB56.h5,93,1,1,1,0,0,0,False,True,新增误判
+6,32,3407,1896,192,M2T6R41C230VB47.h5,41,1,1,0,1,0,0,True,False,纠正

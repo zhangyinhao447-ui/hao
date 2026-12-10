@@ -1,0 +1,123 @@
+{
+  "peaks": {
+    "original_force": {
+      "dose_bends": [
+        52,
+        232
+      ],
+      "dose_relative": [
+        124,
+        192
+      ],
+      "difference_local": [
+        84,
+        200
+      ],
+      "difference_ridge": [
+        64,
+        200
+      ],
+      "consensus": [
+        84,
+        204
+      ]
+    },
+    "native_force": {
+      "dose_bends": [
+        68,
+        216
+      ],
+      "dose_relative": [
+        104,
+        172
+      ],
+      "difference_local": [
+        80,
+        200
+      ],
+      "difference_ridge": [
+        76,
+        200
+      ],
+      "consensus": [
+        100,
+        192
+      ]
+    },
+    "original_coupled": {
+      "dose_bends": [
+        40,
+        212
+      ],
+      "dose_relative": [
+        132,
+        184
+      ],
+      "difference_local": [
+        80,
+        200
+      ],
+      "difference_ridge": [
+        80,
+        200
+      ],
+      "consensus": [
+        80,
+        200
+      ]
+    },
+    "native_coupled": {
+      "dose_bends": [
+        40,
+        212
+      ],
+      "dose_relative": [
+        128,
+        184
+      ],
+      "difference_local": [
+        80,
+        200
+      ],
+      "difference_ridge": [
+        80,
+        200
+      ],
+      "consensus": [
+        80,
+        200
+      ]
+    }
+  },
+  "changes": {
+    "original_force": {
+      "real": 0,
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    },
+    "native_force": {
+      "real": 0,
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    },
+    "original_coupled": {
+      "real": 0,
+      "42": 0,
+      "2026": 0,
+      "3407": 0
+    },
+    "native_coupled": {
+      "real": 12,
+      "42": 12,
+      "2026": 12,
+      "3407": 12
+    }
+  },
+  "generated": {
+    "42": "73ba9eb5798dcc596cc64b82cbe10d80cb719b3dbed63c7342263490e8953151",
+    "2026": "15e6ce3b4276583b1eb215b40f3a40946b2e80c34f96eea2289a558ee81d6fdc",
+    "3407": "8cb473c7b4d433a37ebb320b8055ea3fff48f57c1dc0beae48116626b276dc7d"
+  }
+}

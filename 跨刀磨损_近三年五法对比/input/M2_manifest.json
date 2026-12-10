@@ -1,0 +1,22 @@
+{
+  "n": 2784,
+  "shape": [
+    2784,
+    3,
+    4096
+  ],
+  "rate": 25000,
+  "channels": [
+    "Fx",
+    "Fy",
+    "Fz"
+  ],
+  "waves_sha": "c11f60d197b1c9464139939600194dfe15ae7f4c17c2026baae5456c571d5fcc",
+  "meta_sha": "0106e5472cb8f898b1fa7fbb450b7fa735dccd01ec82fa4a6d5a077f1095b44a",
+  "force_path": "E:\\方案\\跨刀磨损_近三年五法对比\\input\\m2_waves.npy",
+  "source_counts": {
+    "4": 1856,
+    "5": 1856,
+    "6": 1856
+  }
+}

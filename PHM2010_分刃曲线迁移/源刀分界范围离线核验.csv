@@ -1,0 +1,10 @@
+﻿held,sources,lower_min,lower_max,upper_min,upper_max,actual_lower,actual_upper,oracle_lower,oracle_upper,oracle_correct,oracle_accuracy
+1,source_whole,61,117,193,221,41,153,61,193,255,80.95238095
+1,source_flutes,41,141,169,233,41,153,41,169,299,94.92063492
+1,source_subsets,41,141,169,233,41,153,41,169,299,94.92063492
+4,source_whole,41,61,153,193,117,221,61,193,231,73.33333333
+4,source_flutes,41,89,121,197,117,221,89,197,263,83.49206349
+4,source_subsets,41,89,121,197,117,221,89,197,263,83.49206349
+6,source_whole,41,117,153,221,61,193,61,193,315,100
+6,source_flutes,41,141,121,233,61,193,61,193,315,100
+6,source_subsets,41,141,121,233,61,193,61,193,315,100

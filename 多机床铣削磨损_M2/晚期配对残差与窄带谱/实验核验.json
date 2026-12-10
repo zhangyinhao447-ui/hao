@@ -1,0 +1,56 @@
+{
+  "held": [
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "late_positions_per_fold": [
+    186,
+    205,
+    195
+  ],
+  "original_files": 2784,
+  "target_file_seed_predictions": 8352,
+  "local_generator_fits": 36,
+  "new_waveform_evaluation_seed": 42,
+  "waveform_files": 15,
+  "waveform_axes": 45,
+  "first_stage_exact": true,
+  "original_predictions_reproduced": true,
+  "inputs": {
+    "fit_T4_s42.npz": "3992a60019df77bb88e9cdfb35c66aabff6165baead4555a8f75ebb31a3438cf",
+    "fit_T4_s2026.npz": "e1ba8e5a0b3b9868a8cb94994439d6d963769cd122de986b8276bb8fc93f5c46",
+    "fit_T4_s3407.npz": "5326bdeae3b3cb4e7738fdf3df9605bff62d24fe696b8abbd9f421b9e0483825",
+    "fit_T5_s42.npz": "a27240335e3bd674763f9c120ec2612b09d94cac4a52556c823691dcc4fb3205",
+    "fit_T5_s2026.npz": "7dcf7e7d286214b2d720ce05fdecd75e515c8fee6350ab10726f2441b9214c49",
+    "fit_T5_s3407.npz": "f4b3672cee3626fb64c65946eac4c32f10363126f94ee638ae38359efc70329a",
+    "fit_T6_s42.npz": "9f9de16728c7deb4e9d12b82d299955f1dc8f08175f560c323c4c8206195ed61",
+    "fit_T6_s2026.npz": "f11b864429169c725be7a8deaacc444460afe3a903588dc37fa6a3c739cbd140",
+    "fit_T6_s3407.npz": "cb3c1286ff04022490d19a167c1c194bb289c4b6c38ba1a6d7d979e7b6d8cba2"
+  },
+  "outputs": {
+    "comparison_T4_s42.npz": "51d55ef8e45b6f5e5e81823acd186bf138bd64199a40aee2759144501e6e834c",
+    "comparison_T4_s2026.npz": "832d7c00e64bb6fe7c1a77ed9adeb32b3fce69114e10824a783fcdbc00e33262",
+    "comparison_T4_s3407.npz": "f23382312f9f7cf08bdc05f9fcf401d5cf96531823c620a0249971be5876bba8",
+    "comparison_T5_s42.npz": "7c649b5139b2f626671514b2685002ff32198b7f7a4a2f92e9d8e8796a12bbda",
+    "comparison_T5_s2026.npz": "2ae199532c46cf9b13173fd513f8b07973af746a72e53256a78c68e3df864e7b",
+    "comparison_T5_s3407.npz": "6fcc30ebb3ec128db3cd9bc44702353cd2b17550e96d6b4b958dad87a0008f9e",
+    "comparison_T6_s42.npz": "3c98b54464cc87a6dcd95b4b1bce407ed28471533a0da7214d377704abe10374",
+    "comparison_T6_s2026.npz": "9fbb5ad03460d407b2c49de60cdfd38709faa7e3a75ceafa48fd9393a892bc4f",
+    "comparison_T6_s3407.npz": "c8ba01dcb42812dc0cb1a83766af2f81970d6a01665a41ca96c22669fe656cf7"
+  },
+  "code": {
+    "compare.py": "99e1138ad2099fc23a74dc879b8e6d861e208bcba2652f9fd993707bac51f75d",
+    "experiment.py": "b3cbac0189966e631d7befd80cf9a943c421af767a49187bbd72e471cd004b0f",
+    "plot_wave.py": "f88b2d5ec30a03c0f23a713154b4d0c920ad186879a6dd4dde2201083200e7ba",
+    "run_experiment.py": "f9c2d92f96fc313bb53532c2b844e19832d7d318aa1794dba302f446fba09b15",
+    "spectral.py": "60572b856bd6230d82adea02aa14e6913b155b0de231fa320ff7920aa31beb6f",
+    "train.py": "acd8851c48c1c9000c33bec18c9d9bd5c6973878777303e03516bf1f5ddc326d",
+    "waves.py": "66cf136dc31c5e5d8b643827e4173e081b32b7a399430d99cd66a2c00a252e64"
+  }
+}

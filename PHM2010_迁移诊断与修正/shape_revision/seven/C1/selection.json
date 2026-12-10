@@ -1,0 +1,18 @@
+{
+  "method": "retained",
+  "strength": 1.0,
+  "view": "seven",
+  "first": {
+    "view": "seven",
+    "normalize": 0.75,
+    "mode": "shape",
+    "strength": 1.0
+  },
+  "signature": {
+    "lock.json": "ccd8f545a4859f252c4f7c5fde0197ec4b1d5311fdeb4b7de15d619be49a5543",
+    "shape_bridge.py": "800e7cf853718b4b729b06da08c5eefe70f9ca43bdf38873093f7b482df62998",
+    "refine.py": "19d5ca01f09047c8de7a23808ab713abc379731f5dec4222162514959faac6f1"
+  },
+  "original_cv": 82.24589339954024,
+  "selected_cv": 82.24589339954024
+}

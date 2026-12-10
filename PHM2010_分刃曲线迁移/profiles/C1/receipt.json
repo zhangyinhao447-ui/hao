@@ -1,0 +1,14 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_profiles.py": "068a1a119d04caead1db11d95dee2a9347be59b84519b327b5c9d528adf236b0",
+    "PHM2010_分刃曲线迁移\\phase_validation.py": "cb63c5107fd234cd17f0231d7b02d1649d2a6fabc40410e76d1660205513737b",
+    "PHM2010_分刃曲线迁移\\profile_boundaries.py": "092cf86bf8804a7e2b5b94a200b393bcf0669a74439ddbb50b2540af8cdb77b2",
+    "PHM2010_分刃曲线迁移\\paired\\C1\\receipt.json": "017540e4faaf21942fb92179f939e8d96991b017a151f07e9a24f190c7721394",
+    "PHM2010_分刃曲线迁移\\increments\\C1\\receipt.json": "058f94e42ab915d8b20c8fe429d97d56ca871b83021a0193afc1428b2c413e07"
+  },
+  "outputs": {
+    "lock.json": "78188bf4ad4d57e419a3588ed4783a6b3706a60ac59d7cdcd4a20815a889c2d7",
+    "trace.json": "b0f1d99ff648d1219ba8b7157bdfbc505a0f1d441fa7dfd361d75c594eb37897",
+    "pred.npz": "c1ce4948521cba16a40aec26dfd40cc50b0469c62e238a56d8ef8b99a4d9ba1e"
+  }
+}

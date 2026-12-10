@@ -1,0 +1,43 @@
+{
+  "sources": [
+    1,
+    6
+  ],
+  "inner_donors": [
+    1,
+    6
+  ],
+  "cv": [
+    [
+      88.01835768540427,
+      89.26233868437168,
+      88.01835768540427,
+      88.01835768540427
+    ],
+    [
+      91.75659589121958,
+      94.53834115805947,
+      93.68999841652061,
+      90.28870954322323
+    ]
+  ],
+  "methods": [
+    "incumbent",
+    "order",
+    "margin",
+    "landmark"
+  ],
+  "selected": "order",
+  "archive_route": "registered",
+  "coefficients": null,
+  "signature": {
+    "PHM2010_分刃曲线迁移\\calibrate_decisions.py": "44b67eb1205108f083b37eee1f2d6ef3bfd058f2a50cb8dbf002189f4bbbfd2f",
+    "PHM2010_迁移诊断与修正\\revised\\force\\C4\\lock.json": "43e5d883a574290b5a947e398f37077e1f7abd622337037f67c646536368064a",
+    "PHM2010_迁移诊断与修正\\safe\\force\\C4\\lock.json": "c92245ec9cbceb07c910b522d1237d9c1bd35b06293d2ed01f06e7d6da5cc20d",
+    "PHM2010_迁移诊断与修正\\safe\\force\\C4\\receipt.json": "682b617541b65e33f6f421ab6c7290ac60c0b41a164c642fbdf763679c9539db",
+    "PHM2010_迁移诊断与修正\\transfer_fix.py": "5a868071783a8dacbf4fd638f02c3cb0fc1efe5dd2aa3baada27e8e566031594",
+    "PHM2010_迁移诊断与修正\\ordinal.py": "0959959434cd6f276b1c3c2f7dc1a7a7a0de1a9d29707731b4e247754222d24b",
+    "PHM2010_迁移诊断与修正\\consensus.py": "f60d3f72b6e835629d81b4187c6113890e70234ea8df75932f598c592976795b",
+    "PHM2010_迁移诊断与修正\\shape_bridge.py": "800e7cf853718b4b729b06da08c5eefe70f9ca43bdf38873093f7b482df62998"
+  }
+}

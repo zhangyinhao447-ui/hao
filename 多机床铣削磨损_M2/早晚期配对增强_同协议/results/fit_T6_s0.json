@@ -1,0 +1,34 @@
+{
+  "sha256": "086c9f1244521ab76913f7a81de4b070c9b1a87bc512a7ead2dfffcad6db070e",
+  "protocol": "970e7de474be0a6b3a30515389b552aaf6db105ab8cfcb680aaad7c3e35fa46e",
+  "logs": {
+    "time": [
+      {
+        "donor": 4,
+        "pairs": 135,
+        "violations": 0,
+        "hinge": 0.0006556271539345098
+      },
+      {
+        "donor": 5,
+        "pairs": 112,
+        "violations": 0,
+        "hinge": 0.004920221832101168
+      }
+    ],
+    "wear": [
+      {
+        "donor": 4,
+        "pairs": 135,
+        "violations": 0,
+        "hinge": 0.0006556271539345098
+      },
+      {
+        "donor": 5,
+        "pairs": 112,
+        "violations": 0,
+        "hinge": 0.00492022183210119
+      }
+    ]
+  }
+}

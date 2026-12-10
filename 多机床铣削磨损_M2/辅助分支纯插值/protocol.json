@@ -1,0 +1,93 @@
+{
+  "tools": [
+    4,
+    5,
+    6
+  ],
+  "shots": [
+    8,
+    16,
+    32
+  ],
+  "draws": [
+    42,
+    2026,
+    3407
+  ],
+  "arms": [
+    "direct_real",
+    "direct_interp",
+    "adapt_real",
+    "adapt_repeat",
+    "adapt_interp",
+    "adapt_interp_feedback"
+  ],
+  "heads": [
+    "fused",
+    "means",
+    "tucker"
+  ],
+  "primary": [
+    "adapt_real",
+    "adapt_interp"
+  ],
+  "secondary": [
+    "direct_interp",
+    "adapt_repeat",
+    "adapt_interp_feedback"
+  ],
+  "sampling": "M2: two labeled source tools, k per source and stage; held tool contributes 928 anonymous test features.",
+  "interpolation": "Original cross-tool, same-stage matched source pair sampler, source-estimated process background, lambda uniform in [0.2,0.8], independent source-only interpolation admission and weighting. Each stage has a maximum of 25% extra rows and 10% extra loss mass. No GAN or GAN-paired screening.",
+  "placement": "Use interpolated metric-scaled Tucker cores only in the auxiliary SVM after fitting the real-only projection. The fixed comparison reuses the two real-only UDA iterations, mean scores, class shifts and real neighbor votes. Apply the same per-stage core shift to additional samples.",
+  "controls": "Direct transfer uses the same source bank. Matched repeat substitutes the measured source reference for each interpolated vector, retaining label and mass. Feedback fits the augmented auxiliary SVM before each of the same two UDA iterations and allows it to influence target-stage assignments.",
+  "selection": "Same frozen source-selected M2 rank, feature scales, SVM parameters and directional gate in every arm. Adapted arms use fixed identity__conditional from the previous experiment. Fit all folds before scoring.",
+  "content": {
+    "run_interpolation.py": "7e4b6829fdff44673ff2f1da77b135b76e1e815414128d3803b224116951c600",
+    "m2_adaptation.py": "20b65fdeb586673681b862cc686263fe43af33de63bc3061ca0f3e99c7957199",
+    "run_adaptation.py": "9cd57fc24715d8f98e81b9290a0ac429f9c140e0928b53742c748c61e3783cd5",
+    "m1_state_tucker.py": "44fddf7dc8e4762188647300b3ddf8fd3da178d6a3b220731fe13acb4fb7c569",
+    "m1_sparse_svm.py": "82fce5ba291173d0e11f02233f8475d3557707528c52b70c111bf641fb7b03b6",
+    "m1_directional_gate.py": "860f292f0ed69f4020bb04ae75694cf3a27f0fa9c3d202960af700a5289cc82b",
+    "m1_slice_gate.py": "9148003d708b9b3cb52474709dd1967c2f519b5fabbd0c562beafa3f98e02405",
+    "run_m1_state_contrast.py": "dc908aae4fb27b0cc20a72aeb00de90926f367f171597ab8b6206cb83fa9479e",
+    "m1_state_gan.py": "f1346ab2eb788619ea55b15c1b7533085da7d75c0d9efa4562a3c4ba79ba8549",
+    "m1_paired_residual_gan.py": "4dc6f94d51e5b4e5fca407e9e45b6921e07cc1ca3fc100dd46207a9e8c9ac0fe",
+    "m1_paired_residual_quality.py": "6571cff2d026de85ac99e9985779fbdac2fdea616450e87a12b1ef1edc4cce5f",
+    "m1_paired_residual_data.py": "04f48963e5bbdf3745d8281ac32fff03533ff8e99132aba71260c7740bfe5206",
+    "sequential_m3.py": "3b0b3c78d6f263b0114cf6c6c0ed6a37fe9d9d8ffc7f6fa04e4fda0247c1d39b"
+  },
+  "inputs": {
+    "parent_protocol": "66e4745bacbb5c524f1ac045ea6f2364730c1b31cdd0d58536365cd4da53b28a",
+    "features": "ca1295d58e3b325d93896589a18fa2bd60535ec4bd4edc8adc1aefdf9aa0bc8c",
+    "baseline": {
+      "T4_k8_s42": "28a7321000949be3e9d53cfa5284e6dbb40e60700a9fd0f190c23c257e8e34be",
+      "T4_k8_s2026": "cbc0d044b9c2ed6dbc94b103cfba811f7fd31cb827ac387413d9086273b02457",
+      "T4_k8_s3407": "27756bde632f4c7a1bb0d9cfb703c9a5228b250c46c65567c7f1cdb02b6bfe25",
+      "T4_k16_s42": "bcdd324d59e91a3af067bd0708fd597eae9eaa27124e560458e2a66b830416de",
+      "T4_k16_s2026": "fe37ce0f79c8249c07640e60d2eb2d29d86f20900f5773324f7fe98adc8d0f48",
+      "T4_k16_s3407": "37be32f5bb9b2e34ee952eb42d7ed32feedcbc64c69c494d2779c105123c5b06",
+      "T4_k32_s42": "be36ae520b0635a3c1991d78b99f7840315bcb42a0a0588300ba4a6a2cb93722",
+      "T4_k32_s2026": "1b955735d124ce1096f701a1259641cb4beea98e3ded626b741389addd225a2d",
+      "T4_k32_s3407": "382b48b3673429b85f720a749d6e502f59537188046b4f7085078830e227527f",
+      "T5_k8_s42": "84280f03ac56e9e5161263776ead2c37ecf1c1c456d08c5949e7658131077c30",
+      "T5_k8_s2026": "2509434877fca48308eb44b9f9a4dc151a76db98af0db468f6e33d24adeba4b8",
+      "T5_k8_s3407": "50971c9531f03bfec3774c7c186d86a44c89cfe2f35172a4d9a4e14a52db8552",
+      "T5_k16_s42": "313e6c3627d787447f29ad51babaf7d8d4b05357bab0a9ce0ac2fa67361dcfe5",
+      "T5_k16_s2026": "4ede9f3631fbef4dcd53414e4f32a18419206d13efe946b1ec95af83ec57a3c7",
+      "T5_k16_s3407": "3b2b5cc7b3ca4c959563a85dfa5ebb7890d3d3f43aa3394a0b41dfac45e79f86",
+      "T5_k32_s42": "86013ad6f644da67d45d7fc316fda747706ebdf9fe839d582e048309c035ffdd",
+      "T5_k32_s2026": "09012e9463134f2feefdcfb1b72a7989edbb601de24bbcef9c5bbf95245fa570",
+      "T5_k32_s3407": "34a700123abe0d26cf06b0ed3dd9364905ee8494f8f09f29aa0908eff145bd17",
+      "T6_k8_s42": "11b24a96732b846e801188347ae332e0719026ff19eb0d80013b35ea028f39d5",
+      "T6_k8_s2026": "aaed915383d0745e504fba7d63a2e684ecb3e512f735b1cd9ea4d3236b0c27fe",
+      "T6_k8_s3407": "450326261d97b8de1ec1865cf3e412ea74edf3b53dba328c667d5b5a41aaa255",
+      "T6_k16_s42": "87078f315949232a43fe4aea003c492fc3ea6ebf69da4bb423e230c0da74f825",
+      "T6_k16_s2026": "a1b4fc7acdd8550ebf19d294071c60874c538eaac6c4eb76565175b59e4b755a",
+      "T6_k16_s3407": "6a9dbbae428b27fc00ac837c60380545a731a16397ef535709f1e0277720beef",
+      "T6_k32_s42": "d41db68135fa406680fb26187d63635d798c377ae765c19abb39741527e8edfe",
+      "T6_k32_s2026": "410614c11f2fff33b9b6ee5bf9b6c103819dd0cda1c1eb16bd78c78f956f79f1",
+      "T6_k32_s3407": "4467a18101638ac509f8358bf43d51c9f2f1a153f11dc31e000441c39d3ea334"
+    }
+  },
+  "signature": "35bb2e75dd3e94c1dbddf5a8afc0a34c99c928314627e39092b434dd6401c4b9"
+}

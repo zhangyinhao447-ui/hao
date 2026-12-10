@@ -1,0 +1,30 @@
+{
+  "folds": [
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "files": 2784,
+  "paired_file_seeds": 8352,
+  "added_late_per_fold": [
+    186,
+    205,
+    195
+  ],
+  "generation_by_part": {
+    "base": 18,
+    "compact": 36,
+    "paired_spectrum": 54,
+    "replay": 18
+  },
+  "existing_predictions_verified": true,
+  "held_tool_labels_used_for_model_fitting": false,
+  "early_late_history_sha256": "254d9412719e16af71e813f714597ae2a9daa2130b9ecd92f5707e9032cbc8e2",
+  "runner": "8fbd79891258a0090e5a995ebc94da06ae8d470ac1b25db0cbe5af0d81b45341",
+  "scorer": "343a17cc00a99d5f61883c65d78874947484b628f412cc4e18c0e22f3af16b24"
+}

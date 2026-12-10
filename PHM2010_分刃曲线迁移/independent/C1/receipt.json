@@ -1,0 +1,14 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_independent.py": "e2b079639aa032e8a35161ed5739a65a1575cf08a43402874566cbee12e74c89",
+    "PHM2010_分刃曲线迁移\\independent_boundaries.py": "07c0825689345a7b858350646136d518d9cd1d4c461ae719d6b08e7aa518b52e",
+    "PHM2010_分刃曲线迁移\\transition_pairs.py": "beca5759ceae8d53148bee43d172b467b694214658aebed9360fc9680e923715",
+    "PHM2010_分刃曲线迁移\\paired\\C1\\receipt.json": "017540e4faaf21942fb92179f939e8d96991b017a151f07e9a24f190c7721394",
+    "PHM2010_分刃曲线迁移\\transition\\C1\\receipt.json": "8f7e537449b16e4900f6ab786b5e1ef303ea7ee4ed9f9d99e671152f4db09d35"
+  },
+  "outputs": {
+    "lock.json": "9ac6f8a4d014130f107ea8c0280d4d9537a861b378b64af19c04e83748d6db37",
+    "trace.json": "6e600709d9984b7b754c0a584c6456ef9d020519fe300eab6c82febf0f33b923",
+    "pred.npz": "b2d06c94d988f45169e62ddcfeda77a525b3e3953349d3fbedc9d2163917bb37"
+  }
+}

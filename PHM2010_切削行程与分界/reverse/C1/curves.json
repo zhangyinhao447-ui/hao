@@ -1,0 +1,165 @@
+{
+  "reverse_source_risk_minimizers": {
+    "central": {
+      "physical/records": [
+        116,
+        196
+      ],
+      "physical/proportions": [
+        112,
+        196
+      ],
+      "physical/collections": [
+        88,
+        200
+      ],
+      "relative/records": [
+        104,
+        196
+      ],
+      "relative/proportions": [
+        96,
+        200
+      ],
+      "relative/collections": [
+        96,
+        192
+      ]
+    },
+    "travel": {
+      "physical/records": [
+        104,
+        196
+      ],
+      "physical/proportions": [
+        72,
+        196
+      ],
+      "physical/collections": [
+        76,
+        228
+      ],
+      "relative/records": [
+        100,
+        200
+      ],
+      "relative/proportions": [
+        96,
+        200
+      ],
+      "relative/collections": [
+        84,
+        196
+      ]
+    },
+    "central_phase": {
+      "physical/records": [
+        104,
+        184
+      ],
+      "physical/proportions": [
+        96,
+        180
+      ],
+      "physical/collections": [
+        84,
+        212
+      ],
+      "relative/records": [
+        100,
+        204
+      ],
+      "relative/proportions": [
+        96,
+        196
+      ],
+      "relative/collections": [
+        92,
+        204
+      ]
+    },
+    "entry_force": {
+      "physical/records": [
+        76,
+        192
+      ],
+      "physical/proportions": [
+        68,
+        200
+      ],
+      "physical/collections": [
+        68,
+        208
+      ],
+      "relative/records": [
+        84,
+        192
+      ],
+      "relative/proportions": [
+        80,
+        200
+      ],
+      "relative/collections": [
+        80,
+        192
+      ]
+    },
+    "response_force": {
+      "physical/records": [
+        116,
+        256
+      ],
+      "physical/proportions": [
+        96,
+        268
+      ],
+      "physical/collections": [
+        108,
+        272
+      ],
+      "relative/records": [
+        72,
+        192
+      ],
+      "relative/proportions": [
+        72,
+        200
+      ],
+      "relative/collections": [
+        76,
+        180
+      ]
+    },
+    "response_vibration_ae": {
+      "physical/records": [
+        92,
+        252
+      ],
+      "physical/proportions": [
+        84,
+        256
+      ],
+      "physical/collections": [
+        64,
+        272
+      ],
+      "relative/records": [
+        80,
+        196
+      ],
+      "relative/proportions": [
+        80,
+        196
+      ],
+      "relative/collections": [
+        76,
+        180
+      ]
+    }
+  },
+  "generated": {
+    "42": "73ba9eb5798dcc596cc64b82cbe10d80cb719b3dbed63c7342263490e8953151",
+    "2026": "15e6ce3b4276583b1eb215b40f3a40946b2e80c34f96eea2289a558ee81d6fdc",
+    "3407": "8cb473c7b4d433a37ebb320b8055ea3fff48f57c1dc0beae48116626b276dc7d"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "fits": {
+    "LS_SOM": {
+      "fits": 18,
+      "training_seconds": 102.32000000000001,
+      "devices": [
+        "cpu"
+      ]
+    },
+    "RAHAN": {
+      "fits": 18,
+      "training_seconds": 1290.9699999999998,
+      "devices": [
+        "cpu"
+      ]
+    },
+    "FAADG": {
+      "fits": 18,
+      "training_seconds": 314.04000000000013,
+      "devices": [
+        "cpu"
+      ]
+    },
+    "Cai_MFSAN": {
+      "fits": 18,
+      "training_seconds": 2640.09,
+      "devices": [
+        "cpu"
+      ]
+    },
+    "CDAGAN": {
+      "fits": 18,
+      "training_seconds": 561.46,
+      "devices": [
+        "cuda"
+      ]
+    }
+  },
+  "folds": {
+    "M2": {
+      "T4": {
+        "test_n": 928,
+        "train_n": 1856,
+        "stages": [
+          39,
+          676,
+          213
+        ],
+        "target_repeated_rows": 0,
+        "source_target_duplicate_hashes": 0
+      },
+      "T5": {
+        "test_n": 928,
+        "train_n": 1856,
+        "stages": [
+          39,
+          713,
+          176
+        ],
+        "target_repeated_rows": 0,
+        "source_target_duplicate_hashes": 0
+      },
+      "T6": {
+        "test_n": 928,
+        "train_n": 1856,
+        "stages": [
+          36,
+          696,
+          196
+        ],
+        "target_repeated_rows": 0,
+        "source_target_duplicate_hashes": 0
+      }
+    },
+    "PHM": {
+      "C1": {
+        "test_n": 315,
+        "train_n": 630,
+        "stages": [
+          40,
+          112,
+          163
+        ],
+        "target_repeated_rows": 0,
+        "source_target_duplicate_hashes": 0
+      },
+      "C4": {
+        "test_n": 315,
+        "train_n": 630,
+        "stages": [
+          116,
+          104,
+          95
+        ],
+        "target_repeated_rows": 1,
+        "source_target_duplicate_hashes": 0
+      },
+      "C6": {
+        "test_n": 315,
+        "train_n": 630,
+        "stages": [
+          60,
+          132,
+          123
+        ],
+        "target_repeated_rows": 0,
+        "source_target_duplicate_hashes": 0
+      }
+    }
+  },
+  "predictions": 55935,
+  "metrics": "file-level per held cutter and seed; equal weight seeds followed by cutters",
+  "versions": {
+    "python": "3.9.13",
+    "pytorch": "2.8.0+cu128",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "sklearn": "1.6.1"
+  },
+  "source_scores_sha": "ec58987508a37e2b072e44f0e815f95269e3504fb0136c7c8ec6cd9323899f59",
+  "outputs": {
+    "总表.csv": "dc453383b7dbcd47b7725e5267966bba30b0ba3588e465372d221bb497639c85",
+    "逐刀均值.csv": "51c103ed2a41b74623b1c967487a6df9558f3697cfe4f29bf2904706b860cd58",
+    "逐刀逐种子及混淆计数.csv": "a070e2a45deff735f50422bee4112cf97a96e6d1efed0bd34445c29661aec100",
+    "逐文件预测.csv": "90722f06097269e0a871dfb78e79c453fc05681614d1d9fb59c64ee849715e3a"
+  },
+  "central": {
+    "M2_4.json": "7ad8be4bb385e114cb95792ccf317abb66abe18d9e3834f890b4356d8cd23949",
+    "M2_4.npz": "065f76aa5bb625151a4ae66edf37424bdf841ae2d068f531a29b6142f9f02238",
+    "M2_5.json": "a4997bdb10a2ffc3fafc978084d3e247a041ec0b9c6a22403d37ead5cab0469e",
+    "M2_5.npz": "9e54426287a095f1639301aa8fcf2b38654d102bf2b271eb6841d42a665f30e5",
+    "M2_6.json": "bbf557c7325438da7e154189f6828caa05c4cb3fdb37af553f4a03ba9d261f06",
+    "M2_6.npz": "debbf14824fe407c4d8ee2b2440d40d6286eda7c6e1e44d7575e32c1233559c0",
+    "PHM_1.npz": "5eb101a20e7e3cd0d6ef525e65a521f7a4ad5441dc2307c1a1335f1dcbbb434f",
+    "PHM_4.npz": "92975f1e6710b6b102256286dc75c4ca93075c99a2f3285076af40b0b4888933",
+    "PHM_6.npz": "4ef769b8daf742ddb7a5c4790b80c27d2c81b2fc199d27353a819868d0104680"
+  }
+}

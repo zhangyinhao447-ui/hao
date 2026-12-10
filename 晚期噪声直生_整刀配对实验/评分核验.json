@@ -1,0 +1,22 @@
+{
+  "fold_seeds": 18,
+  "paired_file_seeds": 11187,
+  "independent_tools": 6,
+  "truth_files": {
+    "M2": "0106e5472cb8f898b1fa7fbb450b7fa735dccd01ec82fa4a6d5a077f1095b44a",
+    "PHM": "c156db426ee082db30d75f6b0221aa9b2bb529d1b96eb605c553e2bdacb0e716"
+  },
+  "source_reference_table": "eeaa5ff6c537c5da5947d0bb361bcdb21f9c8cd0980352d3451898f16e26f28d",
+  "predictions": "77df181bf80aa5ccb7d6d6b4b6d538782dc91f6651e7140786e3da458e94fdc2",
+  "score_script": "99e04f83e3d0a5401db33bcdbcf58a99bde5c635d79843ba0c1e826c07ea60a5",
+  "noise_only_replay_max_abs_error": 3.5762786865234375e-07,
+  "max_A_train_feature_error": {
+    "warm": 0.0,
+    "core": 0.0,
+    "spec": 0.0
+  },
+  "A_train_mismatch": {
+    "direct_mismatch": 0,
+    "final_mismatch": 0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "selected": "boundary_calibrated",
+  "input": "consensus/force/C6/pred.npz",
+  "source_prediction_sha256": "02637094148dd2f3fc25b481ad48eb304032dee46e41c94374a09cb324f753dc",
+  "sha256": "013049927a8ca842771ff65dbf5880bad5a1c82e10ff56e9df75210d861f9f38"
+}

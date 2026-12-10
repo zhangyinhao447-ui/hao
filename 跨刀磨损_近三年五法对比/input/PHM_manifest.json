@@ -1,0 +1,22 @@
+{
+  "n": 945,
+  "shape": [
+    945,
+    3,
+    4096
+  ],
+  "rate": 25000,
+  "channels": [
+    "Fx",
+    "Fy",
+    "Fz"
+  ],
+  "waves_sha": "bb4d021bc33e5f7e1fd88ac9e9adf1def2f2298420418cfd64377f030fdf2e20",
+  "meta_sha": "c156db426ee082db30d75f6b0221aa9b2bb529d1b96eb605c553e2bdacb0e716",
+  "force_path": "E:\\方案\\PHM2010_四组跨刀消融\\prepared\\waves.npy",
+  "source_counts": {
+    "1": 630,
+    "4": 630,
+    "6": 630
+  }
+}

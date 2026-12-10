@@ -1,0 +1,14 @@
+{
+  "datasets":{"M2":[4,5,6],"PHM":[1,4,6]},
+  "seeds":[42,2026,3407],
+  "A":"Original wear-weighted feature interpolation and bounded residual GAN; frozen original features replayed plus an independent retraining check.",
+  "B":"G1(z8) gives normalized force; G2(force, independent z8) gives the core. An auxiliary spectral head and a provisional core in pass one preserve the reference training and downstream safeguards.",
+  "noise":"One uniform noise coordinate is ranked against source wear for the monotone loss. The other seven are standard Gaussian. Neither generator receives any interpolated feature vector.",
+  "supervision":"Source donor late interiors as real examples. Interpolants enter a weak distributional loss with weight 0.1 using 16 fixed projections in four equal-count progress strata. It replaces per-anchor displacement. All generators train on source-only data.",
+  "budget":"Per donor per seed, each of two passes takes 180 generator and 360 critic steps. Batch 32, width 40, WGAN-GP 10, Adam rates 0.0003/0.0004, monotonicity weight 0.5.",
+  "critic_coordinates":"Exactly as in A: pass one uses shared fold features with original group scaling and the native unscaled physical condition; pass two uses source-donor standardized force, core, spectrum and physical condition.",
+  "primary_protection":"Same donor wear-score projection with the original interpolation-centred box, and same support-vector margin test; rollback uses each arm's own provisional core.",
+  "sensitivity":"Also score B with the clipping box centered on B's own noise-generated core, removing deployment-time interpolation values.",
+  "readouts":{"pre":"native direct classification before full-cutter decoding","post":"frozen adaptive confirmed_primary decoder"},
+  "scoring":"Mean of three held cutters and three seed scores with equal weight. Three classes; late recall TP_late / N_real_late. No label tuning or checkpoint selection."
+}

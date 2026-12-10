@@ -1,0 +1,14 @@
+{
+  "model": "1f678ddbbb13f3f00138c63562d3736f800127f747113d687dc4e49174516632",
+  "masked": [
+    [],
+    [
+      "run",
+      "stage_code",
+      "wear"
+    ]
+  ],
+  "shuffle": 813031,
+  "compared_to": "E:\\方案\\PHM2010_切削行程与分界\\events\\C6",
+  "all_decisions_identical": true
+}

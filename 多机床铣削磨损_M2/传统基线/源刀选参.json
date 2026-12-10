@@ -1,0 +1,5942 @@
+[
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      86.64320429026311
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      86.6432042902631,
+      75.8816232500443
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      87.04453441295547,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      91.53439153439153
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      86.64320429026311
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      87.39495798319328,
+      91.53439153439153
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.31652661064426,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      81.48148148148148,
+      81.66494668042654
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      100.0
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 4
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      100.0
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.65032679738562,
+      100.0
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      86.6432042902631
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      81.66494668042654
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      91.31652661064426
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      91.31652661064426
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      100.0
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      100.0
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.31652661064426
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      93.58083881410452
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      89.11335578002245,
+      86.79308679308679
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 4.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      95.81699346405229
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.83129683936136,
+      93.58083881410452
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      93.73737373737376,
+      95.81699346405229
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.62005450037904,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.65032679738562,
+      95.81699346405229
+    ],
+    "parameters": {
+      "min_samples_leaf": 2
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      84.1058201058201,
+      79.93376068376068
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      97.9146301726947
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      100.0
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      95.81699346405229
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.83129683936136,
+      100.0
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      93.7381404174573,
+      100.0
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.83129683936136,
+      100.0
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.62314388120839,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.83129683936136,
+      100.0
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      81.66494668042654,
+      86.96969696969697
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.83129683936136
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.83129683936136,
+      93.73737373737373
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      89.5404347737005,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      87.39495798319328,
+      97.9146301726947
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      89.5404347737005,
+      97.9146301726947
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      89.5404347737005,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      89.5404347737005,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      93.73737373737376,
+      97.9146301726947
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      96.83773421478338
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      84.52614052614052,
+      85.18518518518518
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.89909015715467,
+      95.83333333333334
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      97.89909015715467,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 4.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      96.87423687423687
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.82763320468239,
+      96.83773421478338
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.64219988910098,
+      96.83773421478338
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      93.74311842427207,
+      96.83773421478338
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      90.54850565148048,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.58408842619369,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      94.78645216350134,
+      90.66543651251297
+    ],
+    "parameters": {
+      "min_samples_leaf": 4
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      98.95807895807897
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      83.30019187162044,
+      82.79981872862851
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      96.86811842427207
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      98.95807895807897
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      98.95807895807897
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      93.86416861826697
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      92.69616772027572,
+      98.95807895807897
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      88.48046383950333,
+      100.0
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      90.60041407867494,
+      98.95807895807897
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      87.44458128078817,
+      100.0
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      92.69549687460135,
+      98.95807895807897
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      77.08188335918828
+    ],
+    "parameters": {
+      "min_samples_leaf": 4
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      93.7211442595291,
+      96.86811842427207
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      90.43586550435866,
+      77.62447762447763
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      96.86811842427207
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      94.77739507590253,
+      96.86811842427207
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      93.7211442595291,
+      96.86811842427207
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      96.86811842427207
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      90.58157488419968,
+      96.86811842427207
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      87.2615039281706,
+      96.86811842427207
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.62005450037904,
+      96.86811842427207
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      87.2615039281706,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      91.64219988910098,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 4,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      5,
+      6
+    ],
+    "macro_f1": [
+      94.77739507590253,
+      96.86811842427207
+    ],
+    "parameters": {
+      "min_samples_leaf": 4
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      86.6432042902631,
+      95.81699346405229
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      75.8816232500443,
+      82.22222222222223
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      100.0
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 4.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.65032679738562,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      86.6432042902631,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      75.8816232500443,
+      95.81699346405229
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      76.91197691197691
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      86.6432042902631,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      86.6432042902631
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      86.6432042902631,
+      76.22103386809269
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.31652661064426
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      86.6432042902631
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.66666666666666,
+      91.31652661064426
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.31652661064426
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      86.6432042902631
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      91.37085137085137
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      93.58083881410452,
+      89.11335578002245
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      97.9146301726947
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      93.73737373737376,
+      93.58083881410452
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.83129683936136
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 4.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.88867805186592,
+      97.9146301726947
+    ],
+    "parameters": {
+      "min_samples_leaf": 2
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.81699346405229
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      93.58083881410452
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      93.73737373737376,
+      95.75757575757576
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.75757575757576
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.75757575757576
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      93.69458128078817
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      84.1058201058201,
+      87.04453441295547
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      100.0
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      93.69458128078817
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      100.0
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 4.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      93.58083881410452,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      86.5934065934066,
+      97.9146301726947
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      89.0092333229588,
+      97.9146301726947
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.37085137085137,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      89.0092333229588,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      93.7381404174573,
+      93.58083881410452
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      84.20137784843668,
+      93.58083881410452
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.83129683936136,
+      97.9146301726947
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.62005450037904,
+      97.9146301726947
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      93.7381404174573,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.62314388120839,
+      97.9146301726947
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.65032679738562,
+      97.9146301726947
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.62005450037904,
+      97.9146301726947
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.82763320468239,
+      93.56664951106536
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      92.53646937857464,
+      90.19577437487885
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      93.56664951106536
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.82763320468239,
+      93.56664951106536
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 4.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      94.86992798330255,
+      96.83773421478338
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.87344913151365,
+      96.85821123321125
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.89909015715467,
+      94.75968230573977
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.82763320468239,
+      94.672502919404
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.91641229141229,
+      95.77241995152443
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      97.91641229141229,
+      95.77241995152443
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.8707708948789,
+      95.77241995152443
+    ],
+    "parameters": {
+      "min_samples_leaf": 2
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      94.7778747200155,
+      95.75757575757576
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      86.79308679308679,
+      90.30118114786308
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      98.95807895807897
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      93.7381404174573,
+      95.75757575757576
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      95.82763320468239,
+      98.95807895807897
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 4.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.87349687349686,
+      98.95807895807897
+    ],
+    "parameters": {
+      "min_samples_leaf": 2
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      94.75968230573977,
+      100.0
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.4388897487489,
+      98.95807895807897
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.37085137085137,
+      73.96932285821175
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      94.7778747200155,
+      96.86811842427207
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      92.69616772027572,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      94.78669122386022,
+      98.95807895807897
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      92.53646937857464
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      91.37085137085137,
+      90.32893032893034
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      100.0,
+      95.77241995152443
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      95.77241995152443
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      95.77241995152443
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      98.95807895807897,
+      96.83773421478338
+    ],
+    "parameters": {
+      "min_samples_leaf": 2
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      96.83773421478338
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      94.70153641639185,
+      92.53646937857464
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      94.70153641639185
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      95.77241995152443
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.87344913151365,
+      95.79818031430935
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 5,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      6
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      96.83773421478338
+    ],
+    "parameters": {
+      "min_samples_leaf": 2
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      86.64320429026311,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      81.66494668042654
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      100.0,
+      100.0
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      100.0
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      100.0
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      86.64320429026311,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      86.64320429026311,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      100.0
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      95.81699346405229
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.31652661064426,
+      82.22222222222223
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      86.6432042902631
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      100.0,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      100.0,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      87.04453441295547,
+      91.53439153439153
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.31652661064426,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.31652661064426,
+      91.53439153439153
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.31652661064426,
+      91.53439153439153
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.31652661064426,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.31652661064426,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      100.0,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      86.6432042902631
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      81.66494668042654,
+      62.43386243386243
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.66666666666666,
+      78.86382623224728
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      87.4074074074074
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      91.53439153439153
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 8,
+    "budget": 48,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      87.04453441295547,
+      86.6432042902631
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      93.69458128078817
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.37085137085137,
+      81.8958818958819
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      93.58083881410452
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      89.5404347737005,
+      93.58083881410452
+    ],
+    "parameters": {
+      "min_samples_leaf": 2
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      87.4074074074074
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      93.58083881410452,
+      85.01959797941687
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      91.72776148582601
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      89.47390104231037
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      93.7381404174573
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.72776148582601,
+      95.75757575757576
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      93.69458128078817
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      82.39709851551957,
+      87.04453441295547
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      100.0,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.62005450037904,
+      95.81699346405229
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.37085137085137,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.37085137085137,
+      89.32265598932267
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      93.58083881410452,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      93.58083881410452,
+      80.78078078078079
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.37085137085137,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      100.0
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.83333333333334,
+      93.58083881410452
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      87.07010582010581,
+      81.52724152724153
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.83333333333334,
+      97.9146301726947
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.83333333333334,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      97.9146301726947
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      93.58083881410452
+    ],
+    "parameters": {
+      "min_samples_leaf": 4
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      93.69458128078817
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      89.3123973727422,
+      87.04453441295547
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.81699346405229
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      93.73737373737376
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.81699346405229
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 16,
+    "budget": 96,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      93.58083881410452
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      92.6635552280357,
+      96.86811842427207
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      86.38703228309834,
+      83.04022315917726
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.81771633384535,
+      94.672502919404
+    ],
+    "parameters": {
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      91.53439153439153,
+      95.77241995152443
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      92.6635552280357,
+      94.672502919404
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 4.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      84.74629195940672,
+      96.86811842427207
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      90.43586550435866
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      96.83773421478338,
+      82.22222222222223
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      96.83773421478338,
+      91.53439153439153
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      96.83773421478338,
+      85.87556234615059
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      96.83773421478338,
+      92.62004777201219
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 42,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      85.70598248017602,
+      95.81699346405229
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.91641229141229,
+      95.77241995152443
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      84.91157498006812,
+      87.96207095509241
+    ],
+    "parameters": {
+      "shrinkage": "auto"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.75757575757576
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      93.69458128078817,
+      94.672502919404
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      94.672502919404
+    ],
+    "parameters": {
+      "C": 10.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      93.86416861826697,
+      96.83773421478338
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      94.70153641639185,
+      95.82763320468239
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      94.70153641639185,
+      89.51871520562355
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      97.9146301726947,
+      95.8491045991046
+    ],
+    "parameters": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      96.83773421478338,
+      82.99081035923143
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.75757575757576,
+      95.82763320468239
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 2026,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      94.75968230573977,
+      97.9146301726947
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.82926034538937,
+      92.68413563357578
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      76.12573641494663,
+      83.04022315917726
+    ],
+    "parameters": {
+      "shrinkage": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      93.75,
+      95.77241995152443
+    ],
+    "parameters": {
+      "n_neighbors": 9,
+      "weights": "distance"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.82926034538937,
+      95.77241995152443
+    ],
+    "parameters": {
+      "C": 10.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.82926034538937,
+      94.73355558274204
+    ],
+    "parameters": {
+      "C": 100.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "means_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      87.33863151773599,
+      94.73355558274204
+    ],
+    "parameters": {
+      "min_samples_leaf": 1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_logit",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      96.86811842427207,
+      88.43154826282665
+    ],
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_lda",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      90.28849560248293,
+      77.7459828307286
+    ],
+    "parameters": {
+      "shrinkage": 0.5
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_knn",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      95.81699346405229,
+      93.7381404174573
+    ],
+    "parameters": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_linear_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      94.70153641639185,
+      87.39495798319328
+    ],
+    "parameters": {
+      "C": 0.1
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_rbf_svm",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      92.45311112137968,
+      90.50403787245892
+    ],
+    "parameters": {
+      "C": 1.0,
+      "gamma_multiplier": 0.25
+    }
+  },
+  {
+    "held": 6,
+    "shots": 32,
+    "budget": 192,
+    "draw": 3407,
+    "arm": "stats28_rf",
+    "donor_tools": [
+      4,
+      5
+    ],
+    "macro_f1": [
+      88.57222106650023,
+      92.68413563357578
+    ],
+    "parameters": {
+      "min_samples_leaf": 2
+    }
+  }
+]

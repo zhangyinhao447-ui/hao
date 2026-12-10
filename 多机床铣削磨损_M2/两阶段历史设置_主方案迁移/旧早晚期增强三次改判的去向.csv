@@ -1,0 +1,4 @@
+﻿file,truth,held,seed,previous_single,previous_serial,current_final_real,current_final_interp,current_final_parallel_off,current_final_serial_off,current_final_serial_on,current_final_fixed_serial
+M2T6R38C219VB47.h5,1,6,2026,1,0,1,1,1,1,1,1
+M2T6R62C343VB52.h5,1,6,3407,0,1,1,1,1,1,1,1
+M2T6R771C4307VB104.h5,2,6,3407,1,2,2,2,2,2,2,2

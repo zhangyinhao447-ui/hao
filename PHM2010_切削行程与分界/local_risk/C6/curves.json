@@ -1,0 +1,249 @@
+{
+  "source_risk": {
+    "center/local": {
+      "estimated": [
+        0.24016996552919082,
+        0.6749479952169108
+      ],
+      "novelty": 0.9637633268105187,
+      "base_mass": [
+        0.02272089372160225,
+        0.3993787239840957
+      ],
+      "effective_histories": 60.760565810734185,
+      "top_readout": [
+        "central_phase|amplitude/mixed/0.035/stage",
+        "base"
+      ]
+    },
+    "center/agreement": {
+      "estimated": [
+        0.24105066600514505,
+        0.6824575682336256
+      ],
+      "novelty": 0.9637633268105187,
+      "base_mass": [
+        0.008951640029662129,
+        0.29145690942543345
+      ],
+      "effective_histories": 60.760565810734185,
+      "top_readout": [
+        "central_phase|amplitude/mixed/0.002/curve",
+        "central_phase|amplitude/linear/0.002/stage"
+      ]
+    },
+    "center/conditional": {
+      "estimated": [
+        0.24534446218275405,
+        0.6937178141140908
+      ],
+      "novelty": 0.9637633268105187,
+      "base_mass": [
+        0.0163267323435557,
+        0.37701908359220676
+      ],
+      "effective_histories": 69.43586111131101,
+      "top_readout": [
+        "central_phase|amplitude/mixed/0.002/curve",
+        "base"
+      ]
+    },
+    "central_phase/local": {
+      "estimated": [
+        0.22373803421160293,
+        0.6795694540244575
+      ],
+      "novelty": 0.9632646841530121,
+      "base_mass": [
+        0.04453936879628313,
+        0.5222790154307965
+      ],
+      "effective_histories": 53.78131449620031,
+      "top_readout": [
+        "central_phase|amplitude/mixed/0.035/stage",
+        "base"
+      ]
+    },
+    "central_phase/agreement": {
+      "estimated": [
+        0.2181613395942235,
+        0.6948655336271026
+      ],
+      "novelty": 0.9632646841530121,
+      "base_mass": [
+        0.014913180248596716,
+        0.36899016058811407
+      ],
+      "effective_histories": 53.78131449620031,
+      "top_readout": [
+        "central_phase|amplitude/mixed/0.002/curve",
+        "central_phase|amplitude/linear/0.002/stage"
+      ]
+    },
+    "central_phase/conditional": {
+      "estimated": [
+        0.22635659443227069,
+        0.705719808023236
+      ],
+      "novelty": 0.9632646841530121,
+      "base_mass": [
+        0.030444656385799955,
+        0.48661202925468133
+      ],
+      "effective_histories": 63.10168171616434,
+      "top_readout": [
+        "central_phase|amplitude/mixed/0.002/curve",
+        "base"
+      ]
+    },
+    "entry/local": {
+      "estimated": [
+        0.21238305892785636,
+        0.655364531004836
+      ],
+      "novelty": 0.9805542215675099,
+      "base_mass": [
+        0.04630177891463286,
+        0.5738885549540611
+      ],
+      "effective_histories": 122.30651797883324,
+      "top_readout": [
+        "entry_force|amplitude/mixed/0.002/stage",
+        "base"
+      ]
+    },
+    "entry/agreement": {
+      "estimated": [
+        0.2336147254537922,
+        0.6532282412358034
+      ],
+      "novelty": 0.9805542215675099,
+      "base_mass": [
+        0.026224256661865727,
+        0.5535060551737335
+      ],
+      "effective_histories": 122.30651797883324,
+      "top_readout": [
+        "entry_force|amplitude/mixed/0.002/stage",
+        "base"
+      ]
+    },
+    "entry/conditional": {
+      "estimated": [
+        0.22286318228574956,
+        0.6789230427807192
+      ],
+      "novelty": 0.9805542215675099,
+      "base_mass": [
+        0.03274260157884725,
+        0.5470351835137403
+      ],
+      "effective_histories": 120.09416447207745,
+      "top_readout": [
+        "entry_force|amplitude/mixed/0.002/stage",
+        "base"
+      ]
+    },
+    "force/local": {
+      "estimated": [
+        0.23038721321021402,
+        0.6709199343054368
+      ],
+      "novelty": 1.0300170186800106,
+      "base_mass": [
+        0.012209833292996183,
+        0.2840772963259541
+      ],
+      "effective_histories": 88.27129050475276,
+      "top_readout": [
+        "response_force|amplitude/mixed/0.035/curve",
+        "base"
+      ]
+    },
+    "force/agreement": {
+      "estimated": [
+        0.245462589702223,
+        0.6761169840451137
+      ],
+      "novelty": 1.0300170186800106,
+      "base_mass": [
+        0.005752228152362128,
+        0.23895228509263822
+      ],
+      "effective_histories": 88.27129050475276,
+      "top_readout": [
+        "central_phase|amplitude/mixed/0.002/curve",
+        "base"
+      ]
+    },
+    "force/conditional": {
+      "estimated": [
+        0.23981520104050855,
+        0.6845680527598018
+      ],
+      "novelty": 1.0300170186800106,
+      "base_mass": [
+        0.009137032720556562,
+        0.26955763091240875
+      ],
+      "effective_histories": 92.34697214988272,
+      "top_readout": [
+        "response_force|amplitude/mixed/0.035/curve",
+        "base"
+      ]
+    },
+    "supplemental/local": {
+      "estimated": [
+        0.28536648486370747,
+        0.6696454966334965
+      ],
+      "novelty": 1.44767346851221,
+      "base_mass": [
+        0.056102957138252973,
+        0.7233326543627687
+      ],
+      "effective_histories": 123.49640397688232,
+      "top_readout": [
+        "response_vibration_ae|shape/mixed/0.002/stage",
+        "base"
+      ]
+    },
+    "supplemental/agreement": {
+      "estimated": [
+        0.2930955971465648,
+        0.6622046263670935
+      ],
+      "novelty": 1.44767346851221,
+      "base_mass": [
+        0.010178821981796822,
+        0.6558152790913457
+      ],
+      "effective_histories": 123.49640397688232,
+      "top_readout": [
+        "response_vibration_ae|shape/mixed/0.002/stage",
+        "base"
+      ]
+    },
+    "supplemental/conditional": {
+      "estimated": [
+        0.2925844587087165,
+        0.7026592093405292
+      ],
+      "novelty": 1.44767346851221,
+      "base_mass": [
+        0.038934958722125795,
+        0.7140002415293258
+      ],
+      "effective_histories": 123.08982410125103,
+      "top_readout": [
+        "response_vibration_ae|shape/mixed/0.002/stage",
+        "base"
+      ]
+    }
+  },
+  "generated": {
+    "42": "e451e7427d7c1c671beb7772f598c56d86725d6b45b7f3e21dcc6e3629d33a61",
+    "2026": "25bed99cce427f244e302a958bd91e0a4b78aaf3432a0baa8fadb0c345a456eb",
+    "3407": "28088e837a90ca802a9f37c27a09bbc416b31048fcf197c7881ca273269a1266"
+  }
+}

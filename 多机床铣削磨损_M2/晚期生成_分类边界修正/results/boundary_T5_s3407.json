@@ -1,0 +1,94 @@
+{
+  "held": 5,
+  "seed": 3407,
+  "source_tools": [
+    4,
+    6
+  ],
+  "source_dependency": "6fcc30ebb3ec128db3cd9bc44702353cd2b17550e96d6b4b958dad87a0008f9e",
+  "rule": "bf3156e144adef49ef12c3c168f0742e5d1a4549844218e7ce02f3c8e09ca384",
+  "runner": "bff435ac481022062841a32d47608b0ac57abe38a8eaec17e6455ecb742b931f",
+  "order": [
+    {
+      "held": 5,
+      "seed": 3407,
+      "donor": 4,
+      "method": "mono",
+      "pairs": 4542,
+      "violations": 0,
+      "hinge": 0.00038813613054873385,
+      "max_abs_old_wear_score_change_um": 0.0
+    },
+    {
+      "held": 5,
+      "seed": 3407,
+      "donor": 4,
+      "method": "revised",
+      "pairs": 4542,
+      "violations": 3,
+      "hinge": 0.001205066713276533,
+      "max_abs_old_wear_score_change_um": 1.8238264192483058
+    },
+    {
+      "held": 5,
+      "seed": 3407,
+      "donor": 4,
+      "method": "wear_constraint_only",
+      "pairs": 4542,
+      "violations": 0,
+      "hinge": 0.0003881361305487284,
+      "max_abs_old_wear_score_change_um": 5.684341886080802e-14
+    },
+    {
+      "held": 5,
+      "seed": 3407,
+      "donor": 4,
+      "method": "protected",
+      "pairs": 4542,
+      "violations": 0,
+      "hinge": 0.0003881361305487284,
+      "max_abs_old_wear_score_change_um": 5.684341886080802e-14
+    },
+    {
+      "held": 5,
+      "seed": 3407,
+      "donor": 6,
+      "method": "mono",
+      "pairs": 3743,
+      "violations": 0,
+      "hinge": 0.00024390733495272001,
+      "max_abs_old_wear_score_change_um": 0.0
+    },
+    {
+      "held": 5,
+      "seed": 3407,
+      "donor": 6,
+      "method": "revised",
+      "pairs": 3743,
+      "violations": 2,
+      "hinge": 0.0010858031507892964,
+      "max_abs_old_wear_score_change_um": 2.043528672135068
+    },
+    {
+      "held": 5,
+      "seed": 3407,
+      "donor": 6,
+      "method": "wear_constraint_only",
+      "pairs": 3743,
+      "violations": 0,
+      "hinge": 0.0002439073349527264,
+      "max_abs_old_wear_score_change_um": 2.842170943040401e-14
+    },
+    {
+      "held": 5,
+      "seed": 3407,
+      "donor": 6,
+      "method": "protected",
+      "pairs": 3743,
+      "violations": 0,
+      "hinge": 0.0002439073349527264,
+      "max_abs_old_wear_score_change_um": 2.842170943040401e-14
+    }
+  ],
+  "sha256": "d1207304308ea9ec00309811015adc51a65e240dfa38da60a6c6034ea8fa05cf"
+}

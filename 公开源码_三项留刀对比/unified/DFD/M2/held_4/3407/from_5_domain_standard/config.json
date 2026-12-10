@@ -1,0 +1,55 @@
+{
+  "files": [
+    0,
+    1
+  ],
+  "src_domain_idx": [
+    0
+  ],
+  "tgt_domain_idx": [
+    1
+  ],
+  "num_source": 1,
+  "num_target": 1,
+  "num_domain": 2,
+  "all_domain_idx": [
+    0,
+    1
+  ],
+  "shuffle": true,
+  "use_pretrain_R": false,
+  "fix_u_r": false,
+  "d_loss_type": "ADDA_loss",
+  "lambda_gan": 0.5,
+  "lambda_reconstruct": 1000,
+  "lambda_u_concentrate": 0.8,
+  "lambda_beta": 0.8,
+  "lambda_beta_alpha": 0.8,
+  "init_lr": 0.0001,
+  "peak_lr_e": 0.0001,
+  "peak_lr_d": 0.0001,
+  "final_lr": 1e-08,
+  "warmup_steps": 20,
+  "seed": 3407,
+  "num_epoch": 140,
+  "batch_size": 16,
+  "use_visdom": false,
+  "visdom_port": 2000,
+  "outf": "E:\\\u65b9\u6848\\\u516c\u5f00\u6e90\u7801_\u4e09\u9879\u7559\u5200\u5bf9\u6bd4\\unified\\DFD\\M2\\held_4\\3407\\from_5_domain_standard",
+  "save_interval": 5,
+  "test_interval": 1,
+  "device": "cuda",
+  "gpu_device": "0",
+  "gamma": 100,
+  "beta1": 0.9,
+  "weight_decay": 0.0005,
+  "normalize_domain": false,
+  "no_bn": true,
+  "num_hidden": 512,
+  "num_class": 3,
+  "input_dim": 384,
+  "u_dim": 32,
+  "beta_dim": 8,
+  "sample_v": 20,
+  "save_sample": 100
+}

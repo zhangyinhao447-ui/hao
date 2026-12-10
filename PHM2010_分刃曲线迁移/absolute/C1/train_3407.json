@@ -1,0 +1,58 @@
+[
+  {
+    "donor": 4,
+    "n": 48,
+    "gan": {
+      "parameters": 6633,
+      "critic_parameters": 5202,
+      "steps": 180,
+      "critic_steps": 360,
+      "mono_active_batches": 180,
+      "link_rms": 0.019011763855814934,
+      "loss_final": -0.023926381021738052,
+      "pairs": 1011,
+      "violations": 5,
+      "hinge": 0.0021756355094672986
+    },
+    "paired_spectral": {
+      "donor": 4,
+      "steps": 180,
+      "critic_steps": 360,
+      "parameters": 9609,
+      "generator_loss": 1.753033995628357,
+      "link_rms": 0.0020825283136218786,
+      "noise_flip_rms": 0.015745846554636955,
+      "pairs": 1011,
+      "violations": 6,
+      "hinge": 0.0019425541141071777
+    }
+  },
+  {
+    "donor": 6,
+    "n": 61,
+    "gan": {
+      "parameters": 6633,
+      "critic_parameters": 5202,
+      "steps": 180,
+      "critic_steps": 360,
+      "mono_active_batches": 180,
+      "link_rms": 0.004377570003271103,
+      "loss_final": 0.16744640469551086,
+      "pairs": 1605,
+      "violations": 3,
+      "hinge": 0.0005455705344793806
+    },
+    "paired_spectral": {
+      "donor": 6,
+      "steps": 180,
+      "critic_steps": 360,
+      "parameters": 9609,
+      "generator_loss": 0.9081910848617554,
+      "link_rms": 0.0007180012762546539,
+      "noise_flip_rms": 0.0105202104896307,
+      "pairs": 1605,
+      "violations": 3,
+      "hinge": 0.000419947724042142
+    }
+  }
+]

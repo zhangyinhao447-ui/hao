@@ -1,0 +1,187 @@
+{
+  "minimum_correct": 2694,
+  "by_method": {
+    "absolute": {
+      "correct": 2120,
+      "total": 2835,
+      "accuracy": 74.77954144620811,
+      "meets_95": false
+    },
+    "blade_rates": {
+      "correct": 2403,
+      "total": 2835,
+      "accuracy": 84.76190476190476,
+      "meets_95": false
+    },
+    "calibrated": {
+      "correct": 2008,
+      "total": 2835,
+      "accuracy": 70.8289241622575,
+      "meets_95": false
+    },
+    "conditional_force": {
+      "correct": 2403,
+      "total": 2835,
+      "accuracy": 84.76190476190476,
+      "meets_95": false
+    },
+    "conditional_multisensor": {
+      "correct": 2403,
+      "total": 2835,
+      "accuracy": 84.76190476190476,
+      "meets_95": false
+    },
+    "contact": {
+      "correct": 1839,
+      "total": 2835,
+      "accuracy": 64.86772486772486,
+      "meets_95": false
+    },
+    "dynamics": {
+      "correct": 2224,
+      "total": 2835,
+      "accuracy": 78.44797178130513,
+      "meets_95": false
+    },
+    "emissions": {
+      "correct": 1965,
+      "total": 2835,
+      "accuracy": 69.3121693121693,
+      "meets_95": false
+    },
+    "extrapolation": {
+      "correct": 2367,
+      "total": 2835,
+      "accuracy": 83.4920634920635,
+      "meets_95": false
+    },
+    "force_control": {
+      "correct": 2140,
+      "total": 2835,
+      "accuracy": 75.48500881834215,
+      "meets_95": false
+    },
+    "guarded_absolute": {
+      "correct": 2120,
+      "total": 2835,
+      "accuracy": 74.77954144620811,
+      "meets_95": false
+    },
+    "guarded_paired": {
+      "correct": 2259,
+      "total": 2835,
+      "accuracy": 79.68253968253968,
+      "meets_95": false
+    },
+    "history": {
+      "correct": 2108,
+      "total": 2835,
+      "accuracy": 74.35626102292768,
+      "meets_95": false
+    },
+    "increments": {
+      "correct": 2403,
+      "total": 2835,
+      "accuracy": 84.76190476190476,
+      "meets_95": false
+    },
+    "independent": {
+      "correct": 2323,
+      "total": 2835,
+      "accuracy": 81.94003527336861,
+      "meets_95": false
+    },
+    "local": {
+      "correct": 1616,
+      "total": 2835,
+      "accuracy": 57.001763668430335,
+      "meets_95": false
+    },
+    "metric": {
+      "correct": 2260,
+      "total": 2835,
+      "accuracy": 79.7178130511464,
+      "meets_95": false
+    },
+    "ordinal_guard": {
+      "correct": 2248,
+      "total": 2835,
+      "accuracy": 79.29453262786596,
+      "meets_95": false
+    },
+    "paired": {
+      "correct": 2286,
+      "total": 2835,
+      "accuracy": 80.63492063492063,
+      "meets_95": false
+    },
+    "phase_validation": {
+      "correct": 2403,
+      "total": 2835,
+      "accuracy": 84.76190476190476,
+      "meets_95": false
+    },
+    "prevalence": {
+      "correct": 1930,
+      "total": 2835,
+      "accuracy": 68.07760141093475,
+      "meets_95": false
+    },
+    "previous": {
+      "correct": 2260,
+      "total": 2835,
+      "accuracy": 79.7178130511464,
+      "meets_95": false
+    },
+    "privileged": {
+      "correct": 2140,
+      "total": 2835,
+      "accuracy": 75.48500881834215,
+      "meets_95": false
+    },
+    "profiles_v2": {
+      "correct": 2235,
+      "total": 2835,
+      "accuracy": 78.83597883597884,
+      "meets_95": false
+    },
+    "pulse": {
+      "correct": 1771,
+      "total": 2835,
+      "accuracy": 62.46913580246915,
+      "meets_95": false
+    },
+    "relative_wear": {
+      "correct": 2160,
+      "total": 2835,
+      "accuracy": 76.19047619047619,
+      "meets_95": false
+    },
+    "sensor_inverse": {
+      "correct": 2403,
+      "total": 2835,
+      "accuracy": 84.76190476190476,
+      "meets_95": false
+    },
+    "source_selected": {
+      "correct": 1993,
+      "total": 2835,
+      "accuracy": 70.29982363315696,
+      "meets_95": false
+    },
+    "structured": {
+      "correct": 1852,
+      "total": 2835,
+      "accuracy": 65.326278659612,
+      "meets_95": false
+    },
+    "transition": {
+      "correct": 2326,
+      "total": 2835,
+      "accuracy": 82.04585537918871,
+      "meets_95": false
+    }
+  },
+  "records_sha256": "c3dcaf01b954ebaba5a21fa8abd441f2339e88532e365832ebad443c997e3211",
+  "inputs": "93a2ab986d827b98ab1ba8fa4fb8f7dcfa93d97e0c96f60941d02d0a748370ff"
+}

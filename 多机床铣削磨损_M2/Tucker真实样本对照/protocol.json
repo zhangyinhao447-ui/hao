@@ -1,0 +1,43 @@
+{
+  "tools": [
+    4,
+    5,
+    6
+  ],
+  "shots": [
+    8,
+    16,
+    32
+  ],
+  "draws": [
+    42,
+    2026,
+    3407
+  ],
+  "arms": [
+    "means",
+    "tucker_only",
+    "flat_only",
+    "means_flat",
+    "means_tucker"
+  ],
+  "source_sample_count": "6 * shots",
+  "features": "One archived 4,096-point stable slice per file; signed three-axis mean force and centered 3 x 66 x 8 fluctuation tensor (7 local windows + 1 full window).",
+  "selection": "Source-only bidirectional validation inside each actual sample budget. Refit the archived rank, C/gamma, state and main readouts and directional fusion gates.",
+  "flat_control": "Use StateTensors.readouts(None) on the same tensor. Share the source-selected kernel and weighting hyperparameters with Tucker, recompute feature scales and source neighbors, and reselect the directional fusion thresholds on the two sampled sources.",
+  "aggregation": "27 folds; equal weights over held physical tool, shots and real draw. Each file is evaluated 9 times across conditions. No synthetic training observations.",
+  "upstream": "ab467de3620d6e93fe80b799871c7470be67eba48c4954e28193deea2b13a0c3",
+  "baseline_protocol": "08930377c8947c114bd48ba2e07a65304d0593272c6e0aa90ec74f20fa8fa64c",
+  "feature_manifest": "ca1295d58e3b325d93896589a18fa2bd60535ec4bd4edc8adc1aefdf9aa0bc8c",
+  "implementation": {
+    "run_tucker.py": "cb14e7742f307158022f830a79e99facc526e1347290c35ddc0ba6c3649d856d",
+    "run_replication.py": "4306ee016a0321963ed6c8e9e4e28cccfa5e5ea009a9c620eac13f1719f9e798",
+    "run_m2_validation.py": "0f66ea064bb7e225fe64bc8c0b5d9658e4612ed6f9a715ebc8de8674623c424f",
+    "m1_state_tucker.py": "44fddf7dc8e4762188647300b3ddf8fd3da178d6a3b220731fe13acb4fb7c569",
+    "m1_sparse_svm.py": "82fce5ba291173d0e11f02233f8475d3557707528c52b70c111bf641fb7b03b6",
+    "run_m1_slice_gate.py": "e3691e0c93559158bc0206b9e197742d86fe7d86eda5fbc10a89dae3ead1f805",
+    "m1_directional_gate.py": "860f292f0ed69f4020bb04ae75694cf3a27f0fa9c3d202960af700a5289cc82b",
+    "m1_slice_gate.py": "9148003d708b9b3cb52474709dd1967c2f519b5fabbd0c562beafa3f98e02405"
+  },
+  "signature": "2d1568614924d4f7c4552e63742b48d6aa81a5539b57c3eed6909e78f10eda91"
+}

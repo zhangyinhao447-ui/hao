@@ -1,0 +1,227 @@
+{
+  "sha256": "c2a1c74662986748798e8f7c758da251f8546048bdce32de7771e309ce9564a7",
+  "dependencies": {
+    "mapping": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+    "code": {
+      "run_augmentation.py": "445b09428ec3f2c2d4789b3da7c10651eeea3d7246354208facef1451492c559",
+      "late_generation.py": "480a89a9463676b5e3233337560c7c496cdc205ced05a1b9ad31d8a931174da6",
+      "shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+      "wear_gan.py": "e0f2ec4e5bfa6277627b66fbf81ff18761a5c531f0b8aae96bbfaba43848da11",
+      "m1_paired_residual_gan.py": "4dc6f94d51e5b4e5fca407e9e45b6921e07cc1ca3fc100dd46207a9e8c9ac0fe"
+    },
+    "F": "dfd160897b8edb5d9a48267b087411a492f7047e50ac002f60f0511c9f158cec"
+  },
+  "sources": [
+    {
+      "tool": 4,
+      "n_real_late": 213,
+      "eligible_intervals": 3891,
+      "real_critic_reference_count": 204,
+      "beta": [
+        97.928863308454,
+        2.7354140347511615,
+        0.0
+      ],
+      "t_origin_seconds": 3977.0,
+      "released_label_block_cv_mae": {
+        "1": 3.7616745862553373,
+        "2": 3.7616745862553373
+      },
+      "block_oof_spearman": 0.9728385658531029,
+      "block_oof_mae_um": 3.743659475280388
+    },
+    {
+      "tool": 6,
+      "n_real_late": 196,
+      "eligible_intervals": 3632,
+      "real_critic_reference_count": 182,
+      "beta": [
+        96.57585183554758,
+        2.6506169926664427,
+        0.011688354987541283
+      ],
+      "t_origin_seconds": 4110.0,
+      "released_label_block_cv_mae": {
+        "1": 1.3693449002762683,
+        "2": 2.7187784305680736
+      },
+      "block_oof_spearman": 0.9795349485257042,
+      "block_oof_mae_um": 2.6954014287145425
+    }
+  ],
+  "fake_counts": [
+    0,
+    0,
+    205
+  ],
+  "logs": {
+    "single_42": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": 0.22469249367713928,
+        "pairs": 4542,
+        "violations": 1,
+        "hinge": 0.00035933749209323643
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": 0.30524536967277527,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.00023964518271590602
+      }
+    ],
+    "two_42": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.005015953443944454,
+        "loss_final": 0.2134498804807663,
+        "pairs": 4542,
+        "violations": 1,
+        "hinge": 0.00037088169760365793
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.003783883759751916,
+        "loss_final": 0.3156449496746063,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.0002395236043064386
+      }
+    ],
+    "single_2026": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": -0.7312424778938293,
+        "pairs": 4542,
+        "violations": 1,
+        "hinge": 0.00035083109906923726
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": 0.06088384985923767,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.0002737604831998964
+      }
+    ],
+    "two_2026": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.003774587996304035,
+        "loss_final": -0.716609537601471,
+        "pairs": 4542,
+        "violations": 1,
+        "hinge": 0.000350371916185916
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.004426112398505211,
+        "loss_final": 0.08674813061952591,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.00026975150878408803
+      }
+    ],
+    "single_3407": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": -0.011422209441661835,
+        "pairs": 4542,
+        "violations": 1,
+        "hinge": 0.0003914218853985114
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0,
+        "loss_final": 0.1808309257030487,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.0002450481347826311
+      }
+    ],
+    "two_3407": [
+      {
+        "tool": 4,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.0013878339668735862,
+        "loss_final": -0.005413570441305637,
+        "pairs": 4542,
+        "violations": 0,
+        "hinge": 0.00038902382702795985
+      },
+      {
+        "tool": 6,
+        "parameters": 6633,
+        "critic_parameters": 5202,
+        "steps": 180,
+        "critic_steps": 360,
+        "mono_active_batches": 180,
+        "link_rms": 0.002667807973921299,
+        "loss_final": 0.19203874468803406,
+        "pairs": 3743,
+        "violations": 0,
+        "hinge": 0.0002446531499978798
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "bounds": [
+    0.15227469302528618,
+    0.6644989423464998
+  ],
+  "changed_vs_reproduced_original": {
+    "real": 12,
+    "42": 11,
+    "2026": 12,
+    "3407": 12
+  },
+  "mean_coordinates_identical": true
+}

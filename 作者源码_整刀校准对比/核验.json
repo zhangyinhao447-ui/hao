@@ -1,0 +1,383 @@
+{
+  "repo_commit": "8aa50499e8c82a64f2b3384f83b0fed61aebd0bb",
+  "local_cd_sha256": "e60b47434732cc0110362b6947fc05bce0d5c6ae689c1c89531bf42031d83e25",
+  "outer_fits": 36,
+  "original_hi_native_checks": {
+    "6": {
+      "publisher_indicators_verified": 5
+    },
+    "1": {
+      "publisher_indicators_verified": 5,
+      "released_file_predictions_equal": 315
+    },
+    "4": {
+      "publisher_indicators_verified": 5,
+      "released_file_predictions_equal": 315
+    }
+  },
+  "cd_package_split_verified": {
+    "2000": {
+      "train": 2345,
+      "test": 1006,
+      "native_label_file_checked": false,
+      "included_classes": [
+        0,
+        1,
+        2
+      ]
+    },
+    "2600": {
+      "train": 3305,
+      "test": 1417,
+      "native_label_file_checked": false,
+      "included_classes": [
+        0,
+        1,
+        2
+      ]
+    },
+    "3200": {
+      "train": 3126,
+      "test": 1341,
+      "native_label_file_checked": false,
+      "included_classes": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "cd_historical_archive_matching_definitions": [
+    "Generator",
+    "Discriminator",
+    "selfattention",
+    "weights_init",
+    "compute_covariance",
+    "coral"
+  ],
+  "cd_original_input_hashes": {
+    "Data_512_2000.mat": "81ea36384890e852a0220f40c317e912e1d20c6188b7629b0ef3b00211e05aea",
+    "Data_512_2600.mat": "3beff3a10c0bdadf2c78315bf50bd6d382081b8bba1a9bbf835273ea8a6496b9",
+    "Data_512_3200.mat": "479880c52be471ca2e7c33e9e60f249599c9a3270542d4277eb7060ea61c0f49",
+    "Data_SelectIndex_2000.mat": "74eebfff8773aae9e831cd008dc1621b67a916d6885b02b6a073dc91ea69c64d",
+    "Data_SelectIndex_2600.mat": "5fa89cfdb550289d4d0c3b305bc9f8d14c579ef34e518d4bedb0e6573a298f74",
+    "Data_SelectIndex_3200.mat": "fe21f7d75f925bbf2b4d0ea22b03c22fca36185b82e52191c850c7194721e3fd"
+  },
+  "cd_native_predictions_sha": "02fbf847892827d0ebabd1f22cd57734bd56fa1f6a3285b7544f617cab61468e",
+  "versions": {
+    "python": "3.9.13",
+    "torch": "2.8.0+cu128",
+    "numpy": "2.0.2",
+    "sklearn": "1.6.1",
+    "scipy": "1.13.1",
+    "device": "NVIDIA GeForce GTX 1650 Ti"
+  },
+  "scripts": {
+    "cached_calibration.py": "1f741d6b3682120c9e0ecd2fd845f8cff51f917d19c5b74ac9b708f53852e125",
+    "calibrate.py": "382561431591b20c27fb2fe912b528992e859d64b5d4a25b8378ff82fc5cf5dc",
+    "original_cd.py": "2a0b22fb86886a2cc64c66ceef591061c8795da6c926efee549cbc6e2d23909d",
+    "original_hi.py": "f5a9f9ecda52afff48292629c4c6cb188dbacdd9ac994c3704f40bc4552e3ec5",
+    "report.py": "e7d05cfadd9eca9e5a11123c43d08258e7cdb4146d3aa50692a294a6a38148cb",
+    "run_unified.py": "3739b808996ea95e3ba04d025037a90f030af2eca5063f4b0af2aa673513fd69",
+    "unified.py": "a73bf72c727cf90455c353948ddc0667305e5030563724847d5dfc3ca46dac58"
+  },
+  "per_dataset_cutter_seeds": 9,
+  "phm_native_label_disagreements": 171,
+  "output_hashes": {
+    "总表.csv": "eeaa5ff6c537c5da5947d0bb361bcdb21f9c8cd0980352d3451898f16e26f28d",
+    "校准后差距.csv": "758e7d0a6e8ac2ec6cdb5d946b7cf52d82411e16b2fad03bc5d6ceb814504869",
+    "逐刀逐种子.csv": "7fe6edd3c6cc9e68f1606f39e0dd7c9d4582556cc2ec474d82c5df03b32230a7",
+    "逐刀逐种子配对差.csv": "f9d43a7a9ada4b2900bff6943a87ad3b86f651de0052f7c033a55c9be39d1a24",
+    "逐文件预测.csv": "fcd45b641fe46a2965e6791e6d8e6eee1c048b6928ba2c7b5c7edb72ff9db1b1"
+  },
+  "evidence": {
+    "PHM_1_42_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "4e35fbd11daddbd8d82facd984cf6cece93ee1f5d9ca6cc94906472ec7dda7d7",
+      "source_lock": "0ccbcc682ce030946f59afe0cbdd45fa95a67ede44589f982d16971995f0ce73",
+      "epoch": 5,
+      "head": "per_cut"
+    },
+    "PHM_1_2026_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "dd06762f587d208ffccd4fd5a027b61f4e89bbaa0fe3a92db181ce88051dd9e7",
+      "source_lock": "5af529dbf1c030ecf4311c21692457ea057cb58f1aff4de15d245edb0d6b9235",
+      "epoch": 15,
+      "head": "source_scale"
+    },
+    "PHM_1_3407_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "7648f6efbaff6770be94373ac60fb9076c2cd3ade58e23f00567087e30945b9c",
+      "source_lock": "d2a2703167e3eb684b7958a7bbb46889a3b74dee104c72b5b0f0bdd91557fb35",
+      "epoch": 10,
+      "head": "per_cut"
+    },
+    "PHM_1_42_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "46cdb2fd4e50e1e6dbdf856002b009266d460af352660ee61ae80ff4deda964b",
+      "source_lock": "b01b31dd368309654bd8f414f7b46a1e186dc911184d52ba9c58b3ef44811dd5",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "PHM_1_2026_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "f150a80eb5c18c04e54e0eae2ba2dfe817a9f5bb2cc3e4335bb633df34d05520",
+      "source_lock": "e81b74e63d2660522990562270397126cbff7fe6175538bfb05dab4f402c7ff6",
+      "epoch": 20,
+      "head": "target_head"
+    },
+    "PHM_1_3407_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "f150a80eb5c18c04e54e0eae2ba2dfe817a9f5bb2cc3e4335bb633df34d05520",
+      "source_lock": "b5858f2a5e707070f11a92c88596fad98208365c2703eb62e028731367a316f4",
+      "epoch": 40,
+      "head": "target_head"
+    },
+    "PHM_4_42_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "aff2e80132f74cec8e68c881085f78b5641d013f3952824d3d0c2e121c78d161",
+      "source_lock": "5e3576e09f3764972c5cc58f21a94ebb3009835dabb9123a3597b7d9adfe7856",
+      "epoch": 30,
+      "head": "per_cut"
+    },
+    "PHM_4_2026_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "84fa69d88914668bace48b82b8d3f7db91969fffdef85c0355c73947d3164796",
+      "source_lock": "8c2aa149e8233c1c03cbf282cc639fb14c19b4ed2e5a3d623f7d94a7635d2eb3",
+      "epoch": 20,
+      "head": "per_cut"
+    },
+    "PHM_4_3407_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "2f3c8000b295f81e082c29a762925937f04956a47c2e5f7d806942e1a97d1d54",
+      "source_lock": "51763d562d3608acd758758d9e3b22249c0b583d293768912a70eb451eafaf8f",
+      "epoch": 20,
+      "head": "source_scale"
+    },
+    "PHM_4_42_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "fefd9232b1eef9b27ebaa5e781696dcb1572cb339cc7053f2f3f452dd3236f78",
+      "source_lock": "ebcb87fbeb34b895f7ebf4651c751483bb5e29ae315dd7ddd76c28c0589443b1",
+      "epoch": 80,
+      "head": "target_head"
+    },
+    "PHM_4_2026_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "fb7321d1cbf4c178d739c19c5662c773a4dedca9925036f4cdbbf9359aa337da",
+      "source_lock": "db44e0a2a19cde64e4561e66e2c057e0376493cc7e6d5e72bb0c50f8e6b86a64",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "PHM_4_3407_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "fb7321d1cbf4c178d739c19c5662c773a4dedca9925036f4cdbbf9359aa337da",
+      "source_lock": "37ed78c180b8904d8c4f5bd49023fec6a457a86f310519b3b54158090f3c3e42",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "PHM_6_42_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "e1009e441cd2bf52672bf2efb0996b8e968006fe0f66d72f44b1f7ffff97642c",
+      "source_lock": "d3ed21bf9fd6f7bf3fe5196218d9de6f2c6ddcba83329b7babb5c15e89bc0b88",
+      "epoch": 30,
+      "head": "source_scale"
+    },
+    "PHM_6_2026_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "80cabbb1dbd99ddc6a25a0264a7ead69175172a9fe853fe1879debfbb6e9df9d",
+      "source_lock": "de2cbc319cd24b97be843f19f101ed80841c681fac021770207f21704e915f6a",
+      "epoch": 15,
+      "head": "source_scale"
+    },
+    "PHM_6_3407_Hi-MDTCN": {
+      "dataset": "PHM",
+      "method": "Hi-MDTCN",
+      "prediction": "6a2ffd5871fc2321043c300039c9d2e2e5d3b828553122234c47ccf89a78bcc0",
+      "source_lock": "cab0c8eee5d091028f45854a9f559ecb6598a28dc9deb29e69d1038a0591e68c",
+      "epoch": 30,
+      "head": "per_cut"
+    },
+    "PHM_6_42_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "c2bf38504db1eeb49d0663516283be0d1d52da84365d18898c52bef4e2d02970",
+      "source_lock": "ea2c5c891b5af4ad532abbc05b74c085881445283ba47cf329421ae2e118c6ad",
+      "epoch": 100,
+      "head": "target_head"
+    },
+    "PHM_6_2026_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "c2bf38504db1eeb49d0663516283be0d1d52da84365d18898c52bef4e2d02970",
+      "source_lock": "51b2826345d4a687cd5df2c450df24c682bfe56a5b2a38cef4336e875d3b219a",
+      "epoch": 60,
+      "head": "target_head"
+    },
+    "PHM_6_3407_CDAGAN": {
+      "dataset": "PHM",
+      "method": "CDAGAN",
+      "prediction": "c2bf38504db1eeb49d0663516283be0d1d52da84365d18898c52bef4e2d02970",
+      "source_lock": "4edde7fbd187442ba8dfa93c216e1640054f13b16c628581308cf80e7b1986af",
+      "epoch": 80,
+      "head": "target_head"
+    },
+    "M2_4_42_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "581f6322054a0b6c0e907c91b269fe9d35b3bfe94e16850c75c3a642aa5d22d2",
+      "source_lock": "2f23bc1c4a18350b2258bca232a4982e37a1e26eb1f08d4b3e0481674cd8ad9e",
+      "epoch": 5,
+      "head": "per_cut"
+    },
+    "M2_4_2026_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "fabbae0589390273937ab84e870d00cfb6e079aaafca0c609a98c53cbe6dfdd4",
+      "source_lock": "66e1c78c37e2028899f7fc3dc0dc6b746790b07203508ddad7f8490a7ae6d6bd",
+      "epoch": 5,
+      "head": "source_scale"
+    },
+    "M2_4_3407_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "6b34c4c7334382aadd681157f6abd2a0d18ad45c9c5454605509d428f4ebc873",
+      "source_lock": "44aa738939d250c1a40396d040f379a60e2fe05a7fc41fa3724cad049f03cea4",
+      "epoch": 25,
+      "head": "per_cut"
+    },
+    "M2_4_42_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "a210297584197d6bffe3bde4c551e20af51dd2486576650fae08fa317ec4ee28",
+      "source_lock": "0c5010bbfd279e1d9917fa9aa441ddb51a757de69d862de56d2a97de2b19f94d",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "M2_4_2026_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "a210297584197d6bffe3bde4c551e20af51dd2486576650fae08fa317ec4ee28",
+      "source_lock": "dd0b36f43e5775aee5cb6492d881f4b0f2b872ac0a66ef2ded0c8e3b3fa5a4f3",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "M2_4_3407_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "27fc105c49463d8ea59d8efadf1d809f44e80dad723262b25b7ebd364023d3ac",
+      "source_lock": "0af7b0e532161378ecc4e338ba1f593a5a4328ea5bf5f959e0b65d28abcf3ba0",
+      "epoch": 100,
+      "head": "all_heads"
+    },
+    "M2_5_42_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "9dfb0631e34bd691006d227f2e0fa9f815b11ee014daf9fdddd4d492ac030316",
+      "source_lock": "880b00fab95468899027b6a4b148024400a09a33285ca08447b87d9c43a7fe2e",
+      "epoch": 5,
+      "head": "per_cut"
+    },
+    "M2_5_2026_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "4132fa4067ee97f3a07d2853e96e848bf3861dec6923d5a6f0be13ca7bd759cc",
+      "source_lock": "7f7d1d9e34625f1e81c2ab5607ed396f187f556d2063e3f9ecdcccd916f39863",
+      "epoch": 10,
+      "head": "per_cut"
+    },
+    "M2_5_3407_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "0d2fc14e0b44e34338179917d417b951fb3c9e43aa05fd375a3cefd27bab3f4e",
+      "source_lock": "8f55a754916fa9e04d166c01ed696eabeb8f52dbe603fcbef7812abaf761228c",
+      "epoch": 20,
+      "head": "source_scale"
+    },
+    "M2_5_42_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "0c5edd20be061dd1b134c5d24f436e75718450e2c15db5bcab9bb29c84ad5f07",
+      "source_lock": "e10a06c5d0707a201cb5aacf2acc87307214ac2bf8eb63d3562eeba8c3f8ad15",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "M2_5_2026_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "0c5edd20be061dd1b134c5d24f436e75718450e2c15db5bcab9bb29c84ad5f07",
+      "source_lock": "ab57dcc12f82acec973468a8b9b43486d8f106e36e18de8f5886a5dbb19c8958",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "M2_5_3407_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "709cd4b47a0adf54ce15849e68f6480ff1d2879d14ec3b6034b5abbdeab7d377",
+      "source_lock": "4cf55c0892d179e3686f4ab6b4479893cc6edb41c4cb2803953817bd38927728",
+      "epoch": 100,
+      "head": "all_heads"
+    },
+    "M2_6_42_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "4b627f5c14fca81fb4a3fe57ef01a876735609f9db329f4e72de8d79692d44d2",
+      "source_lock": "9d311ec403bb7210084ea27362d75076fdfb39fecf073b7b52fd4d248cf8c197",
+      "epoch": 5,
+      "head": "per_cut"
+    },
+    "M2_6_2026_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "a7e4b55532af060e495abf8cd3896c88725aa18532b45f5d949e6dca825885d0",
+      "source_lock": "d00e9831955cc85acb453d72ba7252729d6fb34bf2631015aff6e7f291bee3cc",
+      "epoch": 15,
+      "head": "per_cut"
+    },
+    "M2_6_3407_Hi-MDTCN": {
+      "dataset": "M2",
+      "method": "Hi-MDTCN",
+      "prediction": "0dea14963870e13125fadada5614d16febabb124e361e93e8d7f9da97e2eac95",
+      "source_lock": "54ca8c054bd22ea9b2d7063966c884f9f8bd32332f38754f131f70c03e69c5c4",
+      "epoch": 25,
+      "head": "per_cut"
+    },
+    "M2_6_42_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "c3dd05c140ca44ce05fd412e7ab2180a7e20265edf2133de8cecbdd74f52718a",
+      "source_lock": "865868f2e667e66b38fcd157b918b2845e2cc589cfadc8a5ad1a9252528195e2",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "M2_6_2026_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "c3dd05c140ca44ce05fd412e7ab2180a7e20265edf2133de8cecbdd74f52718a",
+      "source_lock": "eaafb8809b2a8b6bcf32ce1407801ae56b1fa2c81e75a2d401b2403f71222640",
+      "epoch": 10,
+      "head": "target_head"
+    },
+    "M2_6_3407_CDAGAN": {
+      "dataset": "M2",
+      "method": "CDAGAN",
+      "prediction": "c3dd05c140ca44ce05fd412e7ab2180a7e20265edf2133de8cecbdd74f52718a",
+      "source_lock": "5f59a8f3432619cb7f17ba1cd165b4b7fab7f51b81262b1775ad65dc6458d9a6",
+      "epoch": 10,
+      "head": "target_head"
+    }
+  }
+}

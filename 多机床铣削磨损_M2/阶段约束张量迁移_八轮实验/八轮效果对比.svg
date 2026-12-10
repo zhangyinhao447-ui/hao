@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="857.448281pt" height="390.829837pt" viewBox="0 0 857.448281 390.829837" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T00:04:22.053303</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 390.829837 
+L 857.448281 390.829837 
+L 857.448281 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 130.248281 325.07175 
+L 474.102102 325.07175 
+L 474.102102 32.75175 
+L 130.248281 32.75175 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 140.668094 325.07175 
+L 140.668094 32.75175 
+" clip-path="url(#pbca1b793b7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m15987e9213" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m15987e9213" x="140.668094" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="140.668094" y="340.864875" transform="rotate(-0 140.668094 340.864875)">82</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 224.026596 325.07175 
+L 224.026596 32.75175 
+" clip-path="url(#pbca1b793b7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m15987e9213" x="224.026596" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="224.026596" y="340.864875" transform="rotate(-0 224.026596 340.864875)">86</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 307.385098 325.07175 
+L 307.385098 32.75175 
+" clip-path="url(#pbca1b793b7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m15987e9213" x="307.385098" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="307.385098" y="340.864875" transform="rotate(-0 307.385098 340.864875)">90</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 390.7436 325.07175 
+L 390.7436 32.75175 
+" clip-path="url(#pbca1b793b7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m15987e9213" x="390.7436" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="390.7436" y="340.864875" transform="rotate(-0 390.7436 340.864875)">94</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 474.102102 325.07175 
+L 474.102102 32.75175 
+" clip-path="url(#pbca1b793b7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m15987e9213" x="474.102102" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="474.102102" y="340.864875" transform="rotate(-0 474.102102 340.864875)">98</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="302.175192" y="356.392531" transform="rotate(-0 302.175192 356.392531)">三把测试刀的平均得分（%）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <defs>
+       <path id="mfe45b8613d" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="52.522185" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="56.918747" transform="rotate(-0 123.248281 56.918747)">A　整体统计</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="80.765663" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="85.162226" transform="rotate(-0 123.248281 85.162226)">B　源刀 Tucker</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="109.009141" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="113.405704" transform="rotate(-0 123.248281 113.405704)">C　旧版阶段平移</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="137.25262" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="141.649182" transform="rotate(-0 123.248281 141.649182)">D　共享张量</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="165.496098" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="169.89266" transform="rotate(-0 123.248281 169.89266)">E　共享张量＋阶段约束</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="193.739576" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="198.136139" transform="rotate(-0 123.248281 198.136139)">F　时间插值</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="221.983054" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="226.379617" transform="rotate(-0 123.248281 226.379617)">F　磨损插值</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="250.226533" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="254.623095" transform="rotate(-0 123.248281 254.623095)">G　单阶段 GAN</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="278.470011" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="282.866573" transform="rotate(-0 123.248281 282.866573)">G　两阶段 GAN</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="130.248281" y="306.713489" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="123.248281" y="311.110052" transform="rotate(-0 123.248281 311.110052)">H　两阶段＋单调约束</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path d="M 130.248281 179.617837 
+L 474.102102 179.617837 
+" clip-path="url(#pbca1b793b7)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #9ca9b4; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 130.248281 325.07175 
+L 130.248281 32.75175 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 130.248281 325.07175 
+L 474.102102 325.07175 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m4bef9127be" d="M 0 3.427827 
+C 0.90907 3.427827 1.78103 3.06665 2.42384 2.42384 
+C 3.06665 1.78103 3.427827 0.90907 3.427827 0 
+C 3.427827 -0.90907 3.06665 -1.78103 2.42384 -2.42384 
+C 1.78103 -3.06665 0.90907 -3.427827 0 -3.427827 
+C -0.90907 -3.427827 -1.78103 -3.06665 -2.42384 -2.42384 
+C -3.06665 -1.78103 -3.427827 -0.90907 -3.427827 0 
+C -3.427827 0.90907 -3.06665 1.78103 -2.42384 2.42384 
+C -1.78103 3.06665 -0.90907 3.427827 0 3.427827 
+z
+" style="stroke: #244f83"/>
+    </defs>
+    <g clip-path="url(#pbca1b793b7)">
+     <use xlink:href="#m4bef9127be" x="376.551096" y="48.003228" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="413.230035" y="76.246707" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="406.493087" y="104.490185" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="411.732935" y="132.733663" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="411.732935" y="160.977141" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="406.493087" y="189.22062" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="406.493087" y="217.464098" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="413.479551" y="245.707576" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="413.729068" y="273.951054" style="fill: #244f83; stroke: #244f83"/>
+     <use xlink:href="#m4bef9127be" x="413.479551" y="302.194533" style="fill: #244f83; stroke: #244f83"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="ma695a6fb04" d="M -3.427827 3.427827 
+L 3.427827 3.427827 
+L 3.427827 -3.427827 
+L -3.427827 -3.427827 
+z
+" style="stroke: #c05c20"/>
+    </defs>
+    <g clip-path="url(#pbca1b793b7)">
+     <use xlink:href="#ma695a6fb04" x="215.053384" y="52.522185" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="287.638767" y="80.765663" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="312.900574" y="109.009141" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="242.234341" y="137.25262" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="280.60997" y="165.496098" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="177.864466" y="193.739576" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="177.864466" y="221.983054" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="198.060433" y="250.226533" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="200.723315" y="278.470011" style="fill: #c05c20; stroke: #c05c20"/>
+     <use xlink:href="#ma695a6fb04" x="198.642604" y="306.713489" style="fill: #c05c20; stroke: #c05c20"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="mf3bb30e57e" d="M 0 4.84768 
+L 4.84768 0 
+L 0 -4.84768 
+L -4.84768 0 
+z
+" style="stroke: #198374"/>
+    </defs>
+    <g clip-path="url(#pbca1b793b7)">
+     <use xlink:href="#mf3bb30e57e" x="176.131094" y="57.041141" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="338.243787" y="85.28462" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="339.011374" y="113.528098" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="346.414829" y="141.771576" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="332.693887" y="170.015054" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="363.039775" y="198.258533" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="363.039775" y="226.502011" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="375.280063" y="254.745489" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="375.096887" y="282.988967" style="fill: #198374; stroke: #198374"/>
+     <use xlink:href="#mf3bb30e57e" x="375.096887" y="311.232446" style="fill: #198374; stroke: #198374"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font: 700 13.2px 'Microsoft YaHei'; text-anchor: start" x="130.248281" y="17.75175" transform="rotate(-0 130.248281 17.75175)">八轮实验的分类表现</text>
+   </g>
+   <g id="legend_1">
+    <g id="PathCollection_4">
+     <g>
+      <use xlink:href="#m4bef9127be" x="189.78249" y="374.5189" style="fill: #244f83; stroke: #244f83"/>
+     </g>
+    </g>
+    <g id="text_18">
+     <text style="font: 10px 'Microsoft YaHei'; text-anchor: start" x="207.78249" y="377.1439" transform="rotate(-0 207.78249 377.1439)">准确率</text>
+    </g>
+    <g id="PathCollection_5">
+     <g>
+      <use xlink:href="#ma695a6fb04" x="267.78249" y="374.5189" style="fill: #c05c20; stroke: #c05c20"/>
+     </g>
+    </g>
+    <g id="text_19">
+     <text style="font: 10px 'Microsoft YaHei'; text-anchor: start" x="285.78249" y="377.1439" transform="rotate(-0 285.78249 377.1439)">Macro-F1</text>
+    </g>
+    <g id="PathCollection_6">
+     <g>
+      <use xlink:href="#mf3bb30e57e" x="361.637178" y="374.5189" style="fill: #198374; stroke: #198374"/>
+     </g>
+    </g>
+    <g id="text_20">
+     <text style="font: 10px 'Microsoft YaHei'; text-anchor: start" x="379.637178" y="377.1439" transform="rotate(-0 379.637178 377.1439)">晚期F1</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 551.244959 325.07175 
+L 850.248281 325.07175 
+L 850.248281 32.75175 
+L 551.244959 32.75175 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_22">
+      <path d="M 554.09261 325.07175 
+L 554.09261 32.75175 
+" clip-path="url(#p84528c01f0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m15987e9213" x="554.09261" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="554.09261" y="340.864875" transform="rotate(-0 554.09261 340.864875)">-40</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_24">
+      <path d="M 611.045623 325.07175 
+L 611.045623 32.75175 
+" clip-path="url(#p84528c01f0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m15987e9213" x="611.045623" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="611.045623" y="340.864875" transform="rotate(-0 611.045623 340.864875)">-30</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_26">
+      <path d="M 667.998637 325.07175 
+L 667.998637 32.75175 
+" clip-path="url(#p84528c01f0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m15987e9213" x="667.998637" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="667.998637" y="340.864875" transform="rotate(-0 667.998637 340.864875)">-20</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_28">
+      <path d="M 724.951651 325.07175 
+L 724.951651 32.75175 
+" clip-path="url(#p84528c01f0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m15987e9213" x="724.951651" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="724.951651" y="340.864875" transform="rotate(-0 724.951651 340.864875)">-10</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_30">
+      <path d="M 781.904665 325.07175 
+L 781.904665 32.75175 
+" clip-path="url(#p84528c01f0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m15987e9213" x="781.904665" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="781.904665" y="340.864875" transform="rotate(-0 781.904665 340.864875)">0</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_32">
+      <path d="M 838.857678 325.07175 
+L 838.857678 32.75175 
+" clip-path="url(#p84528c01f0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.22; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m15987e9213" x="838.857678" y="325.07175" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="838.857678" y="340.864875" transform="rotate(-0 838.857678 340.864875)">10</text>
+     </g>
+    </g>
+    <g id="text_27">
+     <text style="font: 11px 'Microsoft YaHei'; text-anchor: middle" x="700.74662" y="356.392531" transform="rotate(-0 700.74662 356.392531)">召回率变化（百分点）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_11">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="551.244959" y="79.52295" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="544.244959" y="83.919513" transform="rotate(-0 544.244959 83.919513)">T4</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="551.244959" y="176.96295" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="544.244959" y="181.359512" transform="rotate(-0 544.244959 181.359512)">T5</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#mfe45b8613d" x="551.244959" y="274.40295" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font: 11px 'Microsoft YaHei'; text-anchor: end" x="544.244959" y="278.799512" transform="rotate(-0 544.244959 278.799512)">T6</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 781.904665 58.08615 
+L 592.061286 58.08615 
+L 592.061286 77.57415 
+L 781.904665 77.57415 
+z
+" clip-path="url(#p84528c01f0)" style="fill: #9b554a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 781.904665 155.52615 
+L 747.830212 155.52615 
+L 747.830212 175.01415 
+L 781.904665 175.01415 
+z
+" clip-path="url(#p84528c01f0)" style="fill: #9b554a"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 781.904665 252.96615 
+L 781.904665 252.96615 
+L 781.904665 272.45415 
+L 781.904665 272.45415 
+z
+" clip-path="url(#p84528c01f0)" style="fill: #9b554a"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 781.904665 81.47175 
+L 804.186752 81.47175 
+L 804.186752 100.95975 
+L 781.904665 100.95975 
+z
+" clip-path="url(#p84528c01f0)" style="fill: #198374"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 781.904665 178.91175 
+L 781.904665 178.91175 
+L 781.904665 198.39975 
+L 781.904665 198.39975 
+z
+" clip-path="url(#p84528c01f0)" style="fill: #198374"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 781.904665 276.35175 
+L 817.742445 276.35175 
+L 817.742445 295.83975 
+L 781.904665 295.83975 
+z
+" clip-path="url(#p84528c01f0)" style="fill: #198374"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 781.904665 325.07175 
+L 781.904665 32.75175 
+" clip-path="url(#p84528c01f0)" style="fill: none; stroke: #657480; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 551.244959 325.07175 
+L 551.244959 32.75175 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 551.244959 325.07175 
+L 850.248281 325.07175 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_31">
+    <text style="fill: #9b554a; font: 10px 'Microsoft YaHei'; text-anchor: end" x="588.644105" y="70.584056" transform="rotate(-0 588.644105 70.584056)">-33.33</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #9b554a; font: 10px 'Microsoft YaHei'; text-anchor: end" x="744.413031" y="168.024056" transform="rotate(-0 744.413031 168.024056)">-5.98</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #9b554a; font: 10px 'Microsoft YaHei'; text-anchor: start" x="785.321846" y="265.464056" transform="rotate(-0 785.321846 265.464056)">0.00</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #198374; font: 10px 'Microsoft YaHei'; text-anchor: start" x="807.603932" y="93.969656" transform="rotate(-0 807.603932 93.969656)">+3.91</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #198374; font: 10px 'Microsoft YaHei'; text-anchor: start" x="785.321846" y="191.409656" transform="rotate(-0 785.321846 191.409656)">0.00</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #198374; font: 10px 'Microsoft YaHei'; text-anchor: start" x="821.159626" y="288.849656" transform="rotate(-0 821.159626 288.849656)">+6.29</text>
+   </g>
+   <g id="text_37">
+    <text style="font: 700 13.2px 'Microsoft YaHei'; text-anchor: start" x="551.244959" y="17.75175" transform="rotate(-0 551.244959 17.75175)">完整方案 H 相对无增强 E 的召回率变化</text>
+   </g>
+   <g id="legend_2">
+    <g id="patch_14">
+     <path d="M 622.74662 377.1439 
+L 642.74662 377.1439 
+L 642.74662 370.1439 
+L 622.74662 370.1439 
+z
+" style="fill: #9b554a"/>
+    </g>
+    <g id="text_38">
+     <text style="font: 10px 'Microsoft YaHei'; text-anchor: start" x="650.74662" y="377.1439" transform="rotate(-0 650.74662 377.1439)">早期召回</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 710.74662 377.1439 
+L 730.74662 377.1439 
+L 730.74662 370.1439 
+L 710.74662 370.1439 
+z
+" style="fill: #198374"/>
+    </g>
+    <g id="text_39">
+     <text style="font: 10px 'Microsoft YaHei'; text-anchor: start" x="738.74662" y="377.1439" transform="rotate(-0 738.74662 377.1439)">晚期召回</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbca1b793b7">
+   <rect x="130.248281" y="32.75175" width="343.853821" height="292.32"/>
+  </clipPath>
+  <clipPath id="p84528c01f0">
+   <rect x="551.244959" y="32.75175" width="299.003322" height="292.32"/>
+  </clipPath>
+ </defs>
+</svg>

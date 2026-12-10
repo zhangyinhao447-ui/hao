@@ -1,0 +1,249 @@
+{
+  "source_risk": {
+    "center/local": {
+      "estimated": [
+        0.18057584424501413,
+        0.5748488682647298
+      ],
+      "novelty": 1.1586481418044692,
+      "base_mass": [
+        0.0621680327491139,
+        0.6705657302738881
+      ],
+      "effective_histories": 59.54776044836762,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "center/agreement": {
+      "estimated": [
+        0.1760368580137498,
+        0.569716342570292
+      ],
+      "novelty": 1.1586481418044692,
+      "base_mass": [
+        0.05458205682383451,
+        0.7922780902782246
+      ],
+      "effective_histories": 59.54776044836762,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "center/conditional": {
+      "estimated": [
+        0.1863739063150654,
+        0.5938737312459639
+      ],
+      "novelty": 1.1586481418044692,
+      "base_mass": [
+        0.05518918578134513,
+        0.7027476159970176
+      ],
+      "effective_histories": 64.02423322647375,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "central_phase/local": {
+      "estimated": [
+        0.18515965520434877,
+        0.5719325850864524
+      ],
+      "novelty": 1.117054306954112,
+      "base_mass": [
+        0.08590958016611412,
+        0.7986666979498459
+      ],
+      "effective_histories": 106.47229614315738,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "central_phase/agreement": {
+      "estimated": [
+        0.18714103223983786,
+        0.5677703162259922
+      ],
+      "novelty": 1.117054306954112,
+      "base_mass": [
+        0.07656042857177459,
+        0.8768902218500493
+      ],
+      "effective_histories": 106.47229614315738,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "central_phase/conditional": {
+      "estimated": [
+        0.19293903350473735,
+        0.594313384285128
+      ],
+      "novelty": 1.117054306954112,
+      "base_mass": [
+        0.07906953810589032,
+        0.8235816507937939
+      ],
+      "effective_histories": 107.21749914308242,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "entry/local": {
+      "estimated": [
+        0.2857735203445389,
+        0.6172245607229097
+      ],
+      "novelty": 1.8064076154144366,
+      "base_mass": [
+        0.04745772879764436,
+        0.6143827776554487
+      ],
+      "effective_histories": 88.65560725531004,
+      "top_readout": [
+        "response_force|shape/linear/0.035/stage",
+        "base"
+      ]
+    },
+    "entry/agreement": {
+      "estimated": [
+        0.3083964630399689,
+        0.5774651818307682
+      ],
+      "novelty": 1.8064076154144366,
+      "base_mass": [
+        0.06104602506100725,
+        0.8566168211422778
+      ],
+      "effective_histories": 88.65560725531004,
+      "top_readout": [
+        "response_force|amplitude/mixed/0.035/stage",
+        "base"
+      ]
+    },
+    "entry/conditional": {
+      "estimated": [
+        0.2969428001734343,
+        0.6250119498040658
+      ],
+      "novelty": 1.8064076154144366,
+      "base_mass": [
+        0.053029203370658896,
+        0.6817012217274058
+      ],
+      "effective_histories": 88.16134236681438,
+      "top_readout": [
+        "response_force|shape/linear/0.035/stage",
+        "base"
+      ]
+    },
+    "force/local": {
+      "estimated": [
+        0.21989441085694322,
+        0.6112473818537407
+      ],
+      "novelty": 1.524164948877263,
+      "base_mass": [
+        0.02308377071568158,
+        0.4195267118836735
+      ],
+      "effective_histories": 70.18078414672873,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "force/agreement": {
+      "estimated": [
+        0.21382040834369934,
+        0.5834776546303753
+      ],
+      "novelty": 1.524164948877263,
+      "base_mass": [
+        0.02310766083192442,
+        0.6299531350551454
+      ],
+      "effective_histories": 70.18078414672873,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "force/conditional": {
+      "estimated": [
+        0.22339410986877387,
+        0.6153420014156212
+      ],
+      "novelty": 1.524164948877263,
+      "base_mass": [
+        0.023773197760086105,
+        0.4753004577366174
+      ],
+      "effective_histories": 70.75249095978111,
+      "top_readout": [
+        "central_phase|amplitude/linear/0.002/stage",
+        "base"
+      ]
+    },
+    "supplemental/local": {
+      "estimated": [
+        0.17964999265115975,
+        0.5645817788434887
+      ],
+      "novelty": 1.586432532248506,
+      "base_mass": [
+        0.07666627799481268,
+        0.9187330226072071
+      ],
+      "effective_histories": 91.67079940169353,
+      "top_readout": [
+        "response_vibration_ae|amplitude/mixed/0.035/stage",
+        "base"
+      ]
+    },
+    "supplemental/agreement": {
+      "estimated": [
+        0.16285970474423245,
+        0.5597669332791999
+      ],
+      "novelty": 1.586432532248506,
+      "base_mass": [
+        0.10039110796122926,
+        0.9854558757997328
+      ],
+      "effective_histories": 91.67079940169353,
+      "top_readout": [
+        "response_vibration_ae|amplitude/mixed/0.002/curve",
+        "base"
+      ]
+    },
+    "supplemental/conditional": {
+      "estimated": [
+        0.19022176087920484,
+        0.5927888010093828
+      ],
+      "novelty": 1.586432532248506,
+      "base_mass": [
+        0.08595374938962264,
+        0.9425837170872815
+      ],
+      "effective_histories": 91.77188582218233,
+      "top_readout": [
+        "response_vibration_ae|amplitude/mixed/0.035/stage",
+        "base"
+      ]
+    }
+  },
+  "generated": {
+    "42": "c055efaf2d1e7a60c849bcfe303580dc5a2743d05954e8b2525eca4de314f8ad",
+    "2026": "d18900fcf2edb618862996657b762aedf837103dbd0f4b62ee5b034def83eef0",
+    "3407": "af73b15dc8ed2f8b50801e68a6e0855a0c058a6fff2cdced177fe37f319d6788"
+  }
+}

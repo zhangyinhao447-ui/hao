@@ -1,0 +1,37 @@
+{
+  "inputs": {
+    "observations.py": "20a5e2a2e79ec513cdef8954bac1921767199bf7d8a893d07f8697d6ec5b99e8",
+    "inputs.json": "2673cbdbc0ad477776a00aa9092afd20a5ab6b96bc0385faf3db5b586da83934",
+    "waves.npy": "bb4d021bc33e5f7e1fd88ac9e9adf1def2f2298420418cfd64377f030fdf2e20"
+  },
+  "output": "6813ee0a08534a6a85975c51e25304b614466f6bec988dadc0a1a9a5a9ef7c1c",
+  "positions": [
+    0.12,
+    0.25,
+    0.37,
+    0.5,
+    0.63,
+    0.75,
+    0.88
+  ],
+  "shape": [
+    945,
+    7,
+    2,
+    9,
+    34
+  ],
+  "reference_center_identical": true,
+  "physical_cuts": 945,
+  "channels": [
+    "Fx",
+    "Fy",
+    "Fz",
+    "ax",
+    "ay",
+    "az",
+    "AE",
+    "|F|",
+    "|a|"
+  ]
+}

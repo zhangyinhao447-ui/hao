@@ -1,0 +1,16 @@
+{
+  "signature": {
+    "PHM2010_切削行程与分界\\run_covariance.py": "655fc9745d43ca45ea1dd3ec47dc3c07024753c5592f4f91614cdb547e7e53e0",
+    "PHM2010_切削行程与分界\\stage_covariance.py": "dc9cdf55b474a3516cfa736c831e8440d53d689b7c828c8f88d3b0ef7b1ad06e",
+    "PHM2010_切削行程与分界\\incumbent.py": "12078bb26665dfbbb162d995470cec0378ca94f35d077c0e4d4b101454252e82",
+    "PHM2010_分刃曲线迁移\\increments\\C4\\receipt.json": "be6d019e4951b39be2b57d12f2e2f8b8a70a5674ba092f9d80258eab2e3be266",
+    "PHM2010_分刃曲线迁移\\paired\\C4\\receipt.json": "30351dac42cbdc2a2cd6b6e3e28cb8b3771d9c1c64271164f11dc1114102e8b2",
+    "PHM2010_切削行程与分界\\histories\\C4\\receipt.json": "8807b6d86456018710213d1cbe28dbcf7a5107835eed496b9b012854d080b08c",
+    "PHM2010_切削行程与分界\\resolution\\C4\\receipt.json": "9f4b66abae6bdb6d13fdbdf3d17cae2be3a9a7c4809bc84602ba3cd257a4956e"
+  },
+  "outputs": {
+    "lock.json": "97889e66303a1c1b7f9be5c7de9b3b1b173142268e9f1b1eb28b84a8f0c25172",
+    "curves.json": "fff7a2dd5a18d04acae97cd892aff3700f1e5936c8b38a37f5c33f2eea29aed4",
+    "predictions.npz": "4a359a031a2c9cd0a9465920068752bab6ae4afeeb0009b644b8fd23d171fde1"
+  }
+}

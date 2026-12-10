@@ -1,0 +1,65 @@
+{
+  "sha256": "c83101579895f3327449c88e9a352233cbc9eb77abf57a45ed4ce856b2815d24",
+  "dependencies": {
+    "locked.json": "a28260527e9b2ac00f361edb8a7ab2a1263bbd23979da85ea3a5f6fe05984795",
+    "run_fix.py": "3e57e20485fa0dd28ba2e0ff19c67dda35d80da6d50d3028c7bc0a61cd42f9a4",
+    "monotone.py": "8e29bd597500aa834a57f132f80db87830970eeab5b2fb77ca10130932b7303e",
+    "pair_readout.py": "eba097ac6cbe20c6d525f8ec5845841ff8634a30153d59e49ecfc9d850fbf696",
+    "late_generation.py": "480a89a9463676b5e3233337560c7c496cdc205ced05a1b9ad31d8a931174da6",
+    "shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+    "baseline_T4.npz": "7a746af3c709c0bca82910007eec0c53700e8d36b30cc1e172d49716e16aebb3"
+  },
+  "logs": {
+    "banks": [
+      {
+        "tool": 5,
+        "n_real_late": 176,
+        "eligible_intervals": 3271,
+        "real_critic_reference_count": 167,
+        "beta": [
+          100.41090327894496,
+          2.8006596863030495,
+          0.005900543119256807
+        ],
+        "t_origin_seconds": 4187.0,
+        "released_label_block_cv_mae": {
+          "1": 0.6443934684982581,
+          "2": 1.004276291064877
+        },
+        "block_oof_spearman": 0.6066979492738287,
+        "block_oof_mae_um": 7.99429381858262
+      },
+      {
+        "tool": 6,
+        "n_real_late": 196,
+        "eligible_intervals": 3632,
+        "real_critic_reference_count": 182,
+        "beta": [
+          96.57585183554758,
+          2.6506169926664427,
+          0.011688354987541283
+        ],
+        "t_origin_seconds": 4110.0,
+        "released_label_block_cv_mae": {
+          "1": 1.3693449002762683,
+          "2": 2.7187784305680736
+        },
+        "block_oof_spearman": 0.9775019458969774,
+        "block_oof_mae_um": 2.786412483704491
+      }
+    ]
+  },
+  "config": {
+    "fraction": 0.35,
+    "shift": 1,
+    "power": 0.0,
+    "rule": "binary",
+    "w": 0.1,
+    "source_tools": [
+      5,
+      6
+    ],
+    "inner_score": 92.57586228494984,
+    "inner_worst": 92.08523661752021
+  }
+}

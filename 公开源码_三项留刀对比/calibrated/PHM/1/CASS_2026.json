@@ -1,0 +1,25 @@
+{
+  "sha256": "ef97995236f32c6c75a265f1fcfaf78b58552b0697073a37e8c522f4bacf6ceb",
+  "donors": [
+    {
+      "donor": 4,
+      "real_late": 95,
+      "kept": 48,
+      "pool": 93,
+      "beta": 0.384
+    },
+    {
+      "donor": 6,
+      "real_late": 123,
+      "kept": 61,
+      "pool": 62,
+      "beta": 0.8840579710144928
+    }
+  ],
+  "original_sha256": "e33a0d64a49a20b48521282b9b49cbb5ab9e7486a97127aa01084058894a1e3e",
+  "locks": {
+    "geometry": "aec9c4dc56920e6224ed7f93676666ff46db617133be67945c57ef4ff6915975",
+    "plan": "5fe57bd5896120d3159acd07661f68b155c3189266de7d4349a4c5eb5caadd3f",
+    "primary": "bed907c20f9a6a4bd422c5d1a41de770463032d898e40efae7ce4441d67ffe58"
+  }
+}

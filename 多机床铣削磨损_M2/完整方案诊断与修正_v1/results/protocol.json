@@ -1,0 +1,39 @@
+{
+  "grid": {
+    "fraction": [
+      0.35,
+      1.0
+    ],
+    "shift": [
+      0,
+      1
+    ],
+    "power": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "rule": [
+      "binary",
+      "real_gap"
+    ],
+    "w": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5
+    ]
+  },
+  "criterion": "First mean, then worst direction of (accuracy+macro-F1)/2 on two real source-tool validation sets. Ties prefer smaller power, shift, stronger source anchor, real_gap, smaller w.",
+  "fake_weight": "Keep late mass constant within each donor; split it equally among its late real and generated records.",
+  "monotonicity": "coefficient 0.5, normalized margin max(0,0.5*delta - late within-donor four-block out-of-fold wear-estimation MAE/sd)",
+  "controls": "same endpoints, seeds, counts and training steps for all synthetic arms; early/middle decision from true-source margins; late decision from augmented margins in real-only scale units",
+  "inputs": "Previous frozen source-selected kernel settings and rank; inner validation is transductive without validation truth at fit; outer truth is used only by scoring scripts."
+}

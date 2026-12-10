@@ -1,0 +1,44 @@
+{
+  "protocol_hash": "ea169803b855111ce5f7ba2a7da11a654cf39c7f6674e66b164c6fc94ed6b73e",
+  "folds": {
+    "4": {
+      "fraction": 0.35,
+      "shift": 1,
+      "power": 0.0,
+      "rule": "binary",
+      "w": 0.1,
+      "source_tools": [
+        5,
+        6
+      ],
+      "inner_score": 92.57586228494984,
+      "inner_worst": 92.08523661752021
+    },
+    "5": {
+      "fraction": 0.35,
+      "shift": 0,
+      "power": 0.0,
+      "rule": "binary",
+      "w": 0.35,
+      "source_tools": [
+        4,
+        6
+      ],
+      "inner_score": 97.1954668523179,
+      "inner_worst": 96.71349537752086
+    },
+    "6": {
+      "fraction": 1.0,
+      "shift": 1,
+      "power": 0.0,
+      "rule": "real_gap",
+      "w": 0.3,
+      "source_tools": [
+        4,
+        5
+      ],
+      "inner_score": 95.37281424462056,
+      "inner_worst": 94.73925385736396
+    }
+  }
+}

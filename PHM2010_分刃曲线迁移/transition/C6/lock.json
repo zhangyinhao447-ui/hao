@@ -1,0 +1,54 @@
+{
+  "sources": [
+    1,
+    4
+  ],
+  "source_accuracy": [
+    [
+      62.857142857142854,
+      64.12698412698413,
+      62.857142857142854,
+      62.53968253968254,
+      62.53968253968254
+    ],
+    [
+      84.76190476190476,
+      83.4920634920635,
+      83.80952380952381,
+      84.12698412698413,
+      91.42857142857143
+    ]
+  ],
+  "strengths": [
+    0.0,
+    0.15,
+    0.4,
+    1.0,
+    2.5
+  ],
+  "proposal": 2.5,
+  "chosen": 2.5,
+  "rank": [
+    3,
+    16,
+    2
+  ],
+  "keys": [
+    [
+      10.0,
+      0.25
+    ],
+    [
+      1.0,
+      0.25
+    ]
+  ],
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_transition.py": "397658db8321b170ef8986e5ffb2af6cb547e16b16af656394b789352d9b0193",
+    "PHM2010_分刃曲线迁移\\transition_pairs.py": "beca5759ceae8d53148bee43d172b467b694214658aebed9360fc9680e923715",
+    "PHM2010_分刃曲线迁移\\paired_tensor.py": "7b999e2c2fed90d417c8cb17d8c104de8a4060e6bf48eae0b5955fabbe6cbfd8",
+    "PHM2010_分刃曲线迁移\\paired\\C6\\receipt.json": "0c91fffaa66965b5106501b64df81b0f87945ed17c38cdd00a6bec4f7ab31c67",
+    "PHM2010_迁移诊断与修正\\revised\\force\\C6\\lock.json": "89358d9fff6cc02406f0fb4509a20407de661c1d38031e5a6467311d1bed0ddb",
+    "PHM2010_迁移诊断与修正\\safe\\force\\C6\\lock.json": "ba4dcad76fbae677ec4525f1cabc0ac441b08d333253c74ac8af94e529968372"
+  }
+}

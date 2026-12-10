@@ -1,0 +1,34 @@
+刀具磨损阶段识别的五种文献对比方法
+
+一、数据与比较条件
+
+M2 采用 T4、T5、T6，每把刀各有 928 个实测文件。PHM 2010 采用 C1、C4、C6，每把刀各有 315 次实测加工。每折使用另外两把刀的全部有标签切次，留出整把刀评估。三类标签沿用项目中每把刀实测磨损曲线的早期、中期、晚期分界。训练种子固定为 42、2026、3407。一个中央窗对应一个实测文件和一个预测。
+
+五种方法都从同一段三通道、4096 点、25 kHz 稳定切削力记录构造各自输入。LS–SOM 和 FAADG 只使用源刀拟合。CDAGAN、RAHAN 和 Cai 的多源方法可在训练中利用整把留出刀的无标签记录。每折另行拟合所需特征尺度。分类器和生成器均不接收目标刀切次编号、时间进度、磨损量或阶段标签。源刀类别频数保持自然分布。唯一进入 CDAGAN 下游分类器的合成类别为晚期，数量等于源刀晚期总数的一半向上取整。
+
+这些是按原论文主要机制在本任务上的适配实现。传感器、分期和留出边界均按本研究统一。深度模型使用 protocol.json 中预先固定的本地结构或训练预算。LS–SOM 在两把源刀之间互验选择特征数。复现的准确率仅适用于此次两套数据和切分。
+
+二、方法与来源
+
+1. LS–SOM。Assafo M, Langendoerfer P. Unsupervised and Semisupervised Machine Learning Frameworks for Multiclass Tool Wear Recognition. IEEE Open Journal of the Industrial Electronics Society, 2024. https://doi.org/10.1109/OJIES.2024.3455264
+采用原文图 3(a) 的拉普拉斯分数特征选择和六边形自组织映射。每轴提取 8 个时域特征、两种非抽取小波的 56 个系数统计量和 1 个短时傅里叶特征。以源刀近邻图计算拉普拉斯得分，去除绝对相关系数达 0.9 的重复特征，用源刀标签对地图单元投票定类。按原文训练 300 轮。本地选择的候选维数为 6、14、29，受可用去相关维度限制。原文包含其他分类器和多个健康等级，本次选用其中有明确实验流程的 LS–SOM 路径。
+
+2. CDAGAN。He J, Xu Y, Pan Y, Wang Y. Adaptive weighted generative adversarial network with attention mechanism: A transfer data augmentation method for tool wear prediction. Mechanical Systems and Signal Processing, 212, 111288, 2024. https://doi.org/10.1016/j.ymssp.2024.111288
+频谱注意力提取、带类别辅助头的对抗生成器，以及判别特征的跨域协方差对齐。参考工作区 CDAGAN 材料中频谱分类和 CORAL 训练代码。两把源刀都有阶段标签，目标刀的实测频谱只用于无监督判别与分布对齐。保留直流幅值和覆盖整个奈奎斯特频带的 511 组谱峰，压缩至三轴各 512 个幅值。频谱幅值不保留直流符号。本地网络调整通道数、注意力分辨率和 CORAL 权重，训练生成器和判别器 60 轮。随后冻结特征编码器，在全部真实源样本和规定数量的晚期合成谱上训练新分类头 35 轮。生成器训练时可采样三类条件，最终分类训练只增补晚期，与本文增强口径一致。
+
+3. FAADG。Shao J, et al. Multi-source feature augmentation adversarial domain generalization method for tool wear condition monitoring on unseen machine tools. Journal of Intelligent Manufacturing, 37, 3289–3306, 2026，网络首发于 2025 年 9 月。https://doi.org/10.1007/s10845-025-02685-3
+将两把有标签源刀作为两个域，采用域对抗训练、协方差对齐、跨源特征插值和大间隔分类。训练时仅用源刀，预测时逐样本读入新刀信号。原文研究跨机床泛化，本次改为跨刀具三分类。本地实现采用 1D 卷积编码器、Beta(0.4,0.4) 作为插值权重、两端标签加权的余弦间隔损失以及固定的 75 轮训练。方法本身包含特征空间插值，多类混合特征直接参与损失计算，无固定的晚期样本库。
+
+4. RAHAN。Huang Z, Li W, Zhu J, Wang L. Cross-domain tool wear condition monitoring via residual attention hybrid adaptation network. Journal of Manufacturing Systems, 72, 406–423, 2024. https://doi.org/10.1016/j.jmsy.2023.12.003
+残差卷积与通道注意力联合编码，域判别器对齐总体分布，LMMD 用真实源类别与软目标类别估计各阶段条件分布差异。两把源刀合并为一个有标签源域，整把留出刀作为无标签目标域。原论文的振动输入改为三向力。本地残差编码器、损失权重和 75 轮训练预算见协议及源码。FAADG 和 RAHAN 对每个中央窗均经抗混叠滤波抽取为 512 点，实际采样率为 3125 Hz，奈奎斯特上限约 1.56 kHz。
+
+5. Cai 多源 MFSAN。Cai Z, Li W, Song J, Jin H, Fu H. Tool Wear State Identification Method with Variable Cutting Parameters Based on Multi-Source Unsupervised Domain Adaptation. Sensors, 25(6), 1742, 2025. https://doi.org/10.3390/s25061742
+按原文的非平稳 Transformer、各源域独立特征映射和分类头、切片 Wasserstein 距离以及目标预测一致性实现。单个切片分成 12 个连续子窗，按表 4 每轴提取 11 项特征，以三轴 33 维替代原文力与振动六通道的 66 维。小波能量采用一级 Haar 高频分量。保留双编码层、单头注意力、320 个投影方向、分类头输出均值、AdamW、每源批量 32、学习率 0.0008 与 100 轮训练。本地采用一阶切片 Wasserstein 距离、15 轮学习率预热、梯度裁剪和公式（11）给定的对齐权重日程。
+
+三、如何解读本文对照
+
+中央窗 D 与五种方法使用同一份原始稳定段，各方法自行变换输入。中央窗 D 在源域使用连续磨损量和加工顺序学习整刀分界、阶段时长及排序。完整 D 另读取切入、切出与较长稳定段的信息。LS–SOM、FAADG 的训练条件更严格，另外三种文献方法和 D 均可使用整把无标签目标刀。文献方法统一监督为源刀阶段标签和源刀域标识。表中的差值比较这些完整的训练与推理流程；增强的单独贡献见 C 对 B 及完整版 D 对同流程仅实测。
+
+四、复跑
+
+在本目录依序运行 python prepare.py、python inputs.py。单独运行 python train.py LS_SOM、python train.py FAADG、python train.py RAHAN、python train.py CDAGAN --device cuda、python train.py Cai_MFSAN，随后运行 python central_control.py、python evaluate.py。各方法在 results 中已有通过签名校验的结果时会跳过该次拟合。每个 fit.json 包含源文件数量、种子、输入摘要、设备和训练记录。每个 prediction.npz 保存排序恢复后的行号、三类分数与最终输出。评价脚本在检查完 90 份预测后才打开目标刀标签，复算逐刀和分阶段结果，另核对先前报告的 A、B、C、D。

@@ -1,0 +1,15 @@
+{
+  "signature": {
+    "PHM2010_切削行程与分界\\run_travel.py": "3b4623b0feea1fa309b2896c73ba00ca5a1e32e93e7b54c8abe168786a1c3c31",
+    "PHM2010_切削行程与分界\\damage.py": "96c90596e02e2266ac9bbf021f97fb1ac06f14cd7ccd0f25f83eb55a1e964dcc",
+    "PHM2010_切削行程与分界\\incumbent.py": "12078bb26665dfbbb162d995470cec0378ca94f35d077c0e4d4b101454252e82",
+    "PHM2010_切削行程与分界\\observations.json": "c37e96867961275ee5ddb49b77324cba59c34bb536982652b465c88c11ad8580",
+    "PHM2010_分刃曲线迁移\\increments\\C6\\receipt.json": "c21f9d6aa0626ad819b9a9a9be06fdf91a98274b7ab6bc18fea7df2b3e226071",
+    "PHM2010_分刃曲线迁移\\paired\\C6\\receipt.json": "0c91fffaa66965b5106501b64df81b0f87945ed17c38cdd00a6bec4f7ab31c67"
+  },
+  "outputs": {
+    "lock.json": "0cfdf1882dc25184f7c9a61ee16105b59aacb0f7a1c5a369b4862a2e417a915d",
+    "curves.json": "d20528b67e53cff4f9c34dc7d9ac01659f70f3feae73bfaa23c2ef5dcab65876",
+    "predictions.npz": "7caee5463c27444f54d499d26b84f6ef879daf82fe7b3c499baad87ce494e2dd"
+  }
+}

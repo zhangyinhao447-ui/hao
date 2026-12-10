@@ -1,0 +1,116 @@
+[
+  {
+    "tool": 4,
+    "basis": "wear66",
+    "real": [
+      75,
+      1409,
+      372
+    ],
+    "added": [
+      38,
+      0,
+      186
+    ],
+    "eligible": {
+      "0": 75,
+      "2": 372
+    },
+    "historical_max_score_error": null
+  },
+  {
+    "tool": 5,
+    "basis": "wear66",
+    "real": [
+      75,
+      1372,
+      409
+    ],
+    "added": [
+      38,
+      0,
+      205
+    ],
+    "eligible": {
+      "0": 75,
+      "2": 409
+    },
+    "historical_max_score_error": null
+  },
+  {
+    "tool": 6,
+    "basis": "wear66",
+    "real": [
+      78,
+      1389,
+      389
+    ],
+    "added": [
+      39,
+      0,
+      195
+    ],
+    "eligible": {
+      "0": 78,
+      "2": 389
+    },
+    "historical_max_score_error": null
+  },
+  {
+    "tool": 4,
+    "basis": "archive65",
+    "real": [
+      75,
+      1409,
+      372
+    ],
+    "added": [
+      38,
+      0,
+      186
+    ],
+    "eligible": {
+      "0": 75,
+      "2": 372
+    },
+    "historical_max_score_error": 1.765254609153999e-14
+  },
+  {
+    "tool": 5,
+    "basis": "archive65",
+    "real": [
+      75,
+      1372,
+      409
+    ],
+    "added": [
+      38,
+      0,
+      205
+    ],
+    "eligible": {
+      "0": 75,
+      "2": 409
+    },
+    "historical_max_score_error": 2.4424906541753444e-14
+  },
+  {
+    "tool": 6,
+    "basis": "archive65",
+    "real": [
+      78,
+      1389,
+      389
+    ],
+    "added": [
+      39,
+      0,
+      195
+    ],
+    "eligible": {
+      "0": 78,
+      "2": 389
+    },
+    "historical_max_score_error": 2.1593837828959295e-14
+  }
+]

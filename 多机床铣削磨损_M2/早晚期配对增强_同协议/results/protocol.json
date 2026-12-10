@@ -1,0 +1,240 @@
+{
+  "folds": [
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "arms": [
+    "real",
+    "time",
+    "wear",
+    "single",
+    "two",
+    "mono"
+  ],
+  "backbone": "frozen real-only E including shared Tucker, stage centroids, old kernels and source-selected weights",
+  "source_training": "all labelled true source rows, unit SVM sample weights for real and synthetic alike",
+  "early_curve": "same nonnegative quadratic as late fitted separately within donor and stage; minutes since first observed cut",
+  "bank": "source donor only; process distance <=1.5; <=40 runs apart; >=5um fitted wear difference; internal real reference; time fraction .2 to .8",
+  "augmentation": "ceil(real count / 2) separately per minority stage; no middle synthesis; largest remainder by donor, stable ties",
+  "secondary_budget": "same total as original late-only; keep all new early, remove late proportionally from a frozen, randomly ordered draw",
+  "model": "same 180 generator steps, two critic updates per step, batch 32, noise width 8, WGAN-GP 10, ranking coefficient 0 or 0.5",
+  "routing": {
+    "late": "archived late-only augmented late decision; measured early/middle reference",
+    "strict": "joint early+late augmented late decision; same measured early/middle reference",
+    "stage": "same joint late decision; early/middle reference fitted on real sources plus only early synthetics",
+    "isolated": "archived late-only augmented late decision; early-augmented early/middle reference",
+    "matched_strict": "fixed total budget, joint late decision; measured early/middle reference",
+    "matched_stage": "same fixed total budget and late decision; early-augmented early/middle reference"
+  },
+  "metrics": "seed mean within each tool, then equal tool mean; labels restricted to offline scoring",
+  "files": {
+    "4": {
+      "archives": {
+        "E": "7a746af3c709c0bca82910007eec0c53700e8d36b30cc1e172d49716e16aebb3",
+        "F": "1baa6aa1b58712a87e2af5df570027b629b3d5182b0b487a8472bf63ba966996",
+        "G": "029a3b4e636e7dd3a567b39b7061d146a81be5c4e8536f946b5b21c480ab34a7",
+        "H": "c2d8a0633c1481ea8cd9bdcb13a42f94c3855ccc0871a803e95c0aff38e19d20",
+        "boundary": "5bedf7e2b00fffa3451806c2f364d562cf60f5f6c02df5dcaab8004dce47b81f"
+      },
+      "plan_hash": "4e91a8ddb1548a3e97bd336bd92158e46e67ae7cf1c896ce1d46914e19e3a179",
+      "weight": 0.05,
+      "early_sources": [
+        {
+          "tool": 5,
+          "stage": 0,
+          "real": 39,
+          "eligible_intervals": 579,
+          "real_critic_reference_count": 34,
+          "beta": [
+            4.78899640637869,
+            11.06626079617769,
+            0.0
+          ],
+          "wear_range_um": [
+            3.0,
+            38.0
+          ],
+          "block_oof_spearman": 0.6547746304426825,
+          "block_oof_mae_um": 8.377595059360829,
+          "synthetic": 20,
+          "draw_order": {
+            "pairs": 140,
+            "violations": 0,
+            "hinge": 0.003681682427564961
+          }
+        },
+        {
+          "tool": 6,
+          "stage": 0,
+          "real": 36,
+          "eligible_intervals": 498,
+          "real_critic_reference_count": 32,
+          "beta": [
+            4.5114755743586965,
+            15.070552485254435,
+            0.0
+          ],
+          "wear_range_um": [
+            3.0,
+            46.0
+          ],
+          "block_oof_spearman": -0.1699853350872474,
+          "block_oof_mae_um": 11.037225805902832,
+          "synthetic": 18,
+          "draw_order": {
+            "pairs": 111,
+            "violations": 0,
+            "hinge": 0.001541163722030458
+          }
+        }
+      ],
+      "early": 38,
+      "late": 186,
+      "budget_matched_late": 148
+    },
+    "5": {
+      "archives": {
+        "E": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+        "F": "dfd160897b8edb5d9a48267b087411a492f7047e50ac002f60f0511c9f158cec",
+        "G": "c2a1c74662986748798e8f7c758da251f8546048bdce32de7771e309ce9564a7",
+        "H": "4994e036e3f9e7b7b08dfe73d58f5770c888e77f27f8fbcde0c62d70e3cd5d9d",
+        "boundary": "15ffec65217f0544eb141b1f2d35ab373add1197aaef77c294e3c918365fff6d"
+      },
+      "plan_hash": "824cce62dafe632362984d6296e62529bb1ac784529be8d0a9260afbac8efe5f",
+      "weight": 0.5,
+      "early_sources": [
+        {
+          "tool": 4,
+          "stage": 0,
+          "real": 39,
+          "eligible_intervals": 589,
+          "real_critic_reference_count": 34,
+          "beta": [
+            4.256313092917562,
+            11.735510731241455,
+            0.0
+          ],
+          "wear_range_um": [
+            3.0,
+            41.0
+          ],
+          "block_oof_spearman": 0.7988455365489341,
+          "block_oof_mae_um": 6.242385259758119,
+          "synthetic": 20,
+          "draw_order": {
+            "pairs": 144,
+            "violations": 0,
+            "hinge": 0.002366901875301681
+          }
+        },
+        {
+          "tool": 6,
+          "stage": 0,
+          "real": 36,
+          "eligible_intervals": 498,
+          "real_critic_reference_count": 32,
+          "beta": [
+            4.5114755743586965,
+            15.070552485254435,
+            0.0
+          ],
+          "wear_range_um": [
+            3.0,
+            46.0
+          ],
+          "block_oof_spearman": -0.11985319304862782,
+          "block_oof_mae_um": 10.77040600298847,
+          "synthetic": 18,
+          "draw_order": {
+            "pairs": 121,
+            "violations": 0,
+            "hinge": 0.00183967207019387
+          }
+        }
+      ],
+      "early": 38,
+      "late": 205,
+      "budget_matched_late": 167
+    },
+    "6": {
+      "archives": {
+        "E": "5e8a7f776a7876f2e954516131fa3835bc71642a60e3b7db7cbe8607af6507b0",
+        "F": "0de143c40e6e58265aae36b01bd624afd96a47d605f228f3024a24d7b3394f71",
+        "G": "8a97b883f881cd9dde6ff5592027181553ba86899494152466ffdb0ad43da637",
+        "H": "bdbdfc2d3b4292862dac1bd76948f27fd8e57a4aa785225e086713bad5740423",
+        "boundary": "50d1f620216f5899d36f9d58acdce3ecfc87ca72749c559ae7f52cd1f9af5b1c"
+      },
+      "plan_hash": "1b679348660ce689516a5f855432de7b10120f8aadea218c2c0003e223d22afb",
+      "weight": 0.2,
+      "early_sources": [
+        {
+          "tool": 4,
+          "stage": 0,
+          "real": 39,
+          "eligible_intervals": 589,
+          "real_critic_reference_count": 34,
+          "beta": [
+            4.256313092917562,
+            11.735510731241455,
+            0.0
+          ],
+          "wear_range_um": [
+            3.0,
+            41.0
+          ],
+          "block_oof_spearman": 0.7937812184523895,
+          "block_oof_mae_um": 6.528989165866968,
+          "synthetic": 20,
+          "draw_order": {
+            "pairs": 135,
+            "violations": 0,
+            "hinge": 0.0006556271539345098
+          }
+        },
+        {
+          "tool": 5,
+          "stage": 0,
+          "real": 39,
+          "eligible_intervals": 579,
+          "real_critic_reference_count": 34,
+          "beta": [
+            4.78899640637869,
+            11.06626079617769,
+            0.0
+          ],
+          "wear_range_um": [
+            3.0,
+            38.0
+          ],
+          "block_oof_spearman": 0.7231914842428079,
+          "block_oof_mae_um": 7.100946832607453,
+          "synthetic": 19,
+          "draw_order": {
+            "pairs": 112,
+            "violations": 0,
+            "hinge": 0.00492022183210119
+          }
+        }
+      ],
+      "early": 39,
+      "late": 195,
+      "budget_matched_late": 156
+    }
+  },
+  "hashes": {
+    "run_stages.py": "ded61d06dff37272337c8e69c62d52441c64e4a63932c5ac90d120a4facf3425",
+    "stage_bank.py": "e079b93b8400adca0b443e7322f7fa41cbdda75f035e6b4770abe6262fc4e273",
+    "late_generation.py": "480a89a9463676b5e3233337560c7c496cdc205ced05a1b9ad31d8a931174da6",
+    "shared_transfer.py": "23d760bbdb04086bfc1bb33e1ed419492a4408136246fb059a0f1c14e8947a2d",
+    "wear_gan.py": "e0f2ec4e5bfa6277627b66fbf81ff18761a5c531f0b8aae96bbfaba43848da11",
+    "run_m1_baseline.py": "6543a878c70e142da1e88c705f51106b190e8362cfe9d05a8a56ce8384407ff8",
+    "per_tool_wear_stage_labels.csv": "0106e5472cb8f898b1fa7fbb450b7fa735dccd01ec82fa4a6d5a077f1095b44a",
+    "process_conditions.npy": "c3e6ddaf2560b90bef56f9536aeff2acf78bbe5c23142b90e918557250fdbc02"
+  }
+}

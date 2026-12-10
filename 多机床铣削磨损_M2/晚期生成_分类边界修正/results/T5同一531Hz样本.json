@@ -1,0 +1,11 @@
+{
+  "tool": 5,
+  "file": "M2T5R841C4679VB124.h5",
+  "plan": 92,
+  "donor": 4,
+  "fraction": 0.5,
+  "phase_seed": 6793,
+  "gan_seed": 42,
+  "features_sha256": "de09d8336f68d20123c693d8b8c15ad2e3943ae2f89d6cb9e8eda60375f97866",
+  "sha256": "67ae09dc0286856cdc4cd1c9d9d2db9c0b7e1beca6779fa14d87789c64a4c8bd"
+}

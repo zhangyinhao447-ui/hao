@@ -1,0 +1,50 @@
+{
+  "signature": "a89f394ea608d3ad32914650ed395662832fca54c4e5b46846a2b374c1262e80",
+  "source_protocol": "a8286e3b8acb618cbaf74e106e8486745917db6f4f556fe5ebc42c338706d150",
+  "primary": "wear66/natural/uda",
+  "settings": [
+    [
+      "natural",
+      "uda"
+    ],
+    [
+      "natural",
+      "source"
+    ],
+    [
+      "balanced",
+      "uda"
+    ]
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "original_force": "Lock all 540 original critic/generator training forwards and final inference forces per seed. Refit output SVMs with immutable force columns; require bitwise equality to original means and scores.",
+  "replacement": "Only the 30 early synthetic core coordinates may change. Original late synthetic records are retained in full. Real files, quotas, interpolation endpoints, sample weights, UDA and fusion are frozen.",
+  "stage_loss": "Opposite-source-tool RBF teacher with source-selected auxiliary C and gamma/30, balanced early/middle labels. Each early reference pairs to its own tool's nearest real middle cut in process and mean force. Match positive opposite-tool early-minus-middle margin, capped at 2, with Huber loss.",
+  "weight": 1.0,
+  "gap_cap": 2.0,
+  "process_radius": 1.5,
+  "endpoints": [
+    "all-tool accuracy and Macro-F1",
+    "T5 real early-to-middle errors, corrected and introduced",
+    "core early/middle AUC and three-class threshold errors"
+  ],
+  "controls": [
+    "pure interpolation",
+    "original single",
+    "original two",
+    "frozen unguided replay",
+    "guided parallel with same original force for main and same late data",
+    "interpolation or single core with fixed original main"
+  ],
+  "steps": 180,
+  "critics_per_step": 2,
+  "batch_per_minority": 16,
+  "code": {
+    "run_stage_core.py": "c5ddebf0f60d61f1adad8fbb8b785fa485bc6ce82379151235887b4c1d531e01",
+    "early_core.py": "9a79963e05217dc4227604281fd256ce1b951dce73ef246e50e166bd4551fb7a"
+  }
+}

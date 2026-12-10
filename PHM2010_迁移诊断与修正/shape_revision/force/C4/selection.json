@@ -1,0 +1,18 @@
+{
+  "method": "retained",
+  "strength": 1.0,
+  "view": "legacy",
+  "first": {
+    "view": "legacy",
+    "normalize": 0.0,
+    "mode": "wear",
+    "strength": 1.0
+  },
+  "signature": {
+    "lock.json": "43e5d883a574290b5a947e398f37077e1f7abd622337037f67c646536368064a",
+    "shape_bridge.py": "800e7cf853718b4b729b06da08c5eefe70f9ca43bdf38873093f7b482df62998",
+    "refine.py": "19d5ca01f09047c8de7a23808ab713abc379731f5dec4222162514959faac6f1"
+  },
+  "original_cv": 89.88747678831193,
+  "selected_cv": 89.88747678831193
+}

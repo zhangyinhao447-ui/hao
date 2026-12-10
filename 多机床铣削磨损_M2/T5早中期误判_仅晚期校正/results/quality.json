@@ -1,0 +1,21 @@
+{
+  "real_files": 2784,
+  "paired_rows": 8352,
+  "tools": [
+    4,
+    5,
+    6
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "late_gan_fits": 54,
+  "early_and_middle_synthetics": 0,
+  "maximum_synthetic_feature_replay_error": 0.0,
+  "old_scores_verified": true,
+  "late_decisions_identical_for_every_file": true,
+  "independent_macro_f1": true,
+  "source_lock": "62dc78703438faaa8e7106fb49cc68abd0a5730f79211faa0d62eba0ef163358"
+}

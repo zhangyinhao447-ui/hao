@@ -1,0 +1,34 @@
+{
+  "sources": [
+    4,
+    6
+  ],
+  "mode": "shift",
+  "weight": 0.5,
+  "svm": [
+    [
+      1.0,
+      0.25
+    ],
+    [
+      10.0,
+      1.0
+    ]
+  ],
+  "rank": [
+    3,
+    10,
+    1
+  ],
+  "guard": false,
+  "source_accuracy": 77.46031746031746,
+  "source_worst": 77.14285714285714,
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_local.py": "355aff28aeecd4fe59fdc52ec4f6d7884b003962d43c7840cbe691c8b476785b",
+    "PHM2010_分刃曲线迁移\\local_responses.py": "7f8f8388c84deff348010fa361bdb0150735b10dff979a3298a0a8e07b15c18b",
+    "PHM2010_分刃曲线迁移\\stage_tensor.py": "cae545cd6229b1af2a2b38925b5b899619653261cb99ad04d1539ccc2d268eed",
+    "PHM2010_分刃曲线迁移\\run_curve.py": "13d64c984e43839c1bc96211e3b5cd49e4b86e935579e4746da977729d55ece1",
+    "PHM2010_分刃曲线迁移\\features\\responses.json": "62edd0870f9bdefbc67b00a3ee1a6081154f981d9773001f29819863a302382e",
+    "PHM2010_四组跨刀消融\\results\\C1\\fold.json": "7ad1f1eb7b18821ea66b8fdd0ad40bbd3e8b03e1020d7868aa8abc82f1c1f1b7"
+  }
+}

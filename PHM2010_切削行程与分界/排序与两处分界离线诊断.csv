@@ -1,0 +1,7 @@
+﻿experiment,model,tool,predicted_early_end,predicted_middle_end,measured_early_count,measured_early_middle_count,measured,exact_first_only,exact_second_only,exact_two,oracle_grid_best,total
+resolution,entry_risk_average,1,40,160,40,152,301,301,309,309,309,315
+resolution,entry_risk_average,4,68,200,116,220,247,293,265,311,311,315
+resolution,entry_risk_average,6,47,204,60,192,290,296,299,305,306,315
+events,event_force_resolution,1,40,168,40,152,293,293,309,309,309,315
+events,event_force_resolution,4,108,176,116,220,263,269,305,311,311,315
+events,event_force_resolution,6,56,204,60,192,297,296,306,305,306,315

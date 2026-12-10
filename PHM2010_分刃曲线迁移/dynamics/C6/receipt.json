@@ -1,0 +1,16 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_dynamics.py": "9824d79281bb15959612fd9d45161f870cf045e6697c685cd9dbca288ae15ba5",
+    "PHM2010_分刃曲线迁移\\stage_dynamics.py": "d34e17fdc598d2cdd7f576d1881038bdae6037aab35efc07513fd5132d731ceb",
+    "PHM2010_分刃曲线迁移\\calibrate_decisions.py": "44b67eb1205108f083b37eee1f2d6ef3bfd058f2a50cb8dbf002189f4bbbfd2f",
+    "PHM2010_分刃曲线迁移\\ordinal_guard\\C6\\receipt.json": "4e5c5605397647ce81e46f742828930d2b542e2e19c47db194efed6e21616646",
+    "PHM2010_迁移诊断与修正\\safe\\force\\C6\\receipt.json": "c84ee639fb05a6c39d8e722b4c7405040f0f5e827d0c717faa289f48b2f3e63c",
+    "PHM2010_分刃曲线迁移\\features\\contact.json": "786051c76847c77b958b96563bc97ad3e47cb48bd63b366cf54d3a4eef7915fb",
+    "PHM2010_分刃曲线迁移\\features\\modulation.json": "ee4c3212b4d1e6118033a1cdab5e496d34e40a71247b4c0edbf46a0869a28ce3"
+  },
+  "outputs": {
+    "lock.json": "75922867b6de4b3127927c84fdfed69d490bc0cd1daa39dcde9d2978efe91c57",
+    "trace.json": "cd2f57d6cfb4b2f03f3d19667f423c121838d3d50cf067fce51d45541576d4cc",
+    "pred.npz": "6031fbe261a9e4216db5024830e45222078603bb90e918e45c072c7beaa018f0"
+  }
+}

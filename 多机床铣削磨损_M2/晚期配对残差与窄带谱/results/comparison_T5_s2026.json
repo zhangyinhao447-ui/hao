@@ -1,0 +1,77 @@
+{
+  "held": 5,
+  "seed": 2026,
+  "donors": [
+    4,
+    6
+  ],
+  "counts": [
+    0,
+    0,
+    205
+  ],
+  "mapping": "437be7b2ee9e8d13c9ca7fd361198abb1d2669c5d2d0d446001cb2b4df428344",
+  "lock": "62dc78703438faaa8e7106fb49cc68abd0a5730f79211faa0d62eba0ef163358",
+  "original_fit": "7dcf7e7d286214b2d720ce05fdecd75e515c8fee6350ab10726f2441b9214c49",
+  "endpoints": "dfd160897b8edb5d9a48267b087411a492f7047e50ac002f60f0511c9f158cec",
+  "spectral_inputs": {
+    "source_spectrum_T4.npz": "69eeeb8810144caf872909e1ce21111e6ac3afe97afc9a30493b19f8542271e8",
+    "source_spectrum_T6.npz": "11e753d29286bdf9baf19c6ade13afd1785d2b554f9bf58e0210ac60e8605564"
+  },
+  "fit_rules": "acd8851c48c1c9000c33bec18c9d9bd5c6973878777303e03516bf1f5ddc326d",
+  "logs": {
+    "parallel": [
+      {
+        "donor": 4,
+        "steps": 180,
+        "critic_steps": 360,
+        "parameters": 9609,
+        "generator_loss": 3.3419196605682373,
+        "link_rms": 0.0,
+        "noise_flip_rms": 0.019345799461007118,
+        "pairs": 4542,
+        "violations": 6,
+        "hinge": 0.0017598528880297872
+      },
+      {
+        "donor": 6,
+        "steps": 180,
+        "critic_steps": 360,
+        "parameters": 9609,
+        "generator_loss": 3.348219633102417,
+        "link_rms": 0.0,
+        "noise_flip_rms": 0.023939669132232666,
+        "pairs": 3743,
+        "violations": 3,
+        "hinge": 0.0010383590102617955
+      }
+    ],
+    "revised": [
+      {
+        "donor": 4,
+        "steps": 180,
+        "critic_steps": 360,
+        "parameters": 9609,
+        "generator_loss": 3.3376567363739014,
+        "link_rms": 0.004709694068878889,
+        "noise_flip_rms": 0.019046468660235405,
+        "pairs": 4542,
+        "violations": 4,
+        "hinge": 0.0016435602123239302
+      },
+      {
+        "donor": 6,
+        "steps": 180,
+        "critic_steps": 360,
+        "parameters": 9609,
+        "generator_loss": 3.3345134258270264,
+        "link_rms": 0.0093661705031991,
+        "noise_flip_rms": 0.02409450151026249,
+        "pairs": 3743,
+        "violations": 3,
+        "hinge": 0.0010769426990847601
+      }
+    ]
+  },
+  "sha256": "2ae199532c46cf9b13173fd513f8b07973af746a72e53256a78c68e3df864e7b"
+}

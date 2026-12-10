@@ -1,0 +1,47 @@
+{
+  "signature": {
+    "run_fix.py": "ead12470f48e051dc12c8962eb735284d5b19c417ab2067a61a7413f2806f206",
+    "transfer_fix.py": "5a868071783a8dacbf4fd638f02c3cb0fc1efe5dd2aa3baada27e8e566031594",
+    "ordinal.py": "0959959434cd6f276b1c3c2f7dc1a7a7a0de1a9d29707731b4e247754222d24b",
+    "common_phm.py": "49f83a8c0520b40935c26b4663246f373329ea5a8d0472af9e6fad07e537df1a",
+    "ready.json": "a74d686c73866775069dad9f62af521a001a751534edbbfa8f71d498b1586496",
+    "fold.json": "be4ae05ad37347df0bd65115102da4b59e328a831f1fc11537b920c5b91ee2f9"
+  },
+  "choice": {
+    "view": "legacy",
+    "normalize": 0.75,
+    "mode": "wear",
+    "strength": 1.0
+  },
+  "sources": [
+    1,
+    4
+  ],
+  "rank": [
+    3,
+    16,
+    2
+  ],
+  "svm": [
+    [
+      10.0,
+      0.25
+    ],
+    [
+      1.0,
+      0.25
+    ]
+  ],
+  "readout": {
+    "sources": [
+      1,
+      4
+    ],
+    "weight": 0.45,
+    "band": 0.0,
+    "quorum": 16,
+    "source_mean": 55.09256886327381,
+    "source_worst": 51.92786450838665
+  },
+  "track": "force"
+}

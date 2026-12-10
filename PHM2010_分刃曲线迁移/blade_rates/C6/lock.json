@@ -1,0 +1,92 @@
+{
+  "sources": [
+    1,
+    4
+  ],
+  "source_validation": [
+    [
+      61.904761904761905,
+      61.904761904761905,
+      61.904761904761905,
+      61.904761904761905,
+      61.904761904761905,
+      61.904761904761905,
+      61.904761904761905,
+      61.904761904761905,
+      63.17460317460317,
+      61.904761904761905
+    ],
+    [
+      96.19047619047619,
+      94.92063492063491,
+      94.92063492063491,
+      94.92063492063491,
+      92.38095238095238,
+      94.92063492063491,
+      92.38095238095238,
+      83.4920634920635,
+      83.4920634920635,
+      84.76190476190476
+    ]
+  ],
+  "choices": [
+    [
+      "incumbent",
+      0.0
+    ],
+    [
+      "consensus",
+      0.3
+    ],
+    [
+      "tooth",
+      0.3
+    ],
+    [
+      "joint",
+      0.3
+    ],
+    [
+      "consensus",
+      1.0
+    ],
+    [
+      "tooth",
+      1.0
+    ],
+    [
+      "joint",
+      1.0
+    ],
+    [
+      "consensus",
+      3.0
+    ],
+    [
+      "tooth",
+      3.0
+    ],
+    [
+      "joint",
+      3.0
+    ]
+  ],
+  "selected": [
+    "incumbent",
+    0.0
+  ],
+  "proposal": [
+    "consensus",
+    0.3
+  ],
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_blades.py": "adae5a254462d096b5fee8d9198e41d0c30c3173a6e1f037532b9b213e7b0ac7",
+    "PHM2010_分刃曲线迁移\\blade_increments.py": "3012821002d0f4fa369d3aeaa04132546727e0dcd892d0772b85721591d829e6",
+    "PHM2010_分刃曲线迁移\\independent_boundaries.py": "07c0825689345a7b858350646136d518d9cd1d4c461ae719d6b08e7aa518b52e",
+    "PHM2010_分刃曲线迁移\\transition_pairs.py": "beca5759ceae8d53148bee43d172b467b694214658aebed9360fc9680e923715",
+    "PHM2010_分刃曲线迁移\\wear_increments.py": "bf09c4cf903bdf237e529f292a83adffd746dbc6350a0abf9437f3ecee5a8aea",
+    "PHM2010_分刃曲线迁移\\paired\\C6\\receipt.json": "0c91fffaa66965b5106501b64df81b0f87945ed17c38cdd00a6bec4f7ab31c67",
+    "PHM2010_分刃曲线迁移\\transition\\C6\\receipt.json": "8c97580b444ca3a7e83d58198204bd505ae70387dacc5d4a9cafe40cb1b34fc5",
+    "PHM2010_分刃曲线迁移\\increments\\C6\\receipt.json": "c21f9d6aa0626ad819b9a9a9be06fdf91a98274b7ab6bc18fea7df2b3e226071"
+  }
+}

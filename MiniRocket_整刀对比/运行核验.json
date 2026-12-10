@@ -1,0 +1,144 @@
+{
+  "upstream_commit": "0b1c245d9c9dbc50886f28bc7b32d5d45b5663d6",
+  "upstream_sha256": "e48c16b9b9b122d3794638d4e01303396c2db76f44b561b6cd6b21331035d940",
+  "dependencies": {
+    "numpy": "2.0.2",
+    "numba": "0.60.0",
+    "llvmlite": "0.43.0",
+    "scikit-learn": "1.6.1"
+  },
+  "scripts": {
+    "calibrate_run_mini.py": "ec5b9978d123f5a79f0a6345603538a3da39d627002052dffe7aae1584de1e23",
+    "replay_models.py": "086b4cd59d41e544b486986376d2fe1cc506185c2df8e57177b5ce066c115a63",
+    "score_and_plot.py": "05b0ca0a0d60276766f0689dff35c429f179a75cfb63f682d868dbb458191aed",
+    "train.py": "485ce44e9b5b910306d41ef5f6c4ea17e31642e0c7137bc46104c5dc0bb52f85"
+  },
+  "model_replay": {
+    "M2": "cff327c18e04013a8092f6317267489abcfcc89b08e0b50c66ba53074d5910ad",
+    "PHM": "84bc08cf254bd5bfdf80d1e681a1ff76d457b776a58bd5e052a9902535626081"
+  },
+  "input_wave_sha": {
+    "M2": "c11f60d197b1c9464139939600194dfe15ae7f4c17c2026baae5456c571d5fcc",
+    "PHM": "bb4d021bc33e5f7e1fd88ac9e9adf1def2f2298420418cfd64377f030fdf2e20"
+  },
+  "outer_runs": 18,
+  "train_labels": "outer sources only",
+  "independent_tools_per_dataset": 3,
+  "receipts": {
+    "M2/4/42": {
+      "model": "46b99da7912878ea9b645e2d10981e77c491d6449aea622a17d660c4d2b63c16",
+      "outer": "0d1ab28abf57f2e53d8e7b567f8247cefe891230c8a90a982c448d9bf2a4d79a",
+      "calibration": "fd0b6fb1c04cb414f297ce46296ad9917628c60406c9a455a08836de0b46eb12",
+      "geometry": "fe4f86e138d8d8d62a40e9e8721d42af48862d46325fc87fa3e9ea95b57652ac"
+    },
+    "M2/4/2026": {
+      "model": "dd8927885e340106c26fba84c262db09f190c8dce4188a9a00e4922b05f7e16e",
+      "outer": "45c52639344f9293708a69e7df82108cb13f6d28764744787046483f6304e792",
+      "calibration": "30b490244d9b9677fbbc4eadce41905aa338916844b344084cfa779cec0d6f24",
+      "geometry": "fe4f86e138d8d8d62a40e9e8721d42af48862d46325fc87fa3e9ea95b57652ac"
+    },
+    "M2/4/3407": {
+      "model": "004ce05ff8c1112d2a6e6723172f5b82fd156244f52b8e955e8cca4174f836bf",
+      "outer": "947b53e5abb4ae57dc3f5e4afcf857ddf165be4f98ebfc298316833b9360d7a0",
+      "calibration": "155fcf5207465920e0c5b02ca348239b3ed34c12f512a3d3a7d49acbb6fda39d",
+      "geometry": "fe4f86e138d8d8d62a40e9e8721d42af48862d46325fc87fa3e9ea95b57652ac"
+    },
+    "M2/5/42": {
+      "model": "a8bbd13bdf6146b042b0e6f152ca3469bdffcefb31d982d37f40e8b4a48d2276",
+      "outer": "c93bded69f2a9cca37fb07b1ee87bcec48270154f387615515a092dd582f16f3",
+      "calibration": "7134677d4e3bdad5e3a274fcecc0a1fa0fe520868091ca7eb47f71bbf34c2106",
+      "geometry": "0453b4a028c9e6fae1320653e2b753aa2165ac8e2b57aa6dc9695f0be1e29901"
+    },
+    "M2/5/2026": {
+      "model": "d6d56f5e48a19dd099fa54a633ce8082df50cb76f61924bd8c4e2edc61df1a10",
+      "outer": "de6f34f12189846a1890c9f5a44c8e03218a7db2508e5876a8aa62b7f7c296b3",
+      "calibration": "589b20cf7e15c03f8128e2ec7fb5bad696fc862cc9d1abb751d4273332d7ba0e",
+      "geometry": "0453b4a028c9e6fae1320653e2b753aa2165ac8e2b57aa6dc9695f0be1e29901"
+    },
+    "M2/5/3407": {
+      "model": "ac9ff5872169f5ad7f6be57b18586b68be97b13baeec6652de925325fef2cbe2",
+      "outer": "bad9d038650534202dab1f4937d62a553851412bafbf648547c604ac21861c56",
+      "calibration": "e978e7963bcad7711dba162832ce3c9ee2476f5549fbfdd4ae6825413238b637",
+      "geometry": "0453b4a028c9e6fae1320653e2b753aa2165ac8e2b57aa6dc9695f0be1e29901"
+    },
+    "M2/6/42": {
+      "model": "2368a19b84338da405373fd7b583f88618af1e9684452c3c26ff51a28d69bfa6",
+      "outer": "749ef9e89c1bc131692ea165ef87847d87bc9c62fe661b72cb1b62713ee821c7",
+      "calibration": "fe03582b1a5c038a8a4c256b77a8ea29e2200124b735ae76fa5e9d8c0d06e3c2",
+      "geometry": "691ab1672e99d045e488855833737e8bf4ac622d330b52406859e3318cccab20"
+    },
+    "M2/6/2026": {
+      "model": "302f522f0f7d5c0c4bf651fd99ee5d7fd3759647f44aff3b8c9477564831607c",
+      "outer": "0cc55119dc03b42a44c429aab12cdf89907ddb9b95133c30a75d9435606fc523",
+      "calibration": "9a64b8e37ec6ea7c03aed86952f615693a02eb628e57c7e805ff7fded94cf414",
+      "geometry": "691ab1672e99d045e488855833737e8bf4ac622d330b52406859e3318cccab20"
+    },
+    "M2/6/3407": {
+      "model": "bf5c7625da6350d501add69399ceb4c07b09f62e220843a869a28ef952521348",
+      "outer": "00216de194d18c7fc48b7983015fec31b59ef687f590f47c6d2e3cbe0eb8cf52",
+      "calibration": "51ca620970d091c1880ddd27d1f7952fddbd53c368369db83d150b1a7ada1a96",
+      "geometry": "691ab1672e99d045e488855833737e8bf4ac622d330b52406859e3318cccab20"
+    },
+    "PHM/1/42": {
+      "model": "5f830c10b7b43d93a1d457afc83ffe0b5e7ddaba1f189583042656cf4b4c68e4",
+      "outer": "2f33e9153aa3e0f48376327987dc0356e9dc3360b69bf14d4f53d3e11b020843",
+      "calibration": "b0ffe447cf8cd0101986476d8885c182b65cbdf1f5e133671dc9919d5bc73d0a",
+      "geometry": "aec9c4dc56920e6224ed7f93676666ff46db617133be67945c57ef4ff6915975"
+    },
+    "PHM/1/2026": {
+      "model": "52eccb0505ba8944bd8329a33c98ab8217b4d83ed459b627b58881092a4d52d5",
+      "outer": "ec98626708d5ec48a993b6962bef07629af8725b3f5f66f83b9d6d932f538c3b",
+      "calibration": "b0ffe447cf8cd0101986476d8885c182b65cbdf1f5e133671dc9919d5bc73d0a",
+      "geometry": "aec9c4dc56920e6224ed7f93676666ff46db617133be67945c57ef4ff6915975"
+    },
+    "PHM/1/3407": {
+      "model": "4eb8392fc8b658c501c8bdbcca7a196a9d57b455a903df2c3c1c0c13c9adbc21",
+      "outer": "38a21ce7c468b367974760aec1af31a460526db7d298a298f8e261fd8aa9c7eb",
+      "calibration": "ab6f536db6daa929a310c26a324335fa183d6f942f570bba2d9128b7308812af",
+      "geometry": "aec9c4dc56920e6224ed7f93676666ff46db617133be67945c57ef4ff6915975"
+    },
+    "PHM/4/42": {
+      "model": "c68697176372934ebd131c4a3996c64d1ee617e9084079ec5d2a3d90d42dab3a",
+      "outer": "f06f0e67ffd2c997b2c4a6e23ab6e8c13c9d721b242960a4a435e62621389fde",
+      "calibration": "20eaa00a14cfe399a94eb5220617737b120a67fa94b02e12cccb5709ddcb2d72",
+      "geometry": "de7ba2f83300de1203a15a1a9d3b89d79269346704e85b8e8671a41571b87a46"
+    },
+    "PHM/4/2026": {
+      "model": "5ba718bdf516f3cbb553ac9d7e6ec29aea1c8703fe67bede00597a7152273917",
+      "outer": "2f53282a7bfd5c9785cfcc1beba2b0c7b4140547e496a75d02d4233e35a8879d",
+      "calibration": "729b34f8c4fc047d8e4bb8c40d45f67449a042ad3b55afd3de639bba0f6e5d12",
+      "geometry": "de7ba2f83300de1203a15a1a9d3b89d79269346704e85b8e8671a41571b87a46"
+    },
+    "PHM/4/3407": {
+      "model": "211b23cf3b2b1f0d02b5ce581c7e936413180bf82288332e8a4360dbe2cdd3e5",
+      "outer": "01f015e2eb9b834d8e12e7be9725bd4259b8a065ccba0835cdacc281c8022f9b",
+      "calibration": "2677fb1162debdd5392de3acc88fc51afec74f20a41aa96d1a03b1532e36a1da",
+      "geometry": "de7ba2f83300de1203a15a1a9d3b89d79269346704e85b8e8671a41571b87a46"
+    },
+    "PHM/6/42": {
+      "model": "4abb7db634c5c8a7b16d54be9328e6cc1c1ccee5bba9a3be7b1225bd6f562fee",
+      "outer": "e21ac7dfba127425bda3ef489a0a70e850182e952f3a8b2fd95612725863cb3c",
+      "calibration": "70cd890d23839452acf954fb2b0943ca49078107fbe02f1d877f0630fd9e09f0",
+      "geometry": "4e1747535356066d5827766ed944e324957efd854ca7a1208506ae3e720a863e"
+    },
+    "PHM/6/2026": {
+      "model": "7198061494955b23156629b2e1619c790286e70b1a576db373d2f43e89bcf5be",
+      "outer": "e083154474cb5d3cb316cfc464c6728213d233ded8723f2e9e32eebf120e6fd9",
+      "calibration": "5ca73ed3e2103997feed2944f9aff75a839e545e550ecc840244c82fa0e36a13",
+      "geometry": "4e1747535356066d5827766ed944e324957efd854ca7a1208506ae3e720a863e"
+    },
+    "PHM/6/3407": {
+      "model": "5a4a11b64f36bcf3bb4283350ac237221f6da28cb3ecb73dba59da6ac0b675c0",
+      "outer": "c9a62e8a86ec33f71350dbbfbeb8a788dd08b50b4427048c9b70e71cbc766882",
+      "calibration": "255394397ed4e7f3b25a8051c94c837474ce08da84b89f98e9a9cff07a22d4da",
+      "geometry": "4e1747535356066d5827766ed944e324957efd854ca7a1208506ae3e720a863e"
+    }
+  },
+  "real_file_seed_pairs": 11187,
+  "figure_files": {
+    "Macro-F1均值对比.png": "47c32a1afdac297d936d14200b895efda8e81e4ba782bb9fe16d0dbcf0089148",
+    "Macro-F1均值对比.svg": "0a67ddb96f20eb3b247368dfa6ebe9d6cae0acc4169473ef77497d015c8230dc",
+    "准确率对比.png": "2608d9eac9dab38fafe9485ac70925567d9526813d0fb404e971874f92b07366",
+    "准确率对比.svg": "9b1641f8726a974fac592d64afe41097564f50d1d006155a67f72be38b689c6c"
+  }
+}

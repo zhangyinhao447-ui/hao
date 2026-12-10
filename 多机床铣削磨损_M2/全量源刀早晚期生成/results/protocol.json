@@ -1,0 +1,63 @@
+{
+  "signature": "a8286e3b8acb618cbaf74e106e8486745917db6f4f556fe5ebc42c338706d150",
+  "primary": "wear66/natural",
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "output_methods": [
+    "real",
+    "repeat",
+    "interp",
+    "single",
+    "two",
+    "interp_linear",
+    "two_linear",
+    "two_linear_fixed",
+    "two_noadv"
+  ],
+  "adaptation": [
+    "source",
+    "uda"
+  ],
+  "real_rows": "All files from two source tools, one stable 4096-point slice per file.",
+  "processing": "Source-only standardization and fully balanced Tucker for every arm; frozen M2 source-selected SVM configurations and fusion weights.",
+  "representations": {
+    "wear66": "demeaned force, 65 cepstral/RMS channels and relative window means",
+    "archive65": "65-channel archived force cepstrum including window RMS"
+  },
+  "real_weights": {
+    "natural": "unit SVM weights",
+    "balanced": "archived tool-by-stage cell weights"
+  },
+  "augmentation": "ceil(0.5 * real class count) each for early and late, zero middle; each fake carries the average true-source weight of its class, in both branches.",
+  "matched_sampling": "Two different source tools, same stage, near a third distinct measured reference in process, wear and wear rate. One fixed candidate bank per fold. Fraction 0.2 to 0.8.",
+  "prior": "Source-specific intercept and slope plus two continuous hinge terms versus whole-life line. Fitted wear and log wear rate condition generation. Original stage definitions are held fixed.",
+  "training": {
+    "steps": 180,
+    "critics_per_step": 2,
+    "batch_per_minority": 16,
+    "gp": 10.0,
+    "structure": "matched parallel or serial heads, mean and joint critics"
+  },
+  "supplementary": "two_noadv was added after the prespecified arms were evaluated; only the adversarial gradient to the generator is removed. All original arms are rerun for verification.",
+  "target_access": "Only source regime uses no target fitting data. UDA uses anonymous target mean/core for two fixed class-wise shifts from real-only models, shared by every arm. Target labels, VB and time are never model inputs.",
+  "sha256": {
+    "多机床铣削磨损_M2\\one_slice_per_run\\prepared.json": "40bf748807d4f4f41d04b715b610a0acd760b22255783f890d99f8d36b0797ef",
+    "多机床铣削磨损_M2\\one_slice_per_run\\per_tool_wear_stage_labels.csv": "0106e5472cb8f898b1fa7fbb450b7fa735dccd01ec82fa4a6d5a077f1095b44a",
+    "多机床铣削磨损_M2\\one_slice_per_run\\force_means.npy": "a790a7c13db8cc5730bc6a914ef34d7a317598cbe55efed860959e5320a372cc",
+    "多机床铣削磨损_M2\\one_slice_per_run\\cepstrum.npy": "89e5acf82695c62d5b5354995f6dc30dffdeac5e569d5c6a1892a7831ba55616",
+    "多机床铣削磨损_小样本复现\\M2\\fluctuation.npy": "92a1d688ed188f4576d66520ffb8a095d87903d250172674ff3833a922c393ed",
+    "多机床铣削磨损_M2\\direction_checked_fusion_v1\\selected.json": "d8548cac1fcf592b88226da99f5e46107a72a6a592f9424fb5fb7767f0a960b8",
+    "多机床铣削磨损_M2\\全量源刀早晚期生成\\process_conditions.npy": "c3e6ddaf2560b90bef56f9536aeff2acf78bbe5c23142b90e918557250fdbc02",
+    "多机床铣削磨损_M2\\全量源刀早晚期生成\\run_experiment.py": "827b94ab556999b9af7b4e194963faed4c4a610c29a9488a510f3170212abf56",
+    "多机床铣削磨损_M2\\全量源刀早晚期生成\\prepare_conditions.py": "aefdf5fa83cc6fe11842571845ebba57c6c7b3b455207fdf6098ddf1f57a80cd",
+    "多机床铣削磨损_M2\\全量源刀早晚期生成\\wear_gan.py": "e0f2ec4e5bfa6277627b66fbf81ff18761a5c531f0b8aae96bbfaba43848da11",
+    "多机床铣削磨损_M1\\run_m1_baseline.py": "6543a878c70e142da1e88c705f51106b190e8362cfe9d05a8a56ce8384407ff8",
+    "多机床铣削磨损_M1\\m1_wear_turnpoints.py": "b2c3e6973d50aabe38480022cb86e846db25ce798dc90df43e7420ab62ab6b37",
+    "多机床铣削磨损_M1\\m1_paired_residual_data.py": "04f48963e5bbdf3745d8281ac32fff03533ff8e99132aba71260c7740bfe5206",
+    "多机床铣削磨损_M1\\m1_paired_residual_gan.py": "4dc6f94d51e5b4e5fca407e9e45b6921e07cc1ca3fc100dd46207a9e8c9ac0fe",
+    "跨工况基线_Data1\\class_preserving_adaptation.py": "b719a07514239aaf8220efe9d9f5cf9cc8dd3344d72b592d758c595916cfd888"
+  }
+}

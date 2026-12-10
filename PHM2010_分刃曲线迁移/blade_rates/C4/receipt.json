@@ -1,0 +1,17 @@
+{
+  "signature": {
+    "PHM2010_分刃曲线迁移\\run_blades.py": "adae5a254462d096b5fee8d9198e41d0c30c3173a6e1f037532b9b213e7b0ac7",
+    "PHM2010_分刃曲线迁移\\blade_increments.py": "3012821002d0f4fa369d3aeaa04132546727e0dcd892d0772b85721591d829e6",
+    "PHM2010_分刃曲线迁移\\independent_boundaries.py": "07c0825689345a7b858350646136d518d9cd1d4c461ae719d6b08e7aa518b52e",
+    "PHM2010_分刃曲线迁移\\transition_pairs.py": "beca5759ceae8d53148bee43d172b467b694214658aebed9360fc9680e923715",
+    "PHM2010_分刃曲线迁移\\wear_increments.py": "bf09c4cf903bdf237e529f292a83adffd746dbc6350a0abf9437f3ecee5a8aea",
+    "PHM2010_分刃曲线迁移\\paired\\C4\\receipt.json": "30351dac42cbdc2a2cd6b6e3e28cb8b3771d9c1c64271164f11dc1114102e8b2",
+    "PHM2010_分刃曲线迁移\\transition\\C4\\receipt.json": "f07dffba48c63d546c9086f1cf090099de551b257cdf4b60325b694552db7221",
+    "PHM2010_分刃曲线迁移\\increments\\C4\\receipt.json": "be6d019e4951b39be2b57d12f2e2f8b8a70a5674ba092f9d80258eab2e3be266"
+  },
+  "outputs": {
+    "lock.json": "9c1e32824acd2d974b391f120ed78f3f54770566eee9a9804f6d0b9ba40f6499",
+    "trace.json": "815a46c0e6a31c478b09742e0b6a5a4922eb08d4546767ad875bea5be387c1c0",
+    "pred.npz": "c2105645aa43c32879f24dc09a1a872e83d664a1038004903ed51084e3abc22b"
+  }
+}

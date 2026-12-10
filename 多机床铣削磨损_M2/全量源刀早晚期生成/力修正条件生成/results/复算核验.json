@@ -1,0 +1,62 @@
+[
+  {
+    "held": 4,
+    "sources": [
+      5,
+      6
+    ],
+    "source_counts": [
+      75,
+      1409,
+      372
+    ],
+    "generated_counts": [
+      38,
+      0,
+      186
+    ],
+    "fusion_weight": 0.0,
+    "max_sample_error": 0.0,
+    "max_score_error": 0.0
+  },
+  {
+    "held": 5,
+    "sources": [
+      4,
+      6
+    ],
+    "source_counts": [
+      75,
+      1372,
+      409
+    ],
+    "generated_counts": [
+      38,
+      0,
+      205
+    ],
+    "fusion_weight": 0.05,
+    "max_sample_error": 0.0,
+    "max_score_error": 0.0
+  },
+  {
+    "held": 6,
+    "sources": [
+      4,
+      5
+    ],
+    "source_counts": [
+      78,
+      1389,
+      389
+    ],
+    "generated_counts": [
+      39,
+      0,
+      195
+    ],
+    "fusion_weight": 0.2,
+    "max_sample_error": 0.0,
+    "max_score_error": 0.0
+  }
+]

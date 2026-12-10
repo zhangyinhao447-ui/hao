@@ -1,0 +1,16 @@
+{
+  "signature": "159f30e20a0dabae6c3219dde3b0616cfd9e0f37e9c8834a9ed58e3b60c8c799",
+  "outputs": {
+    "starts.npy": "c38c0f06540bdadabe41f4a70e023a55ee89c1265d741f7d6939fbb37a27bb91",
+    "summary.npy": "5af7b7fa6df70460743dd39d430fd0253a4e795239b1453156d73239ea38d072"
+  },
+  "n_cuts": 945,
+  "positions": [
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8
+  ],
+  "fs": 25000
+}
